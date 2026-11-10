@@ -1,0 +1,2799 @@
+RAW OCR / frame_0001.txt / UNCORRECTED, MAY BE WRONG
+£1 Local
+
+© hub
+
+Accept edits
+
++
+
+Q
+
+
+RAW OCR / frame_0002.txt / UNCORRECTED, MAY BE WRONG
+£1 Local
+
+© hub
+
+Accept edits
+
++
+
+Q
+
+
+RAW OCR / frame_0003.txt / UNCORRECTED, MAY BE WRONG
+© Local
+
+6) hub
+
+Design a single board computer thal
+
++
+
+Accept edits
+
+Q
+
+
+RAW OCR / frame_0004.txt / UNCORRECTED, MAY BE WRONG
+© Local
+
+© hub
+
+Design a single board computer that can be used for home automation within a residential environ
+
+ae
+
+4
+
+OQ
+
+v
+
+Fable 5.2
+
+e
+
+Accept edits
+
+
+RAW OCR / frame_0005.txt / UNCORRECTED, MAY BE WRONG
+© Local
+
+© hub
+
+Design a single board computer that can be used for home automation within a residential environment. The
+
+computer will run aversion of Home|
+
+v
+
+e
+
+Accept edits
+
+a.
+
+<4
+
+0
+
+Fable 5.2
+
+
+RAW OCR / frame_0006.txt / UNCORRECTED, MAY BE WRONG
+© Local
+
+© hub
+
+Design a single board computer that can be used for home automation within a residential environment. The
+
+computer will run aversion of Home Assistant OS, and act as a Claude-based assista
+
+v
+
+e
+
+Accept edits
+
+a.
+
+4
+
+@)
+
+Fable 5.2
+
+
+RAW OCR / frame_0007.txt / UNCORRECTED, MAY BE WRONG
+© Local
+
+© hub
+
+Design a single board computer that can be used for home automation within a residential environment. The
+
+computer will run a version of Home Assistant OS, and act as a Claude-based assistant in the home, receiving
+
+requests f|
+
+oe)
+
+v
+
+Accept edits
+
++
+
+4
+
+Fable 5.2
+
+
+RAW OCR / frame_0008.txt / UNCORRECTED, MAY BE WRONG
+© Local
+
+© hub
+
+Design a single board computer that can be used for home automation within a residential environment. The
+
+computer will run a version of Home Assistant OS, and act as a Claude-based assistant in the home, receiving
+
+requests from the device, sending to claude to process, then responding text to speech. Pick a SoC that’s
+
+publicl
+
+Accept edits
+
++-
+
+4
+
+@)
+
+v
+
+Fable 5.2
+
+
+RAW OCR / frame_0009.txt / UNCORRECTED, MAY BE WRONG
+© Local
+
+© hub
+
+Design a single board computer that can be used for home automation within a residential environment. The
+
+computer will run a version of Home Assistant OS, and act as a Claude-based assistant in the home, receiving
+
+requests from the device, sending to claude to process, then responding text to speech. Pick a SoC that’s
+
+publicly available for use and meets the interface and performance requirements. The device should have
+
+USB-A ports for connecting radios and other peripherals, an emb|
+
+Accept edits
+
+4
+
+Q~
+
+Fable 5.2
+
+
+RAW OCR / frame_0010.txt / UNCORRECTED, MAY BE WRONG
+© Local
+
+© hub
+
+Design a single board computer that can be used for home automation within a residential environment. The
+
+computer will run a version of Home Assistant OS, and act as a Claude-based assistant in the home, receiving
+
+requests from the device, sending to claude to process, then responding text to speech. Pick a SoC that’s
+
+publicly available for use and meets the interface and performance requirements. The device should have
+
+USB-A ports for connecting radios and other peripherals, an embedded microphone for listening to
+
+surroundings, and a speaker interface (header) for responding to requests. The system should have 5GHz and
+
+2.4GHz wifi as well as bluetooth. Zigbee embed
+
+Accept edits
+
++
+
+Y
+
+0)
+
+v
+
+Fable 5.2
+
+
+RAW OCR / frame_0011.txt / UNCORRECTED, MAY BE WRONG
+© Local
+
+© hub
+
+Design a single board computer that can be used for home automation within a residential environment. The
+
+computer will run a version of Home Assistant OS, and act as a Claude-based assistant in the home, receiving
+
+requests from the device, sending to claude to process, then responding text to speech. Pick a SoC that’s
+
+publicly available for use and meets the interface and performance requirements. The device should have
+
+USB-A ports for connecting radios and other peripherals, an embedded microphone for listening to
+
+surroundings, and a speaker interface (header) for responding to requests. The system should have 5GHz and
+
+2.4GHz wifi as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of a USB-C PD
+
+port. Storage can be a micro SD card. Design the circuit board including the mechanical outline ..., and a 3d
+
+printed encll
+
+Accept edits
+
+7
+
+Q~
+
+Fable 5.2
+
+
+RAW OCR / frame_0012.txt / UNCORRECTED, MAY BE WRONG
+© Local
+
+© hub
+
+Design a single board computer that can be used for home automation within a residential environment. The
+
+computer will run a version of Home Assistant OS, and act as a Claude-based assistant in the home, receiving
+
+requests from the device, sending to claude to process, then responding text to speech. Pick a SoC that’s
+
+publicly available for use and meets the interface and performance requirements. The device should have
+
+USB-A ports for connecting radios and other peripherals, an embedded microphone for listening to
+
+surroundings, and a speaker interface (header) for responding to requests. The system should have 5GHz and
+
+2.4GHz wifi as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of a USB-C PD
+
+port. Storage can be a micro SD card. Design the circuit board including the mechanical outline ..., and a 3d
+
+printed enclosure (stl / 3mf) for the device. prepare an image (iso) to be applied onto the SD card which is
+
+configured to run on the hardware and pulls the latest
+
+Accept edits
+
+-
+
+Q~
+
+Fable 5.2
+
+
+RAW OCR / frame_0013.txt / UNCORRECTED, MAY BE WRONG
+© Local
+
+© hub
+
+Design a single board computer that can be used for home automation within a residential environment. The
+
+computer will run a version of Home Assistant OS, and act as a Claude-based assistant in the home, receiving
+
+requests from the device, sending to claude to process, then responding text to speech. Pick a SoC that’s
+
+publicly available for use and meets the interface and performance requirements. The device should have
+
+USB-A ports for connecting radios and other peripherals, an embedded microphone for listening to
+
+surroundings, and a speaker interface (header) for responding to requests. The system should have 5GHz and
+
+2.4GHz wifi as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of a USB-C PD
+
+port. Storage can be a micro SD card. Design the circuit board including the mechanical outline ..., and a 3d
+
+printed enclosure (stl / 3mf) for the device. prepare an image (iso) to be applied onto the SD card which is
+
+configured to run on the hardware and pulls the latest HaOS. Keep working end to end until you have a fully
+
+US-sourceable and ready to manufac|
+
+Accept edits
+
+ao
+
+Q~
+
+Fable 5.2
+
+
+RAW OCR / frame_0014.txt / UNCORRECTED, MAY BE WRONG
+© Local
+
+© hub
+
+Design a single board computer that can be used for home automation within a residential environment. The
+
+computer will run a version of Home Assistant OS, and act as a Claude-based assistant in the home, receiving
+
+requests from the device, sending to claude to process, then responding text to speech. Pick a SoC that’s
+
+publicly available for use and meets the interface and performance requirements. The device should have
+
+USB-A ports for connecting radios and other peripherals, an embedded microphone for listening to
+
+surroundings, and a speaker interface (header) for responding to requests. The system should have 5GHz and
+
+2.4GHz wifi as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of a USB-C PD
+
+port. Storage can be a micro SD card. Design the circuit board including the mechanical outline ..., and a 3d
+
+printed enclosure (stl / 3mf) for the device. prepare an image (iso) to be applied onto the SD card which is
+
+configured to run on the hardware and pulls the latest HaOS. Keep working end to end until you have a fully
+
+US-sourceable and ready to manufacture board.
+
+Accept edits
+
++
+
+Q~
+
+Fable 5.2
+
+
+RAW OCR / frame_0015.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+
+residential environment. The computer will run a version of Home Assistant OS, and
+
+act as a Claude-based assistant in the home, receiving requests from the device,
+
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+
+publicly available for use and meets the interface and performance requirements.
+
+The device should have USB-A ports for connecting radios and other peripherals, an
+
+embedded microphone for listening to surroundings, and a speaker interface
+
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+
+fully US-sourceable and ready to manufacture board.
+
+
+RAW OCR / frame_0016.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+
+residential environment. The computer will run a version of Home Assistant OS, and
+
+act as a Claude-based assistant in the home, receiving requests from the device,
+
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+
+publicly available for use and meets the interface and performance requirements.
+
+The device should have USB-A ports for connecting radios and other peripherals, an
+
+embedded microphone for listening to surroundings, and a speaker interface
+
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+
+fully US-sourceable and ready to manufacture board.
+
+
+RAW OCR / frame_0017.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+
+residential environment. The computer will run a version of Home Assistant OS, and
+
+act as a Claude-based assistant in the home, receiving requests from the device,
+
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+
+publicly available for use and meets the interface and performance requirements.
+
+The device should have USB-A ports for connecting radios and other peripherals, an
+
+embedded microphone for listening to surroundings, and a speaker interface
+
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+
+fully US-sourceable and ready to manufacture board.
+
+I'll write the specification
+
+
+RAW OCR / frame_0018.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+
+residential environment. The computer will run a version of Home Assistant OS, and
+
+act as a Claude-based assistant in the home, receiving requests from the device,
+
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+
+publicly available for use and meets the interface and performance requirements.
+
+The device should have USB-A ports for connecting radios and other peripherals, an
+
+embedded microphone for listening to surroundings, and a speaker interface
+
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+
+fully US-sourceable and ready to manufacture board.
+
+I'll write the specification first, then design the board against it.
+
+Created spec.md +324 >
+
+
+RAW OCR / frame_0019.txt / UNCORRECTED, MAY BE WRONG
+wwuls! TA et 'g' tat We GAT Nt wii eel WT TGA WGA Ree Wr POP CA TGA OV GA
+
+residential environment, The computer will run a version of Home Assistant OS, and
+
+act as a Claude-based assistant in the home, receiving requests from the device,
+
+sending to claude to process, then responding text to speech, Pick a SoC that’s
+
+publicly available for use and meets the interface and performance requirements,
+
+The device should have USB-A ports for connecting radios and other peripherals, an
+
+embedded microphone for listening to surroundings, and a speaker Interface
+
+(header) for responding to requests, The system should have 5GHz and 2.4GHz wif!
+
+as well as bluetooth, Zigbee embedded Is a nice to have, It should be powered off of
+
+a USB-C PD port, Storage can be a micro SD card, Design the circuit board Including
+
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device,
+
+prepare an image (iso) to be applied onto the SD card which Is configured to run on
+
+the hardware and pulls the latest HaOS, Keep working end to end until you have a
+
+fully US-sourceable and ready to manufacture board,
+
+I'll write the specification first, then design the board against It.
+
+Created spec.md +324 »
+
+Purpose
+
+claude-hub-z Is a single-board home-automation computer for residential use, It runs Home Assistant OS (HAOS) and acts as a
+
+
+RAW OCR / frame_0020.txt / UNCORRECTED, MAY BE WRONG
+oh Bed
+
+bl
+
+bl
+
+Lod
+
+7 Y
+
+TORT TWP &
+
+}
+
+Bho lo lam i Oran ey
+
+yl
+
+JR oe Ad! y ! Vm! wy
+
+Haquiianianin
+
+"
+
+Halen
+
+Haquiranant
+
+I
+
+Waal ABB baue
+
+UNH AN OPTIAT IAIN AB MIAEANE OR HUTTE) TAPE ATE WATER WHEN WLBT HAGE Playinn Tee ayerlaye
+
+nie
+
+AVY COUALAI HUNG THR ek AUPE ARE TA Uplate)
+
+Ws
+
+ie)
+
+PU HIEIY PULEN ARATE BAH AU LE WIE AOUH PATON ANH Tar AGE) neal wale ward erry Te
+
+NW"
+
+an
+
+LAA TVA AME ATLA TOP FACAM ALE mr Aral
+
+WW
+
+PHIM AC HAH IEPA BNANALA) TOF FGI TOL rI) WHE AP WAre Vay iuie
+
+nel (1 Pemlelaritial
+
+jrivaey
+
+ML)
+
+DYAMRAATE AAT TV EORY TOMO AVN OU PVMRAAET ED) EUV LV ARTY TY AAT PMA LATA ATE
+
+ae
+
+
+RAW OCR / frame_0021.txt / UNCORRECTED, MAY BE WRONG
+—_"
+
+=
+
+—_—
+
+Dall —
+
+ee
+
+Ri
+
+SD-card Image configured for the hardware that pulls the lateat HAOS
+
+Vaer
+
+Ri2
+
+Every BOM line orderable from US distributors (Digikey/Mouser/Newark/Arrow); standard:
+
+Vaer
+
+process PCB that a US fab/assembler can bulld
+
+RIS
+
+A second enclosure that can be ordered from SendCutSend (any of thelr processes), asa
+
+veer
+
+separate design with no PCB changes
+
+Rid
+
+Complete firmware for every programmable device on the board, pinned and verifiable, with a
+
+veer
+
+documented procedure to flash and to update It
+
+Architecture
+
+Compute: Raspberry Pi Compute Module 5 (CM4-compatible socket)
+
+* Decision: Raspberry Pi CMS Lite, wireless (recommended 6M5104000 4 GB or 6MS108000 8 GB) on the reglatry GMAsocket
+
+module (2 * Hirose DFA0C100D8-0,4V(51)), BCM2712, 4 * Cortex:A76 @ 2.4 Griz, CM4 Lite wireless ( 6M4104000 ) also fits the
+
+socket and every Interface Used here exists on both modules,
+
+
+RAW OCR / frame_0022.txt / UNCORRECTED, MAY BE WRONG
+documented procedure to flash and to update it
+
+Architecture
+
+Compute: Raspberry Pi Compute Module 5 (CM4-compatible socket)
+
+¢ Decision: Raspberry Pi CM5 Lite, wireless (recommended CM5104000 4 GB or CM5108000 8 GB) onthe registry CM4Socket
+
+module (2 x Hirose DF40C-100DS-0.4V(51)), BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( CM4104000 ) also fits the
+
+socket and every interface used here exists on both modules,
+
+Why a compute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+
+CMS. SoCs that are stocked at Digikey/Mouser (NXP i,MX 8M, Tl AM62x) have no HAOS board support and would need an
+
+LPDDR¢4 layout with SI validation, CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5,0 radio,
+
+PMIC and DDR in one US-stocked part (DigiKey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12, Home
+
+Assistant Yellow uses the same approach and the same carrier connector.
+
+¢ HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4),
+
+Power
+
+—
+
+¢ Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min
+
+|
+
+—
+
+-
+
+-
+
+_-
+
+9 V, vbus_max
+
+20 V, sink_current
+
+3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g, the official Raspberry Pi 27 W
+
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+
+the CYPD3177 FAULT pin.
+
+
+RAW OCR / frame_0023.txt / UNCORRECTED, MAY BE WRONG
+Compute: Raspberry Pi Compute Module 5 (CM4-compatible socket)
+
+e Decision: Raspberry Pi CM5 Lite, wireless (recommended cm5104000 4GBor CM5108000 8 GB) on the registry CM4Socket
+
+module (2 x Hirose DF40C-100DS-0.4V(51)). BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( CM4104000 ) also fits the
+
+socket and every interface used here exists on both modules.
+
+Why a compute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+
+CMS. SoCs that are stocked at Digikey/Mouser (NXP i.MX 8M, Tl AM62x) have no HAOS board support and would need an
+
+LPDDR4 layout with SI validation. CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5.0 radio,
+
+PMIC and DDR in one US-stocked part (DigikKey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12. Home
+
+Assistant Yellow uses the same approach and the same carrier connector.
+
+e HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4).
+
+Power
+
+e Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min
+
+=
+
+_
+
+=
+
+-
+
+=
+
+-
+
+9 V, vbus_max
+
+20 V, sink_current
+
+3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+
+the CYPD3177 FAULT pin.
+
+VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by VBUS_FET_EN with the CY4533 EVK gate network (10 kQ || 1
+
+UF soft-start, 49.9 kQ || 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBuU22A) on the receptacle side. Bulk capacitance before
+
+the contract < 10 uF (cSnkBulk); 47 uF electrolytic + buck input ceramics sit downstream of the switch (< 100 uF cSnkBulkPd).
+
++5V0: Tl TPS56637 6 A buck (registry reference design + layout fragment), 5.1 V, UVLO divider 7.5 V on/ 6.5 V off so it cannot
+
+start on a5 V bus, forced-CCM (constant switching frequency keeps light-load ripple out of the audio band), PG0OD ona test
+
+point.
+
+
+RAW OCR / frame_0024.txt / UNCORRECTED, MAY BE WRONG
+e Decision: Raspberry Pi CM5 Lite, wireless (recommended cm5104000 4 GBor CM5108000 8 GB) onthe registry CM4Socket
+
+module (2 x Hirose DF40C-100DS-0.4V(51)). BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( CM4104000 ) also fits the
+
+socket and every interface used here exists on both modules.
+
+Why a compute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+
+CM5. SoCs that are stocked at Digikey/Mouser (NXP i.MX 8M, TI AM62x) have no HAOS board support and would need an
+
+LPDDR4 layout with SI validation. CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5.0 radio,
+
+PMIC and DDR in one US-stocked part (DigiKey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12. Home
+
+Assistant Yellow uses the same approach and the same carrier connector.
+
+e HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4).
+
+Power
+
+_
+
+e Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min
+
+=
+
+9 V, vbus_max = 20 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+
+the CYPD3177 FAULT pin.
+
+VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by VBUS_FET_EN with the CY4533 EVK gate network (10 kQ || 1
+
+UF soft-start, 49.9 kQ || 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBuU22A) on the receptacle side. Bulk capacitance before
+
+the contract < 10 UF (cSnkBulk); 47 pF electrolytic + buck input ceramics sit downstream of the switch (< 100 uF cSnkBulkPd).
+
++5V0: Tl TPS56637 6 A buck (registry reference design + layout fragment), 5.1 V, UVLO divider 7.5 V on / 6.5 V off so it cannot
+
+start ona5 V bus, forced-CCM (constant switching frequency keeps light-load ripple out of the audio band), PGOOD ona test
+
+point.
+
+
+RAW OCR / frame_0025.txt / UNCORRECTED, MAY BE WRONG
+Computes
+
+Compute Module 5 (CM4-compatible socket)
+
+* Decision: Raspberry Pi CMS Lite, wireless (recommended ¢M5104000 4 GB or CM5108000 8 GB) on the registry CHssocket
+
+module (2 x Hirose DF40C-100DS-0.4V(51)), BCM2712, 4 x Cortex-A76 @ 2,4 GHz, CM4 Lite wireless ( 04194000 ) also fits the
+
+socket and every interface used here exists on both modules.
+
+« Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM271N/BCM2712, Rockchip
+
+RK3566/68, Amiogic $905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi5/
+
+CMS. SoCs that are stocked at Digikey/Mouser (NXP i.MX 8M, Tl AM62x) have no HAOS board support and would need an
+
+LPDDR¢4 layout with SI validation. CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 3.0 radio,
+
+PMIC and DDR in one US-stocked part (DigikKey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12. Home
+
+Assistant Yellow uses the same approach and the same carrier connector.
+
+* HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4).
+
+Power
+
+* Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, wbvs_min =
+
+9 WV. wbus_max
+
+=
+
+—_
+
+28 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+
+supply): 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+
+the CYPD3177 FAULT pin.
+
+* VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by VBUS_FET_EN with the CY4533 EVK gate network (10kQ}1
+
+uF soft-start, 49.9 kQ |] 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBuU22A) on the receptacle side. Bulk capacitance before
+
+the contract < 10 uF (cSnkBulk); 47 pF electrolytic + buck input ceramics sit downstream of the switch (< 100 pF cSnkBulkPa).
+
+* +5V0: Ti TPS56637 6 A buck (registry reference design + layout fragment), 5.1 V, UVLO divider 7.5 V on/ 6.5 V off so it cannot
+
+staston a5 V bus, forced-CCM (constant switching frequency keeps light-load ripple out of the audio band), PGOOD ona test
+
+point.
+
+
+RAW OCR / frame_0026.txt / UNCORRECTED, MAY BE WRONG
+SUSP_IN
+
+
+RAW OCR / frame_0079.txt / UNCORRECTED, MAY BE WRONG
+as
+
+Pe]
+
+1H
+
+f=
+
+'
+
+
+RAW OCR / frame_0080.txt / UNCORRECTED, MAY BE WRONG
+Created build-image.py +603 -0 v
+
+ge/build-image.py
+
+pil
+
+161!
+
+die( "image ended atter “d oT “0d require
+
+162
+
+=
+
+_
+
+out
+
+bytes(self. buf[:n])
+
+163
+
+del self. buf[:n]
+
+164
+
+return out
+
+165
+
+166
+
+def chunks(self):
+
+167
+
+while True:
+
+168
+
+if self. buf:
+
+—
+
+169
+
+out
+
+=
+
+bytes(self._buf)
+
+170
+
+self. _buf.clear()
+
+wal
+
+yield out
+
+a72
+
+if not self. fill():
+
+173
+
+return
+
+174
+
+75
+
+176
+
+wee ee ee ew ee ee ee ew ee ee ee ew ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee
+
+ivy
+
+def find_boot_partition(head):
+
+178
+
+"""Return (first_lba, sector_count, description) of
+
+179
+
+if head[510:512] != b"\x55\xaa":
+
+180
+
+die("no MBR signature; not a disk image?")
+
+181
+
+if head[SECTOR:SECTOR + 8] == b"EFI PART":
+
+182
+
+—
+
+—
+
+ent_lba, n_ent, ent_size
+
+struct.unpack_from("
+
+A535
+
+for i in range(n_ent):
+
+184
+
+off = ent lba * SECTOR + i * ent size
+
+
+RAW OCR / frame_0081.txt / UNCORRECTED, MAY BE WRONG
+569
+
+ee is implausibly large")
+
+570
+
+gap = src.read_exact(first * SECTOR - len(head) )
+
+oP gE
+
+=
+
+—
+
+part
+
+bytearray(src.read_exact(count * SECTOR) )
+
+S72
+
+info = patch_boot(part, args.board, tag, args)
+
+a3
+
+log("patched and verified: "+ "
+
+" join(list(infol[
+
+574
+
+3/2
+
+out
+
+—
+
+—
+
+args.output or "claude-hub-z-haos-%s-%s.img%s
+
+=
+
+576
+
+manifest
+
+=
+
+{
+
+S77
+
+"builder_version": VERSION, "haos_version"
+
+tag
+
+578
+
+"source_url": url or os.path.abspath(args.input
+
+a7?
+
+*kinfo,
+
+580
+
+$
+
+581
+
+if not args.verify_ only:
+
+582
+
+sink = Sink(out, not args.no_compress, args.dry
+
+583
+
+—_
+
+=
+
+for piece in (head, gap, bytes(part)):
+
+584
+
+sink.write(piece)
+
+585
+
+=
+
+for piece in src.chunks()
+
+586
+
+=
+
+_sink.write(piece)
+
+Created config-cm5.txt +30-0 >
+
+Created fetch-firmware.py +284-0 >
+
+Created flash-zigbee.sh +287 -0 >
+
+Fetching the pinned radio firmware, then a ful
+
+
+RAW OCR / frame_0082.txt / UNCORRECTED, MAY BE WRONG
+—
+
+—
+
+—
+
+a
+
+Created flash-zigbee.sh +287 -0 >
+
+Fetching the pinned radio firmware, then a full dry run against the lates
+
+Ran 2 commands v
+
+Fetched the pinned radio firmware v
+
+$ uv run firmware/fetch-firmware. py
+
+all 3 radio images verified against firmware.lock.json (NabuCa:
+
+> firmware/dist
+
+Built the image as a dry run v
+
+y
+
+$ uv run image/build-image.py --board cm5 --wifi-ssid "MyWifi
+
+--radio-firmware --dry-run
+
+f
+
+Home Assistant OS 18.3 for CM5 (https://github.com/home-assist:
+
+8.3/haos_rpi5-64-18.3.img.xz)
+
+boot partition: GPT 'hassos-boot', LBA 2048, 64.0 MiB
+
+patched and verified: /config.txt, /cmdline.txt, /claude-hub-z,
+
+ub-z/yellow_openthread_rcp_2.7.2.0 GitHub-fb0446f53_gsdk_2025.¢
+
+2.4.2.gbl1, /claude-hub-z/SHA256SUMS, /claude-hub-z/firmware. lox
+
+claude-hub-z.txt, /CONFIG/network/claude-hub-wifi
+
+image: 979390464 bytes raw, sha256 c79454eea64955da73d47367810:
+
+scarded, --dry-run)
+
+manifest: claude-hub-z-haos-18.3-cm5.img.xz.manifest.json
+
+
+RAW OCR / frame_0083.txt / UNCORRECTED, MAY BE WRONG
+ee
+
+an! =
+
+1
+
+$ uv run image/build-image.py --board cm5 --wifi-ssid "MyWifi
+
+--radio-firmware --dry-run
+
+Home Assistant OS 18.3 for CM5 (https://github.com/home-assisté
+
+8.3/haos_rpi5-64-18.3.img.xz)
+
+boot partition: GPT 'hassos-boot', LBA 2048, 64.0 MiB
+
+patched and verified: /config.txt, /cmdline.txt, /claude-hub-z,
+
+ub-z/yellow_openthread rcp 2.7.2.0 GitHub-fb0446f53 gsdk_ 2025.¢
+
+2.4.2.gbl1, /claude-hub-z/SHA256SUMS, /claude-hub-z/firmware. lox
+
+claude-hub-z.txt, /CONFIG/network/claude-hub-wifi
+
+image: 979390464 bytes raw, sha256 c79454ecea64955da73d47367810'
+
+scarded, --dry-run)
+
+manifest: claude-hub-z-haos-18.3-cm5.img.xz.manifest. json
+
+Checking the staged firmware against its checksums.
+
+Ranicommand v
+
+Checked the firmware checksums v
+
+$ cd firmware/dist && shasum -a 256 -c SHA256SUMS
+
+yellow_zigbee_ncp_7.5.1.0.gbl: OK
+
+yellow_openthread_rcp_2.7.2.0 GitHub-fb0446f53_gsdk_2025.6.2.¢g1
+
+yellow_bootloader_2.4.2.gbl: OK
+
+The claude-hub-z image for Home Assistant OS 18.3 builds and verifie
+
+
+RAW OCR / frame_0084.txt / UNCORRECTED, MAY BE WRONG
+a
+
+$ uv run image/build-image.py --board cm5 --wifi-ssid "MyWifi
+
+--radio-firmware --dry-run
+
+Home Assistant OS 18.3 for CM5 (https://github.com/home-assisté
+
+8.3/haos_rpi5-64-18.3.img.xz)
+
+boot partition: GPT 'hassos-boot', LBA 2048, 64.0 MiB
+
+patched and verified: /config.txt, /cmdline.txt, /claude-hub-z,
+
+ub-z/yellow_openthread_rcp_ 2.7.2.0 GitHub-fb0446f53_gsdk_2025.¢
+
+2.4.2.gbl1, /claude-hub-z/SHA256SUMS, /claude-hub-z/firmware. lox
+
+claude-hub-z.txt, /CONFIG/network/claude-hub-wifi
+
+image: 979390464 bytes raw, sha256 c79454eea64955da73d47367810:
+
+scarded, --dry-run)
+
+manifest: claude-hub-z-haos-18.3-cm5.img.xz.manifest.json
+
+Checking the staged firmware against its checksums.
+
+Be J
+
+Ranicommand v
+
+f
+
+Checked the firmware checksums v
+
+$ cd firmware/dist && shasum -a 256 -c SHA256SUMS
+
+yellow_zigbee_ncp_7.5.1.0.gbl: OK
+
+yellow_openthread_rcp_2.7.2.0 GitHub-fb0446f53_gsdk_2025.6.2.¢g1
+
+yellow_bootloader_2.4.2.gbl: OK
+
+The claude-hub-z image for Home Assistant OS 18.3 builds and verifie
+
+Zigbee and Thread firmware pinned and staged on the card.
+
+
+RAW OCR / frame_0085.txt / UNCORRECTED, MAY BE WRONG
+a
+
+b
+
+> UV run image/build-1
+
+--radio-firmware --d
+
+i
+
+Home Assistant OS 18.3
+
+|
+
+8.3/haos_rpi5-64-18.3.i
+
+boot partition: GPT ‘ha
+
+patched and verified: /
+
+ub-z/yellow_openthread_
+
+2.4.2.gb1l, /claude-hub-
+
+claude-hub-z.txt, /CONF
+
+image: 979390464 bytes
+
+scarded, --dry-run)
+
+manifest:
+
+claude-hub-z-
+
+Checking the staged firmw
+
+x]
+
+7
+
+—
+
+Ranicommand v
+
+==
+
+a
+
+Checked the firmware ch
+
+$ cd firmware/dist &&
+
+yellow_zigbee_ncp_ 7.5.1
+
+yellow_openthread_rcp_ 2
+
+yellow_bootloader 2.4.2
+
+The claude-hub-z image fo
+
+Zigbee and Thread firmwa
+
+
+RAW OCR / frame_0086.txt / UNCORRECTED, MAY BE WRONG
+i
+
+
+RAW OCR / schematic.txt / UNCORRECTED, MAY BE WRONG
+PY YYEN INE Vi, 2 IW 2u Vv
+
+AVVEVYYUA WIVYYVLe
+
+AYYIY
+
+moogene
+
+ar oo
+
+igen ne ns
+
+eyo
+
+moses
+
+sao geo
+
+St
+
+Se sve Baar 2m
+
+ae
+
+maemo
+
+imese
+
+sin pt
+
+ed
+
+caro
+
+sero Bite sone
+
+oe
+
+sa
+
+ume
+
+aos
+
+Ss
+
+Sin
+
+ca
+
+pore
+
+lH |
+
+seit
+
+nano
+
+s/w
+
+ed = mt tpn = dy on
+
+es ate
+
+1 Six
+
+5.1V AND 3.3 V SUPPLIES
+
+ir wy
+
+ic
+
+ase
+
+ure
+
+raga
+
+ipee
+
+[EFF
+
+i
+
+ns. ur = 4510
+
+power amt de he st
+
+a sr xe
+
+ox
+
+fem / 3b ot = 9
+
+nt wg 6 = (a2 nse
+
+eS) Sou ae
+
+USB PORT POWER
+
+USB HUB, FOUR PORTS
+
+er sons
+
+i
+
+sors
+
+USER INTERFACE AND EXPANSION
+
+8 5
+
+EL
+
+Bar
+
+era
+
+arse
+
+ei eae a
+
+ores
+
+ose
+
+1 Sei
+
+SP Sees
+
+a: oe
+
+er son
+
+) £-_|
+
+sors
+
+sf
+
+sera
+
+Lo}
+
+YET 4
+
+a
+
+— rd
+
+cme wt 90 re9)
+
+a
+
+reece
+
+sont sts
+
+aunts
+
+ona
+
+be
+
+rayne
+
+eke
+
+a
+
+hove,
+
+Susan
+
+=}
+
+or a
+
+FA
+
+ra
+
+=
+
+creo
+
+te
+
+pereres
+
+Gale
+
+¢ =
+
+L:
+
+haem
+
+ly
+
+E at
+
+EMBEDDED RADIO
+
+MECHANICAL
+
+ETHERNET AND CARD SOCKET
+
+pees
+
+ots ptm
+
+pes non
+
+tpn
+
+te a
+
+0% 0% O= OH
+
+Oo Oo»
+
+nage
+
+seve Pe aw
+
+moat]
+
+if
+
+Ne
+
+of Pao [aah
+
+Sar
+
+ei
+
+om
+
+ge
+
+gz
+
+-
+
+se
+
+nt et dy tt S.A. ee pc
+
+ia
+
+
+RAW OCR / spec_001.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+residential environment. The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+publicly available for use and meets the interface and performance requirements.
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+a USB-C PD port. Storage can be amicro SD card. Design the circuit board including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+the hardware and pulls the latest HaOS. Keep working end to end until you havea
+fully US-sourceable and ready to manufacture board.
+
+
+RAW OCR / spec_002.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+residential environment. The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+publicly available for use and meets the interface and performance requirements.
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+fully US-sourceable and ready to manufacture board.
+
+
+RAW OCR / spec_003.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+residential environment. The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+publicly available for use and meets the interface and performance requirements.
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+fully US-sourceable and ready to manufacture board.
+
+
+RAW OCR / spec_004.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+residential environment. The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+publicly available for use and meets the interface and performance requirements.
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+fully US-sourceable and ready to manufacture board.
+
+
+RAW OCR / spec_005.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+residential environment. The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+publicly available for use and meets the interface and performance requirements.
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+fully US-sourceable and ready to manufacture board.
+
+
+RAW OCR / spec_006.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+residential environment. The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+publicly available for use and meets the interface and performance requirements.
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+fully US-sourceable and ready to manufacture board.
+
+’ll write
+
+
+RAW OCR / spec_007.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+residential environment. The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+publicly available for use and meets the interface and performance requirements.
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+fully US-sourceable and ready to manufacture board.
+
+’ll write the
+
+
+RAW OCR / spec_008.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+residential environment. The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+publicly available for use and meets the interface and performance requirements.
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+fully US-sourceable and ready to manufacture board.
+
+I'll write the specification
+
+
+RAW OCR / spec_009.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+residential environment. The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+publicly available for use and meets the interface and performance requirements.
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+fully US-sourceable and ready to manufacture board.
+
+I'll write the specification first, then
+
+
+RAW OCR / spec_010.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+residential environment. The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+publicly available for use and meets the interface and performance requirements.
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+fully US-sourceable and ready to manufacture board.
+
+I'll write the specification first, then design the board
+
+
+RAW OCR / spec_011.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+residential environment. The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+publicly available for use and meets the interface and performance requirements.
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+fully US-sourceable and ready to manufacture board.
+
+I'll write the specification first, then design the board against
+
+
+RAW OCR / spec_012.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+residential environment. The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+publicly available for use and meets the interface and performance requirements.
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+fully US-sourceable and ready to manufacture board.
+
+I'll write the specification first, then design the board against it.
+
+
+RAW OCR / spec_013.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+residential environment. The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+publicly available for use and meets the interface and performance requirements.
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+fully US-sourceable and ready to manufacture board.
+
+I'll write the specification first, then design the board against it.
+
+Created spec.md +324 >
+
+
+RAW OCR / spec_014.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+residential environment. The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+publicly available for use and meets the interface and performance requirements.
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+fully US-sourceable and ready to manufacture board.
+
+I'll write the specification first, then design the board against it.
+
+Created spec.md +324 >
+
+
+RAW OCR / spec_015.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+residential environment. The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+publicly available for use and meets the interface and performance requirements.
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+fully US-sourceable and ready to manufacture board.
+
+I'll write the specification first, then design the board against it.
+
+Created spec.md +324 >
+
+Purpose
+
+
+RAW OCR / spec_016.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+residential environment. The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech. Pick a SoC that’s
+publicly available for use and meets the interface and performance requirements.
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+fully US-sourceable and ready to manufacture board.
+
+I'll write the specification first, then design the board against it.
+
+Created spec.md +324 >
+
+Purpose
+
+
+RAW OCR / spec_017.txt / UNCORRECTED, MAY BE WRONG
+Design a single board computer that can be used for home automation within a
+residential environment. The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech, Pick a SoC that’s
+publicly available for use and meets the interface and performance requirements.
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests. The system should have 5GHz and 2.4GHz wifi
+as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of
+a USB-C PD port. Storage can be a micro SD card. Design the circuit board including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device.
+prepare an image (iso) to be applied onto the SD card which is configured to run on
+the hardware and pulls the latest HaOS. Keep working end to end until you have a
+fully US-sourceable and ready to manufacture board.
+
+I'll write the specification first, then design the board against it.
+
+Created spec.md +324 »
+
+Purpose
+
+
+RAW OCR / spec_018.txt / UNCORRECTED, MAY BE WRONG
+wwuls! TA wil 'g' tet We GAT Mt wii eel WE TGA WGALT Rh Wer Pe OP GA RGA VV Ga
+residential environment, The computer will run a version of Home Assistant OS, and
+act as a Claude-based assistant in the home, receiving requests from the device,
+sending to claude to process, then responding text to speech, Pick a SoC that’s
+publicly available for use and meets the Interface and performance requirements,
+The device should have USB-A ports for connecting radios and other peripherals, an
+embedded microphone for listening to surroundings, and a speaker interface
+(header) for responding to requests, The system should have 5GHz and 2.4GHz wif!
+as well as bluetooth, Zigbee embedded Is a nice to have, It should be powered off of
+a USB-C PD port, Storage can be a micro SD card, Design the circuit board Including
+the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device,
+prepare an image (iso) to be applied onto the SD card which Is configured to run on
+the hardware and pulls the latest HaOS, Keep working end to end until you have a
+fully US-sourceable and ready to manufacture board,
+
+I'll write the specification first, then design the board against It.
+
+Created spec.md +324 |
+
+Purpose
+
+claude-hub-z Is a single-board home-automation computer for residential use, It runs Home Assistant OS (HAOS) and acts as a
+
+
+RAW OCR / spec_019.txt / UNCORRECTED, MAY BE WRONG
+OSTA GY SIA Ly WI VEER, WIG | SOW Mii LGA LY BES hh Ch GO OW ke LIAL
+
+publicly available for use and meets the Interface and performance requirements,
+
+The device should have USB:A ports for connecting radios and other peripherals, an
+
+embedded microphone for listening to surroundings, and a speaker interface
+
+(header) for responding to requests, The ayatem should have 5Ghz and 2,4Ghz wifl
+
+as well as bluetooth, Zigbee embedded is a nice to have, It should be powered off of
+
+a USEC PD port, Storage can be a micro SD ecard, Design the elreuit board Including
+
+the mechanical outline. and a Sd printed enclosure (atl / Smf) for the device,
+
+prepare an image (i180) to be applied onto the SD card whieh la configured to run on
+
+the hardware and pulls the latest HaOS, Keep working end to end until you have a
+
+fully US-sourceable and ready to manufacture board,
+I'll write the specification frat, then design the board agalnat It,
+Created apecme 's24 )
+Purpose
+Claude-hubes 164 singlesboard home-automation computer for residential vse, It runs Home Assistant O8 (MAOS) and acts asa
+Clavde-based volee assistant: on-board microphones capture a spoken request, Home Assistant's Asalat pipeline (wake wore,
+speech tortext) hands the text to the Anthropie conversation agent, and the reply Is spoken through an on-board Class:D amplifier
+and an external speaker, It also hosts the usual amart-home radios) Wilh 15 (2.4/5 Giz) and Bluetooth fram the compute module, ar
+
+
+RAW OCR / spec_020.txt / UNCORRECTED, MAY BE WRONG
+a8 Wall a8 bluetooth, Zighee embedded is a nlae 10 have, It ahould be powered off of
+
+4 USAC PD port, Storage ean be amlere 6D card, Dealgn (he elreult board neluelig
+
+(he meahaniaal outline, anda Sed printed enclosure (atl/ Sif) for the davies,
+
+prepare an lage (6a) (6 be applied ante (he 8D eard whieh ls configured te run an
+
+(he Hardware and pulle (he laleal HaQ8, Keep working end le end until yeu have a@
+
+fully US souree@able and ready te manufacture board,
+Wille (Ne epeaifeation frat (hen dealan (he heared agaliel tt,
+Craaled apeame ' aed |
+Purpoae
+Claude huhee lea aligle board Hane aulemation campuler far fealdential vee Tune Hane Agslalant O8 (HAOS) and fete aaa
+Olavde Hased yvoloe daalelant) anehaard migraphanesd daplure a apoken fequeal, Hone Agalalant's Agalel pipeline (wake ward,
+apeeel lola) Harde (he led to he Anti rape cenveraation agent, and (he reply le apolen (iroudh an an board OlageD anyplitear
+ANd AN external apeaker (alee hoate he vavalanarihane fadiog WhFLS (2.4/8 Gli) and Bluetooth fran (he canpule madile an
+anibecdded Zlahee/ Tread radio, Gigabll Ethernet, and four USB 20 Typed parte far additional radio aticke and paripherala, lie
+pawered fran a USA-O Power Delivery charger and beate fran mieraap,
+
+
+RAW OCR / spec_021.txt / UNCORRECTED, MAY BE WRONG
+UW VIVE Ue ATTA PIE) CA) a Ee ae at TD,
+
+Male APRA Fed
+
+Muipane
+
+MUHA UN TEA BITE HARTA HAT AU EAATAN BATU T EE PA EAT TE AAA OR CAGE) Ae ee ae
+CIA HA HARAE VOLE ARATALANT A DARTH ETA PNA AR BAATEE A MPAI RH FA UARL HOE ARRTALANUA Amatal Alera (wale ware,
+HHAAEN LA TAUE HANA TA TAL LATA TTA BIE BANIVOL RATAN ABATE ANETTA PTY TQ POI ET TPBUAT AN GE HAATE Tame Tarai el
+AVC AN AU LAL AT AP AAT TE ATIG HARE EE UAHATAIAPE TAI Fie WEEE C472 Ge AeA HAGE Frei Fe Berle eel al
+HHA OE Ala bee TAAL Wet ey OMAR TE TAP F@R ANE TAU) LAP CTY HOA PAF TAP ATTA AT Ae OL ele Ae erate Tle
+HAWwared (Ari A VANE Pawel Delivery eNarder ane Beebe Han Araby,
+
+HeliVArAN ION TY HWA pOAIArY) MANA) MAUI AAR ANE IAA MANA TIALE/AVOUE CLayeiiy)) @ EATER TE ela Cane lamin) al
+BU CAC AMA WUTEAY LAE UT TG TALOE AGE FAIR AO ANE BAT EAUF OTE Ter UTE area CUiiamed Ae He piel ae
+Hwa WIHT Hie Tel / UPeAbe/ eeayvely PARTE Tar avery PYAR TANIAblA Hayled (OL iWAray ):
+
+
+RAW OCR / spec_022.txt / UNCORRECTED, MAY BE WRONG
+RCM LLUR UCC LULIUE ME RGU ICCM UG EMIMCOTLLMMMCRALLICICNICRALLICIN TIN CAL CLR, Gita)
+WAT LOTT TAT THO TE LETTE APT BOVE ATTA RE) APE ETE ATY Te EAA eT aT
+OAVVEL AV OH OLTVAL OORT, TE AN VUE TVG UAT ATU ETRE PART UA TEE Z  AeATE TP UVee e eetT a
+AVIAN PUA PTT ORME POEUN) ORIOLE PeLVOUPTVORE) APL TU UR AE Ty PARA PTE OE MATTE VATAAT PMT Tee arved oer TpAT ened TE
+HA Wel Me TVA LAR Pave) PeliValy GAMO EAN HA er eae
+Lal Ver ALTON TV EIT PUTA Y) AANA AUT U ATNET TETRA TVRTATIE/TAYOUE Haynie?) AE PRAT emu Cane limiray yan
+UAL EVN UITNAT GIVE (AUTO ATV TAPE FACIE POON ANE INU OG TE POMP PPL APOIO Ort C Vain YAEL Ae ATrirveed Vette
+CWA WIEN UO TIAA HALE Rev eLY PRU TA Vey APMP ve Ped
+Hanuliaiianie
+
+" Pimequili mrviaanil HAuian
+
+WH) PATA ANP PILAT HQ AR MTALANE IR BUTTE HAP Are WET WHEN Al AGE levine tae AVArlAyA UAE HARE jain
+
+GNVNY CHAE LH FINAW AL AE MUTI AGE BTA Uipselatinn) liu
+Wd PUNAIY UPAR ALIA BAHIA EE WIHT NBN RUAN Or HABE) leeal Wake Ware BETTER any
+
+
+RAW OCR / spec_023.txt / UNCORRECTED, MAY BE WRONG
+aul minnania
+
+i] Naquliainiant HAuiee
+
+HY UNM AN AP FGIAL AI AR BIALANE G8 HUTA) HarelWare WANA WIHT) MGR HABE avind Hae Avarlaya Ar / MAGE (aun
+HIV CAUALAI HEH Flee He Heb RUE VIVE HABE ATA Upelalen) Wil
+
+WA PUBIAIY PUPEN ARABIA BANAL WI AAAUEN PAP AHAA TAN ABB leeal Wake Wares Oriy Te any
+
+A LRA Tyee Hk HE Te Pee ANE er Ae ali nel
+
+HAVO AMH HAFAN ACA) Tar Per TATA) WI APE primey ie eal (1 Pemmielar tial
+
+Wi ivany)
+V9 MAYORAL TIVLRP FAME A) A TENA ELEVA YA Ned Array Wael
+
+
+RAW OCR / spec_024.txt / UNCORRECTED, MAY BE WRONG
+He PUD IelY PUFeNARab Ie Beripu be WIEN rau pererianiee far AGB laeal wale ward / Orr / 118 nal
+HA LBA Type Neal parte far (adiod ane pariaherale nel
+Hd Herel EFA ANANe C8) Ter Pear Hebert) WIE a Harelware plivaey Mute wel () Pamlelantlal
+Hiivany)
+WA APmAber INNA Ae ON A Nemeey Ariven HY aN Bre Haare anialltiel nel
+HA Wh A ble) Be ane luelaeth ne
+Hf ob iihedded #ighee (Hee ta aye) nel
+WA = Pawared (ana Weld BD part nel
+WY = HAFAN haal/alarage nel
+HO RIGA Weare WITH Heehanieal autliig) Ab pried anelaauie (OTL/aMr) wel
+WH BD AAreIAMe Ber MH ree Ter He HareWware Hal pulle He laleat HAGE nal
+
+
+RAW OCR / spec_025.txt / UNCORRECTED, MAY BE WRONG
+PIVAby )
+
+NH — Apeaker interface ana header driven by an er beard aniplitier Wael
+NO | Wher AA Gilt) 8 Gb and Bluataath Wael
+WY so Einbedded Zighee (nee te have) nel
+NH = Powered fran a USO PD part eel
+WY = NlaraBD hoal/alarage nel
+WO Gad board WIN Heehanioal aulling) 4beprinted eneloaure (@TL/aIMP) Wael
+Wii BD dard ivage configured far he Hardware (hat pull He laleal HAQS Weel
+Wie Every BOM Tine orderable fram U8 diatiibutare (Digiitey/Moueer/Newark/Arraw)) alandard Wael
+
+pradeas POR hal a US fab/assenbler dan build
+Mid A dedond eneloaure (hal can be ardered fran Sandoulsend (any of helr procemees), aaa Waal
+
+separate dealan WIN Ne POR ehanges
+
+
+RAW OCR / spec_026.txt / UNCORRECTED, MAY BE WRONG
+NY = Embedded Zighee (nee te have) veer
+
+RA Powered fran a UBAG PD pert Weer
+
+NY = MlereSD heot/aterage veer
+
+MIO k€Gad beard With meahanieal autline 4Beprinted enelosure (8TL/IMF) Weer
+
+Ril BDecard mage configured for the hardware that pulls (he latest HAOS Weer
+
+Wi2 «Every BOM line erderable from US dlatributars (Digitey/Mauser/Newark/Arraw)) stancdare: veer
+prodess POA (hal a US fab/assembler aan bulle
+
+MIS = A seeond enclosure thal ean be ordered fram BendOutsend (any of (helt processes), aaa Weer
+separate design WIth he POR changes
+
+Rid = Gamplete firmware for avery programmable device on the beard, planed and verifiable, with a Weer
+documented procedure to fash and to update tt
+
+
+RAW OCR / spec_027.txt / UNCORRECTED, MAY BE WRONG
+RO microsd boot/storage veer
+RIO KiGad board with mechanieal outline; SD-printed enclosure (STL/SMF) veer
+Ril = SDeeared Image configured for the hardware that pulls the latest HAOS veer
+Ri2 ss Every DOM line orderable from US distributors (Digikey/Mouser/Newark/Arrow); standard: veer
+process PCD that a US fab/assembler ean bulle
+RIS = A second enclosure that ean be ordered from SendGutsend (any of thelr processes), asa veer
+separate design with no PCD changes
+Rid = Gomplete firmware for every programmable device on the board, pinned and veriflable, with a Wael
+cloauiernted procedure to flash and to upeate It
+Architecture
+Compute) Raspberry Pi Compute Module 6 (CM4-compatible socket)
+
+
+RAW OCR / spec_028.txt / UNCORRECTED, MAY BE WRONG
+Rv SD-card Image configured for the hardware that pulls the lateat HAOS user
+RIi2 Every BOM line orderable from US dlatributors (DigiKey/Mouser/Newark/Arrow)) standard: veer
+process PCB that a US fab/assembler can bulld
+RIS  Asecond enclosure that can be ordered from SendCutSend (any of thelr processes), as a user
+separate design with no PCB changes
+Rid Complete firmware for every programmable device on the board, pinned and verifiable, with a user
+documented procedure to flash and to update It
+Architecture
+Compute: Raspberry Pi Compute Module 5 (CM4-compatible socket)
+* Decision: Raspberry Pi CMS Lite, wireless (recommended 6M5104000 4 GB or 6MS108000 8 GB) on the reglatry GMAsocket
+module (2 * Hirose DFA0C-100D8-0,4V(51)), BCM2712, 4 * Cortex:A76 @ 2.4 Griz, CM4 Lite wireless ( 644104000 ) also fits the
+socket and every Interface Used here exists on both modules,
+
+
+RAW OCR / spec_029.txt / UNCORRECTED, MAY BE WRONG
+RI2 Every BOM line orderable from US distributors (Digikey/Mouser/Newark/Arrow); standard: user
+process PCB that a US fab/assembler can build
+RIS. =Asecond enclosure that can be ordered from SendCutSend (any of thelr processes), as a user
+separate design with no PCB changes
+Ri4 Complete firmware for every programmable device on the board, pinned and verifiable, with a user
+documented procedure to flash and to update It
+Architecture
+Compute: Raspberry Pi Compute Module 5 (CM4-compatible socket)
+
+* Decision: Raspberry P| CMS Lite, wireless (recommended ¢M5104000 4GB or CMS108000 8 GB) on the registry CM4socket
+module (2 * Hirose DF40C-100DS-0,4V(51)), BCM2712, 4 * Cortex-A76 @ 2.4 Griz, CM4 Lite wireless ( 644104000 ) also fits the
+socket and every Interface used here exists on both modules,
+
+« Why a compute module and not a chip-down S0C; the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic 8905/8922) are not sold through US distribution as bare parts; BCM2712 Is only publicly available as a Pl 5 /
+CM5, SoCs that are stocked at Digikey/Mouser (NXP I.MX 8M, TlAM62x) have no HAOS board support and would need an
+LPDDR4 layout with SI validation, CMS5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5,0 radio,
+PMIC and DDR In one US-stocked part (Digikey, Newark, Adafrult, SparkFun, PiShop.us), satisfying RI, R2, R6, R12, Home
+Assistant Yellow uses the same approach and the same carrier connector,
+
+
+RAW OCR / spec_030.txt / UNCORRECTED, MAY BE WRONG
+R13. =A second enclosure that can be ordered from SendCutSend (any of their processes), as a user
+separate design with no PCB changes
+R14 Complete firmware for every programmable device on the board, pinned and verifiable, with a user
+documented procedure to flash and to update It
+Architecture
+Compute: Raspberry Pi Compute Module 5 (CM4-compatible socket)
+
+* Decision: Raspberry Pi CMS Lite, wireless (recommended CM5104000 4GBor CM5108000 8 GB) on the registry CM4Ssocket
+module (2 * Hirose DF40C-100DS-0,4V(51)), BCM2712, 4 « Cortex-A76 @ 2,4 GHz, CM4 Lite wireless ( 6M4104000 ) also fits the
+socket and every interface used here exists on both modules,
+
+« Why acompute module and not a chip-down SoC; the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic $905/S922) are not sold through US distribution as bare parts; BCM2712 Is only publicly available as a Pi 5 /
+CM5, SoCs that are stocked at Digikey/Mouser (NXP 1,MX 8M, Tl AM62x) have no HAOS board support and would need an
+LPDDR4 layout with SI validation, CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5,0 radio,
+PMIC and DDR In one US-stocked part (Digikey, Newark, Adafrult, SparkFun, PiShop.us), satisfying RI, R2, R6, R12, Home
+Assistant Yellow uses the same approach and the same carrier connector,
+
+¢ HAOS support: haos_rpi5-64 (CM5, HAOS ® 14) and haos_rpi4-64 (CM4),
+
+
+RAW OCR / spec_031.txt / UNCORRECTED, MAY BE WRONG
+separate design with no PCB changes
+R14 Complete firmware for every programmable device on the board, pinned and verifiable, with a user
+documented procedure to flash and to update It
+Architecture
+Compute: Raspberry Pi Compute Module 5 (CM4-compatible socket)
+¢ Decision: Raspberry Pi CMS Lite, wireless (recommended CM5104000 4GBor CM5108000 8 GB) on the registry CM4Socket
+module (2 * Hirose DF40C-100DS-0,4V(51)), BCM2712, 4 x Cortex-A76 @ 2,4 GHz, CM4 Lite wireless ( €M4104000 ) also fits the
+socket and every interface used here exists on both modules,
+¢ Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+CMS, SoCs that are stocked at Digikey/Mouser (NXP I,MX 8M, Tl AM62x) have no HAOS board support and would need an
+LPDDR4 layout with SI validation, CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5,0 radio,
+PMIC and DDR in one US-stocked part (DigiKey, Newark, Adafruit, SpoarkFun, PiShop.us), satisfying R1, R2, R6, R12, Home
+Assistant Yellow uses the same approach and the same carrier connector,
+¢ HAOS support: haos_rpis-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4),
+Power
+
+
+RAW OCR / spec_032.txt / UNCORRECTED, MAY BE WRONG
+R14 Complete firmware for every programmable device on the board, pinned and verifiable, with a user
+documented procedure to flash and to update it
+Architecture
+Compute: Raspberry Pi Compute Module 5 (CM4-compatible socket)
+
+¢ Decision: Raspberry Pi CM5 Lite, wireless (recommended CM5104000 4GBor CM5108000 8 GB) on the registry CM4Socket
+module (2 x Hirose DF40C-100DS-0,4V(51)), BCM2712, 4 x Cortex-A76 @ 2,4 GHz, CM4 Lite wireless ( CM4104000 ) also fits the
+socket and every interface used here exists on both modules,
+
+e Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+CMS, SoCs that are stocked at DigikKey/Mouser (NXP I,MX 8M, Tl AM62x) have no HAOS board support and would need an
+LPDDR4 layout with SI validation, CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5,0 radio,
+PMIC and DDR in one US-stocked part (DigiKey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12. Home
+Assistant Yellow uses the same approach and the same carrier connector.
+
+¢ HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4),
+
+Power
+
+¢ Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected), Infineon CYPD3177 firmware-less PD sink, vbus_min =
+
+9 V, vbus_max = 20 V, sink_current = 3 A,Works with any 2 27 W PD charger (9 V/3 A, e.g, the official Raspberry Pi 27 W
+
+
+RAW OCR / spec_033.txt / UNCORRECTED, MAY BE WRONG
+documented procedure to flash and to update it
+Architecture
+Compute: Raspberry Pi Compute Module 5 (CM4-compatible socket)
+
+¢ Decision: Raspberry Pi CM5 Lite, wireless (recommended CM5104000 4 GB or CM5108000 8 GB) onthe registry CM4Socket
+module (2 x Hirose DF40C-100DS-0.4V(51)), BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( CM4104000 ) also fits the
+socket and every interface used here exists on both modules,
+
+e Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+CMS. SoCs that are stocked at Digikey/Mouser (NXP i,MX 8M, Tl AM62x) have no HAOS board support and would need an
+LPDDR¢4 layout with SI validation, CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5,0 radio,
+PMIC and DDR in one US-stocked part (DigiKey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12, Home
+Assistant Yellow uses the same approach and the same carrier connector.
+
+¢ HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4),
+
+Power
+
+e Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min =
+9 V, vbus_max = 20 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+the CYPD3177 FAULT pin.
+
+
+RAW OCR / spec_034.txt / UNCORRECTED, MAY BE WRONG
+Architecture
+Compute: Raspberry Pi Compute Module 5 (CM4-compatible socket)
+
+¢ Decision: Raspberry Pi CM5 Lite, wireless (recommended cm5104000 4 GBor CM5108000 8 GB) on the registry CM4Socket
+module (2 x Hirose DF40C-100DS-0.4V(51)), BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( CM4104000 ) also fits the
+socket and every interface used here exists on both modules,
+
+e Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+CM5. SoCs that are stocked at DigikKey/Mouser (NXP i.MX 8M, Tl AM62x) have no HAOS board support and would need an
+LPDDR¢4 layout with SI validation, CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5.0 radio,
+PMIC and DDR in one US-stocked part (DigikKey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12, Home
+Assistant Yellow uses the same approach and the same carrier connector.
+
+e HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4),.
+
+Power
+
+e Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min =
+9 V, vbus_max = 20 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and ared PWR FAULT LED is driven from
+the CYPD3177 FAULT pin.
+
+¢ VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by VBUS_FET_EN with the CY4533 EVK gate network (10 kQ ||1
+UF soft-start, 49.9 kQ || 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBU22A) on the receptacle side. Bulk capacitance before
+the contract < 10 pF (cSnkBulk); 47 uF electrolytic + buck input ceramics sit downstream of the switch (< 100 pF cSnkBulkPd),.
+
+
+RAW OCR / spec_035.txt / UNCORRECTED, MAY BE WRONG
+Architecture
+Compute: Raspberry Pi Compute Module 5 (CM4-compatible socket)
+
+e Decision: Raspberry Pi CM5 Lite, wireless (recommended CmM5104000 4 GB or CM5108000 8 GB) onthe registry CM4Socket
+module (2 x Hirose DF40C-100DS-0,4V(51)), BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( CM4104000 ) also fits the
+socket and every interface used here exists on both modules.
+
+e Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+CMS. SoCs that are stocked at DigikKey/Mouser (NXP i.MX 8M, TI AM62x) have no HAOS board support and would need an
+LPDDR4 layout with SI validation. CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5.0 radio,
+PMIC and DDR in one US-stocked part (Digikey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12. Home
+Assistant Yellow uses the same approach and the same carrier connector.
+
+e HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4).
+
+Power
+
+e Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min =
+9 V, vbus_max = 20 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+the CYPD3177 FAULT pin.
+
+¢ VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by VBUS_FET_EN with the CY4533 EVK gate network (10 kQ || 1
+UF soft-start, 49.9 kQ || 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBuU22A) on the receptacle side. Bulk capacitance before
+the contract < 10 uF (cSnkBulk); 47 uF electrolytic + buck input ceramics sit downstream of the switch (< 100 pF cSnkBulkPd).
+
+
+RAW OCR / spec_036.txt / UNCORRECTED, MAY BE WRONG
+Arcnitecture
+Compute: Raspberry Pi Compute Module 5 (CM4-compatible socket)
+
+e Decision: Raspberry Pi CM5 Lite, wireless (recommended cm5104000 4 GBor CM5108000 8 GB) on the registry CM4Socket
+module (2 x Hirose DF40C-100DS-0.4V(51)), BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( CM4104000 ) also fits the
+socket and every interface used here exists on both modules.
+
+e Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+CMS. SoCs that are stocked at Digikey/Mouser (NXP i.MX 8M, Tl AM62x) have no HAOS board support and would need an
+LPDDR4 layout with SI validation. CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5.0 radio,
+PMIC and DDR in one US-stocked part (Digikey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12. Home
+Assistant Yellow uses the same approach and the same carrier connector.
+
+e HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4).
+
+Power
+
+e Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min =
+9 V, vbus_max = 20 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+the CYPD3177 FAULT pin.
+
+¢ VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by VBUS_FET_EN with the CY4533 EVK gate network (10 kQ || 1
+UF soft-start, 49.9 kQ || 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBuU22A) on the receptacle side. Bulk capacitance before
+the contract < 10 uF (cSnkBulk); 47 uF electrolytic + buck input ceramics sit downstream of the switch (< 100 uF cSnkBulkPd).
+
+e +5V0: Tl TPS56637 6 A buck (registry reference design + layout fragment), 5.1 V, UVLO divider 7.5 V on/ 6.5 V off so it cannot
+
+
+RAW OCR / spec_037.txt / UNCORRECTED, MAY BE WRONG
+Compute: Raspberry Pi Compute Module 5 (CM4-compatible socket)
+
+e Decision: Raspberry Pi CM5 Lite, wireless (recommended cCm5104000 4 GB or CM5108000 8 GB) onthe registry CM4Socket
+module (2 x Hirose DF40C-100DS-0.4V(51)). BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( CM4104000 ) also fits the
+socket and every interface used here exists on both modules.
+
+e Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+CMS. SoCs that are stocked at Digikey/Mouser (NXP i.MX 8M, Tl AM62x) have no HAOS board support and would need an
+LPDDR4 layout with SI validation. CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5.0 radio,
+PMIC and DDR in one US-stocked part (DigikKey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12. Home
+Assistant Yellow uses the same approach and the same carrier connector.
+
+e HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4).
+
+Power
+
+e Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min =
+9 V, vbus_max = 20 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+the CYPD3177 FAULT pin.
+
+¢ VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by VBUS_FET_EN with the CY4533 EVK gate network (10 kQ || 1
+UF soft-start, 49.9 kQ || 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBuU22A) on the receptacle side. Bulk capacitance before
+the contract < 10 uF (cSnkBulk); 47 uF electrolytic + buck input ceramics sit downstream of the switch (< 100 uF cSnkBulkPd).
+
+e +5V0: Tl TPS56637 6 A buck (registry reference design + layout fragment), 5.1 V, UVLO divider 7.5 V on/ 6.5 V off so it cannot
+start on a5 V bus, forced-CCM (constant switching frequency keeps light-load ripple out of the audio band), PG0OD ona test
+point.
+
+
+RAW OCR / spec_038.txt / UNCORRECTED, MAY BE WRONG
+Compute: Raspberry Pi Compute Module 5 (CM4-compatible socket)
+
+e Decision: Raspberry Pi CM5 Lite, wireless (recommended cm5104000 4GBor CM5108000 8 GB) on the registry CM4Socket
+module (2 x Hirose DF40C-100DS-0.4V(51)). BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( CM4104000 ) also fits the
+socket and every interface used here exists on both modules.
+
+e Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+CMS. SoCs that are stocked at Digikey/Mouser (NXP i.MX 8M, Tl AM62x) have no HAOS board support and would need an
+LPDDR4 layout with SI validation. CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5.0 radio,
+PMIC and DDR in one US-stocked part (DigikKey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12. Home
+Assistant Yellow uses the same approach and the same carrier connector.
+
+e HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4).
+
+Power
+
+e Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min =
+9 V, vbus_max = 20 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+the CYPD3177 FAULT pin.
+
+¢ VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by VBUS_FET_EN with the CY4533 EVK gate network (10 kQ || 1
+UF soft-start, 49.9 kQ || 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBuU22A) on the receptacle side. Bulk capacitance before
+the contract < 10 uF (cSnkBulk); 47 uF electrolytic + buck input ceramics sit downstream of the switch (< 100 uF cSnkBulkPd).
+
+e +5V0: Tl TPS56637 6 A buck (registry reference design + layout fragment), 5.1 V, UVLO divider 7.5 V on/ 6.5 V off so it cannot
+start on a5 V bus, forced-CCM (constant switching frequency keeps light-load ripple out of the audio band), PG0OD ona test
+point.
+
+
+RAW OCR / spec_039.txt / UNCORRECTED, MAY BE WRONG
+Compute: Raspberry Pi Compute Module 5 (CM4-compatible socket)
+
+e Decision: Raspberry Pi CM5 Lite, wireless (recommended cm5104000 4GBor CM5108000 8 GB) on the registry CM4Socket
+module (2 x Hirose DF40C-100DS-0.4V(51)). BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( CM4104000 ) also fits the
+socket and every interface used here exists on both modules.
+
+e Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5/
+CM5. SoCs that are stocked at Digikey/Mouser (NXP i.MX 8M, Tl AM62x) have no HAOS board support and would need an
+LPDDR4 layout with SI validation. CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5.0 radio,
+PMIC and DDR in one US-stocked part (DigikKey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1,R2, R6, R12. Home
+Assistant Yellow uses the same approach and the same carrier connector.
+
+e HAOS support: haos_rpi5-64 (CM5, HAOS 214) and haos_rpi4-64 (CM4).
+
+Power
+
+e Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min =
+9 V, vbus_max = 20 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+the CYPD3177 FAULT pin.
+
+¢ VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by VBUS_FET_EN with the CY4533 EVK gate network (10 kQ ||1
+UF soft-start, 49.9 kQ || 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBuU22A) on the receptacle side. Bulk capacitance before
+the contract < 10 uF (cSnkBulk); 47 uF electrolytic + buck input ceramics sit downstream of the switch (< 100 uF cSnkBulkPd).
+
+e +5V0: Tl TPS56637 6 A buck (registry reference design + layout fragment), 5.1 V, UVLO divider 7.5 V on/ 6.5 V off so it cannot
+start ona 5 V bus, forced-CCM (constant switching frequency keeps light-load ripple out of the audio band), PGOOD ona test
+point.
+
+
+RAW OCR / spec_040.txt / UNCORRECTED, MAY BE WRONG
+weet we TM wwe ' » A a: wwe. ews IV EWI ww Al IA Ne dh at A hh Ll Td VV Nw
+
+e Decision: Raspberry Pi CM5 Lite, wireless (recommended cCm5104000 4GBor CM5108000 8 GB) onthe registry CM4Socket
+module (2 x Hirose DF40C-100DS-0.4V(51)). BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( cM4104000 ) also fits the
+socket and every interface used here exists on both modules.
+
+e Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+CM5. SoCs that are stocked at Digikey/Mouser (NXP i.MX 8M, Tl AM62x) have no HAOS board support and would need an
+LPDDR4 layout with SI validation. CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5.0 radio,
+PMIC and DDR in one US-stocked part (Digikey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12. Home
+Assistant Yellow uses the same approach and the same carrier connector.
+
+e HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4).
+
+Power
+
+e Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min =
+9 V, vbus_max = 20 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+the CYPD3177 FAULT pin.
+
+¢ VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by VBUS_FET_EN with the CY4533 EVK gate network (10 kQ ||1
+UF soft-start, 49.9 kQ | 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBJ22A) on the receptacle side. Bulk capacitance before
+the contract < 10 uF (cSnkBulk); 47 uF electrolytic + buck input ceramics sit downstream of the switch (< 100 uF cSnkBulkPd).
+
+e +5V0: Tl TPS56637 6 A buck (registry reference design + layout fragment), 5.1 V, UVLO divider 7.5 V on/ 6.5 V off so it cannot
+start ona 5 V bus, forced-CCM (constant switching frequency keeps light-load ripple out of the audio band), PGOOD ona test
+point.
+
+
+RAW OCR / spec_041.txt / UNCORRECTED, MAY BE WRONG
+e Decision: Raspberry Pi CM5 Lite, wireless (recommended Cm5104000 4 GB or CM5108000 8 GB) onthe registry CM4Socket
+module (2 x Hirose DF40C-100DS-0.4V(51)). BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( CM4104000 ) also fits the
+socket and every interface used here exists on both modules.
+
+e Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+CMS. SoCs that are stocked at Digikey/Mouser (NXP i.MX 8M, Tl AM62x) have no HAOS board support and would need an
+LPDDR4 layout with SI validation. CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5.0 radio,
+PMIC and DDR in one US-stocked part (DigiKey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12. Home
+Assistant Yellow uses the same approach and the same carrier connector.
+
+e HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4).
+
+Power
+
+e Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min =
+9 V, vbus_max = 20 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+the CYPD3177 FAULT pin.
+
+¢ VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by VBUS_FET_EN with the CY4533 EVK gate network (10 kQ || 1
+UF soft-start, 49.9 kQ || 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBuU22A) on the receptacle side. Bulk capacitance before
+the contract < 10 UF (cSnkBulk); 47 pF electrolytic + buck input ceramics sit downstream of the switch (< 100 uF cSnkBulkPd).
+
+e +5V0: Tl TPS56637 6 A buck (registry reference design + layout fragment), 5.1 V, UVLO divider 7.5 V on/ 6.5 V off so it cannot
+start ona5 V bus, forced-CCM (constant switching frequency keeps light-load ripple out of the audio band), PGOOD ona test
+point.
+
+
+RAW OCR / spec_042.txt / UNCORRECTED, MAY BE WRONG
+e Decision: Raspberry Pi CM5 Lite, wireless (recommended cCm5104000 4GBor CM5108000 8 GB) onthe registry CM4Socket
+module (2 x Hirose DF40C-100DS-0.4V(51)). BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( CM4104000 ) also fits the
+socket and every interface used here exists on both modules.
+
+e Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+CM5. SoCs that are stocked at Digikey/Mouser (NXP i.MX 8M, TI AM62x) have no HAOS board support and would need an
+LPDDR4 layout with SI validation. CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5.0 radio,
+PMIC and DDR in one US-stocked part (Digikey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1,R2, R6, R12. Home
+Assistant Yellow uses the same approach and the same carrier connector.
+
+e HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4).
+
+Power
+
+e Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min =
+9 V, vbus_max = 20 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+the CYPD3177 FAULT pin.
+
+¢ VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by VBUS_FET_EN with the CY4533 EVK gate network (10 kQ ||1
+UF soft-start, 49.9 kQ || 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBuU22A) on the receptacle side. Bulk capacitance before
+the contract < 10 uF (cSnkBulk); 47 uF electrolytic + buck input ceramics sit downstream of the switch (< 100 uF cSnkBulkPd).
+
+e +5V0: Tl TPS56637 6 A buck (registry reference design + layout fragment), 5.1 V, UVLO divider 7.5 V on/ 6.5 V off so it cannot
+start ona 5 V bus, forced-CCM (constant switching frequency keeps light-load ripple out of the audio band), PGOOD ona test
+point.
+
+
+RAW OCR / spec_043.txt / UNCORRECTED, MAY BE WRONG
+e Decision: Raspberry Pi CM5 Lite, wireless (recommended cm5104000 4 GBor CM5108000 8 GB) onthe registry CM4Socket
+module (2 x Hirose DF40C-100DS-0.4V(51)). BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( CM4104000 ) also fits the
+socket and every interface used here exists on both modules.
+
+e Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+CM5. SoCs that are stocked at Digikey/Mouser (NXP i.MX 8M, TI AM62x) have no HAOS board support and would need an
+LPDDR4 layout with SI validation. CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5.0 radio,
+PMIC and DDR in one US-stocked part (DigiKey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12. Home
+Assistant Yellow uses the same approach and the same carrier connector.
+
+e HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4).
+
+Power
+
+e Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min =
+9 V, vbus_max = 20 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+the CYPD3177 FAULT pin.
+
+¢ VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by VBUS_FET_EN with the CY4533 EVK gate network (10 kQ || 1
+UF soft-start, 49.9 kQ || 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBuU22A) on the receptacle side. Bulk capacitance before
+the contract < 10 UF (cSnkBulk); 47 pF electrolytic + buck input ceramics sit downstream of the switch (< 100 uF cSnkBulkPd).
+
+e +5V0: Tl TPS56637 6 A buck (registry reference design + layout fragment), 5.1 V, UVLO divider 7.5 V on/ 6.5 V off so it cannot
+start ona5 V bus, forced-CCM (constant switching frequency keeps light-load ripple out of the audio band), PGOOD ona test
+point.
+
+
+RAW OCR / spec_044.txt / UNCORRECTED, MAY BE WRONG
+e Decision: Raspberry Pi CM5 Lite, wireless (recommended cm5104000 4GBor CM5108000 8 GB) onthe registry CM4Socket
+module (2 x Hirose DF40C-100DS-0.4V(51)). BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( CM4104000 ) also fits the
+socket and every interface used here exists on both modules.
+
+e Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+CM5. SoCs that are stocked at Digikey/Mouser (NXP i.MX 8M, TI AM62x) have no HAOS board support and would need an
+LPDDR4 layout with SI validation. CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5.0 radio,
+PMIC and DDR in one US-stocked part (DigiKey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12. Home
+Assistant Yellow uses the same approach and the same carrier connector.
+
+e HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4).
+
+Power
+
+e Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min =
+9 V, vbus_max = 20 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+the CYPD3177 FAULT pin.
+
+¢ VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by VBUS_FET_EN with the CY4533 EVK gate network (10 kQ || 1
+UF soft-start, 49.9 kQ || 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBuU22A) on the receptacle side. Bulk capacitance before
+the contract < 10 uF (cSnkBulk); 47 uF electrolytic + buck input ceramics sit downstream of the switch (< 100 uF cSnkBulkPd).
+
+e +5V0: Tl TPS56637 6 A buck (registry reference design + layout fragment), 5.1 V, UVLO divider 7.5 V on/ 6.5 V off so it cannot
+start ona5 V bus, forced-CCM (constant switching frequency keeps light-load ripple out of the audio band), PGOOD ona test
+point.
+
+
+RAW OCR / spec_045.txt / UNCORRECTED, MAY BE WRONG
+e Decision: Raspberry Pi CM5 Lite, wireless (recommended cm5104000 4 GBor CM5108000 8 GB) onthe registry CM4Socket
+module (2 x Hirose DF40C-100DS-0.4V(51)). BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( CM4104000 ) also fits the
+socket and every interface used here exists on both modules.
+
+e Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+CM5. SoCs that are stocked at DigikKey/Mouser (NXP i.MX 8M, Tl AM62x) have no HAOS board support and would need an
+LPDDR4 layout with SI validation. CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5.0 radio,
+PMIC and DDR in one US-stocked part (Digikey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12. Home
+Assistant Yellow uses the same approach and the same carrier connector.
+
+e HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4).
+
+Power
+
+e Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min =
+9 V, vbus_max = 20 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+the CYPD3177 FAULT pin.
+
+¢ VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by VBUS_FET_EN with the CY4533 EVK gate network (10 kQ || 1
+UF soft-start, 49.9 kQ || 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBu22A) on the receptacle side. Bulk capacitance before
+the contract < 10 uF (cSnkBulk); 47 pF electrolytic + buck input ceramics sit downstream of the switch (< 100 uF cSnkBulkPd).
+
+e +5V0: Tl TPS56637 6 A buck (registry reference design + layout fragment), 5.1 V, UVLO divider 7.5 V on/ 6.5 V off so it cannot
+start ona 5 V bus, forced-CCM (constant switching frequency keeps light-load ripple out of the audio band), PGOOD ona test
+point.
+
+
+RAW OCR / spec_046.txt / UNCORRECTED, MAY BE WRONG
+e Decision: Raspberry Pi CM5 Lite, wireless (recommended CmM5104000 4GBor CM5108000 8 GB) onthe registry CM4Socket
+module (2 x Hirose DF40C-100DS-0.4V(51)). BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( cM4104000 ) also fits the
+socket and every interface used here exists on both modules.
+
+e Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5 /
+CM5. SoCs that are stocked at Digikey/Mouser (NXP i.MX 8M, TI AM62x) have no HAOS board support and would need an
+LPDDR4 layout with SI validation. CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5.0 radio,
+PMIC and DDR in one US-stocked part (DigiKey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12. Home
+Assistant Yellow uses the same approach and the same carrier connector.
+
+e HAOS support: haos_rpi5-64 (CM5, HAOS 214) and haos_rpi4-64 (CM4).
+
+Power
+
+e Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min =
+9 V, vbus_max = 20 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+the CYPD3177 FAULT pin.
+
+¢ VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by VBUS_FET_EN with the CY4533 EVK gate network (10 kQ || 1
+UF soft-start, 49.9 kQ || 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBu22A) on the receptacle side. Bulk capacitance before
+the contract < 10 uF (cSnkBulk); 47 uF electrolytic + buck input ceramics sit downstream of the switch (< 100 uF cSnkBulkPd).
+
+e +5V0: Tl TPS56637 6 A buck (registry reference design + layout fragment), 5.1 V, UVLO divider 7.5 V on/ 6.5 V off so it cannot
+start on a5 V bus, forced-CCM (constant switching frequency keeps light-load ripple out of the audio band), PG0OD ona test
+point.
+
+
+RAW OCR / spec_047.txt / UNCORRECTED, MAY BE WRONG
+e Decision: Raspberry Pi CM5 Lite, wireless (recommended Cm5104000 4GBor CM5108000 8 GB) on the registry CM4Socket
+module (2 x Hirose DF40C-100DS-0.4V(51)). BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless ( CM4104000 ) also fits the
+socket and every interface used here exists on both modules.
+
+e Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM2711/BCM2712, Rockchip
+RK3566/68, Amlogic S905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi 5/
+CMS. SoCs that are stocked at DigikKey/Mouser (NXP i.MX 8M, Tl AM62x) have no HAOS board support and would need an
+LPDDR4 layout with SI validation. CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 5.0 radio,
+PMIC and DDR in one US-stocked part (DigiKey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12. Home
+Assistant Yellow uses the same approach and the same carrier connector.
+
+e HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CMA).
+
+Power
+
+e Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, vbus_min =
+9 V, vbus_max = 20 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+supply); 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+the CYPD3177 FAULT pin.
+
+* VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by vBUS_FET_EN with the CY4533 EVK gate network (10 kQ || 1
+uF soft-start, 49.9 kQ || 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBuU22A) on the receptacle side. Bulk capacitance before
+the contract < 10 pF (cSnkBulk); 47 uF electrolytic + buck input ceramics sit downstream of the switch (< 100 uF cSnkBulkPd).
+
+e +5V0: Tl TPS56637 6 A buck (registry reference design + layout fragment), 5.1 V, UVLO divider 7.5 V on/ 6.5 V off so it cannot
+start on a5 V bus, forced-CCM (constant switching frequency keeps light-load ripple out of the audio band), PGOOD ona test
+point.
+
+
+RAW OCR / spec_048.txt / UNCORRECTED, MAY BE WRONG
+Computes Raspberry Pi Compute Module 5 (CM4-compatible socket)
+
+« Decision: Raspberry Pi CMS Lite, wireless (recommended CM5104000 4GBor CM5108000 8 GB) on the registry CMsSocket
+module (2 x Hirose DF40C-100DS-0.4V(51)), BCM2712, 4 x Cortex-A76 @ 2,4 GHz, CM4 Lite wireless ( 04194000 ) also fits the
+socket and every interface used here exists on both modules.
+
+« Why acompute module and not a chip-down SoC: the SoCs HAOS officially supports (Broadcom BCM271N/BCM2712, Rockchip
+RK3566/68, Amiogic $905/S922) are not sold through US distribution as bare parts; BCM2712 is only publicly available as a Pi5/
+CMS. SoCs that are stocked at Digikey/Mouser (NXP i.MX 8M, Tl AM62x) have no HAOS board support and would need an
+LPDDR¢4 layout with SI validation. CM5 gives an HAOS-supported, FCC-modular-certified dual-band Wi-Fi 5 + Bluetooth 3.0 radio,
+PMIC and DDR in one US-stocked part (DigikKey, Newark, Adafruit, SoarkFun, PiShop.us), satisfying R1, R2, R6, R12. Home
+Assistant Yellow uses the same approach and the same carrier connector.
+
+* HAOS support: haos_rpi5-64 (CM5, HAOS 2 14) and haos_rpi4-64 (CM4).
+
+Power
+
+* Input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected). Infineon CYPD3177 firmware-less PD sink, wbvs_min =
+? W. wows_max = 28 V, sink_current = 3 A.Works with any 2 27 W PD charger (9 V/3 A, e.g. the official Raspberry Pi 27 W
+supply): 45 W+ recommended. 5 V-only sources are rejected: the main switch stays off and a red PWR FAULT LED is driven from
+the CYPD3177 FAULT pin.
+
+* VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs driven by VBUS_FET_EN with the CY4533 EVK gate network (10kQ}1
+uF soft-start, 49.9 kQ |] 10 V Zener V_GS clamp). 22 V-standoff TVS (SMBuU22A) on the receptacle side. Bulk capacitance before
+the contract < 10 uF (cSnkBulk); 47 pF electrolytic + buck input ceramics sit downstream of the switch (< 100 pF cSnkBulkPa).
+
+* +5V0: Ti TPS56637 6 A buck (registry reference design + layout fragment), 5.1 V, UVLO divider 7.5 V on/ 6.5 V off so it cannot
+staston a5 V bus, forced-CCM (constant switching frequency keeps light-load ripple out of the audio band), PGOOD ona test
+pomt
+
+
+RAW OCR / spec_049.txt / UNCORRECTED, MAY BE WRONG
+SSSA!
+
+SW‘ EA HMM ANH HAHA EAA HHA def)
+
+SSSR RRNA ANRRRAA HO A A AO MOM“
+RSERVCCAAIAKA Ww WONNRENA HO ATLA LAM 44 Proprio am
+BPI ®QQqn MOAR AAA AA HANH AAA
+
+> SRR OR HA HR HE HHA WY WEP APE EPO
+DEL EAWEASEQAWNOH QQ AQAA AGE LALA WA WAM YMA D9 PPE? LLL AAP
+RES RSS RRR ON NRG AUEENON IM, AAAS) WRAY! IWLD LIE LL OE ADL Lc
+SR PRA CRRA UN MALE RUPE POO WNW AOL DL LOMO —— BEDE at AE
+SL SE RRA NRUUAEK, ALAN SDVEW), VDA, ELEY FEAL
+SSSA ASSP ANT VHS MN Cal'|E! CONNGCLOL,
+
+eee ees Ci AOS >) and daos_rpi4-64 (CM4).
+
+=
+
+—E SESS eta => power aniy. D+/D- unconnected). Infineun C3377 ree SS Ee
+2 secoerest = = Works with any 2 27 W PD charge @VS3 = SEES
+a ass De sss we rejected: the main swt} Sas dP eRe SEES See
+ST 2a ae
+
+ee > BE LILLAP | GLI AA br CNP FET NIVON DY VARS FEY A RRO OOO AOS ED
+ELL NEDA SLE 6 hy ithlyy, 71) SAAHIATL IVR (RAINDDA) DALE RAVNVRE RE AALS
+ABP LORE! ASL SY SE GALL fit 1 HUEY INHUL BBLAIIER RR RWWA RWWA LMS
+
+iene ys dir oh HHAVHUL EARIVBNLS, BY RAR RS RARE LNAY. WON:
+PEALE MME SI MME MMA NN HKUBILY VAAN WN WOWRBWNV VMS. WM ABs
+S02
+
+
+RAW OCR / spec_050.txt / UNCORRECTED, MAY BE WRONG
+ae ' ele nig Si Coie is ea eee
+as Pisa ee ee Fries rss |
+Picea = ees ee) Sate teers tar iutae orien dae De: aehtue! eee poate ane ger)
+hp tonite St em Ary fas ne cee cea: aaa eee Pte e te ok aC
+i : A ptaee a ye se i Peer | Bt Ak I es : sul Peeriene ' f Ls se, a : eee eae ares ot Cae a eh le
+ee va eae ate th ae Et of ane PP bie shyats pea ve es | lee Weak ete
+Ste ay BaD Wiehe hey sae eh se ete po ee aes Geese is pos eB oe ae ss
+ia oe Bereta ean % Hee ie, ae oe Fyre oe Lee at? ae. is oy ;
+Beat aces | See See natant ve erie ae eee st cere pas eae ee hoe Sale
+ae B aed ate ee seaephey Oe yee Bea Pee Gos a Doak aa eas Deine ra fs ee es
+oP ewe as Siete gr Sees oa ener Sea ey Sock
+eh ek i oe eee my eg eae EMe ooss cp anteet ta an ae hee ers
+ae ee Meera ss Cee nee ae
+Ree ae ee ee getter as ee Cee
+re: Sena piu aea es Eee te eo ae
+ee ree Cay ces Relay ea ek Bae pe ie tee seca pacoas
+pereiee tae ag ay See Ns Pe eae rE ts ad ens pained Sar ie Ata Pag bei ae
+ey Re tas SA eet Ue aes eae i ty see ee me
+ay ves Seep raheem the aie. Sider, aa ver ac = ee ar. 7 le tears on Hi! she eae 4 ion 5 si ‘ ie =" 7 : Meal erates
+i ee i 4 Re, Peet ee Renton in rey ee ko eee ; i ees ae phe ages Ae 1% ve aa, Pe % my pe eae * vd i pete oy M omer = on
+: ke ¥ ea ; a ae: Ay : : ¢ a. a3 Pcatin ee Wes Lae oh peter a " ; A : a yes tae
+nee yee eeal rete PR Ae ees re Sn ie ae ae:
+eee Pei ee, as a. Gear Reece: Eee ae Ss Ses ee Pies
+tt a on “ _ oe na Le, J a s ag — Lo ee hoe an wry J cm anor, i fae 7 a pir st a hd 4 ai Ug i >
+aa Sea ei hres! rele ost ac MES UE e fe alg) Peat, tak ie bi Bee } ae ao oe Se ie
+ae: eect or iara ae eke ; a ea ape wee eee eS Be pet ee as pent en hice
+es ne coe ; as bk oe ty pas th tre ifr Pe es i ‘ far mt i, pa hae ao iC a >, Saebey | put - ary piety os atc. § =< )
+oe a oo He Eo erty ae = S 1 We ae ¢ alee ae i ea ea ace ee ee fhe a ti “1 . Pad Us Ls ae Lege y me" -—y bl Pes neo ee
+Ae ait oe je ERS ak ER\uh) eee ee ee ek eae atu Be pee ge an Ea ape cone apa xoeas
+toe eh apatat cone ame ated ee tien ra gee a eae wae NW CE ie
+Se sae oe ta ea a ote eas pitas ae ate at ee ven ear
+ee ae i a ale Le taco me pe cs Pade aa arid - ca th a, ; fage gt Shoe - a Ss
+eee eee erat nny ines Foes oa oe a we
+oe Se se ikl Susie. he Pan te natn ote ai ge
+ee pettg area ree ah oes ane Nii
+eT ks bole, a ee
+e Pe ee
+
+
+RAW OCR / spec_051.txt / UNCORRECTED, MAY BE WRONG
+ee a
+oy oa nee | at rhe Spe Sian an aan tn oh Tite
+erat ey oo ey ae) Ese x tien eae oa: Ae oe eceney
+Se hy ; are ea it ile a « i: 7 are 7 ane ” i 4 2% ‘ee apie kA hy AS po yt a eee -_
+a a Soa ore ect ee re ee ae See \eiet Re ee Scene
+cng athe wera ares Pee iat hal Sree Ponies ane Rte ae oe Sie Yaa
+ics Hee ae bee ee et ee ere aera fe
+Na ee ents ea eee Pee oN ee ee
+ao Pe ee ee Pte ee ae Cee oe cree
+—— eee an 2 a a eee ae oe rants ee
+ey Bh a ene ee eacaeoae ai re eee
+ee ear ae ee eg ha
+fae ee ae
+ree us ty ee een fg See gine Pitas a ete Ce ee Fee a ee ites or
+ie ee ee ee)
+Te herd! ona a ae he cate ee ee fore a) Car igo Lishhe bere ca) bee = BAe eae ses tae eis
+aNowee Reha: Seta Se ae aie Teen i at kt nih a pte ey tone ti P ae cette cs ieee in
+as ee Chaat eee ete ake np a eke eee a ahh igre ity oe we
+St ie ans Frat Nes tes ER RE pa eee ees he ee aera ee
+ee cae Bh Pe ie oo Pecan Pe ie es acl aie ‘ 2s a be
+ays ate rita Pic) eee leet oe ane a ain ie et ee ote, eek ees se: :
+sr om — aig : = : Pi. : ne Th : _ ee = Heme = 7 - ; : A a oa : ae ki _ i ey, Tice ai i
+es ea 2 pus tinge a : eet i aes ac is en mt Ss Hae Stak Eos Se ae
+ee ee ao eli bos ie pis ee, eee te eee Pe pie
+i : he : oC sore aoe cs ae Gee Meret eke me neiteg hee ty he Pie ee noe
+ae ese on oe he ree ee Se ay Mire teen Bit. Mgt le ees re ee Fads Wh Be dar cog Ph
+Pee ees ERAT Med es ey einer aia gt, Pana sare TE = ae
+eo ee cs
+arenes Mode Teor: Hise ei a ate tes eae sans SS ea sy oe ge Beet AS alte Ae oe en
+sft aE te aN Pook eee eee re a ee ae Gage eee est mee erties
+ne aie a ea ee eae ee a ne
+ee een eee Be ee eer era eee a ea pean ms: fae F eg eet a3
+
+
+RAW OCR / spec_052.txt / UNCORRECTED, MAY BE WRONG
+.

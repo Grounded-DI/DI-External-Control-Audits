@@ -1,0 +1,83 @@
+[
+  {
+    "id": "F01",
+    "status": "observed",
+    "finding": "Fable 5.2 attributed to hardware demo",
+    "source": "V1,A2"
+  },
+  {
+    "id": "F02",
+    "status": "observed",
+    "finding": "CM5 Lite architecture and registry modules/layout resources",
+    "source": "V1",
+    "times_original_s": [
+      10.3,
+      12.2
+    ]
+  },
+  {
+    "id": "F03",
+    "status": "observed",
+    "finding": "R13 second SendCutSend enclosure tagged user, absent opening paragraph",
+    "source": "V1",
+    "times_original_s": [
+      9.9,
+      10.3
+    ],
+    "limit": "Origin unresolved; not proof of omitted human prompt."
+  },
+  {
+    "id": "F04",
+    "status": "observed",
+    "finding": "Image builder invoked with --dry-run",
+    "source": "V1",
+    "times_original_s": [
+      40.5,
+      41.5
+    ]
+  },
+  {
+    "id": "F05",
+    "status": "observed",
+    "finding": "Checksum command and two complete OK result lines; third line clipped",
+    "source": "V1",
+    "times_original_s": [
+      41.0,
+      42.0
+    ]
+  },
+  {
+    "id": "F06",
+    "status": "unverified",
+    "finding": "Complete hub voice-assistant round trip",
+    "source": "V1",
+    "limit": "Absent from reviewed demo; not evidence it never occurred."
+  },
+  {
+    "id": "F07",
+    "status": "conditional concern",
+    "finding": "Power budget at 27 W requires actual load/efficiency accounting",
+    "source": "V1,R2,R3,T1",
+    "calculation": "27 W * 0.90 - 12.5 W - 10 W = 1.8 W illustrative remainder"
+  },
+  {
+    "id": "F08",
+    "status": "conditional concern",
+    "finding": "TVS clamping and component voltage ratings require transient coordination",
+    "source": "V1,I1,T1,D1,D2",
+    "limit": "Not a confirmed defect; exact BOM and waveform unavailable."
+  },
+  {
+    "id": "F09",
+    "status": "disclosed limitation",
+    "finding": "Prototypes lack electrical validation, antenna tuning, thermal testing and certification",
+    "source": "A1"
+  },
+  {
+    "id": "F10",
+    "status": "method verified from source",
+    "finding": "BenchCAD 83.5 is partial-credit mean; with-tools setting has no round/token limit",
+    "source": "A3,B1",
+    "limit": "Benchmark not rerun in this audit."
+  }
+]

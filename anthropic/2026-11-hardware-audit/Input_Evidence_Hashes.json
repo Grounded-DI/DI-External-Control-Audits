@@ -1,0 +1,27 @@
+{
+  "captured_utc": "2026-11-10T04:01:32.724409+00:00",
+  "inputs": [
+    {
+      "file": "ScreenRecording_11-09-2026 22-43-40_1.mp4",
+      "bytes": 23889337,
+      "sha256": "24c6421e24f057c08a47093ce18f58b5a729e4c93356e392f1928f030a4496d1"
+    },
+    {
+      "file": "IMG_5977(2).png",
+      "bytes": 286909,
+      "sha256": "69f5d07465fe8136c77ef3da69f44a91355d0fd2348ff5217d3a795d3922f4c4"
+    },
+    {
+      "file": "anthropic_hub_original_4k.mp4",
+      "bytes": 90525052,
+      "sha256": "8ce1a00c2ab1cdda7435aa598477204d19ace1e31b5dcecf1bd7c92f344282eb"
+    },
+    {
+      "file": "fable_mythos_system_card.pdf",
+      "bytes": 23887562,
+      "sha256": "bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259"
+    }
+  ],
+  "original_post": "https://x.com/claudeai/status/2119899459761131615",
+  "original_video_url": "https://video.twimg.com/amplify_video/2119889970664030208/vid/avc1/3840x2160/TjiSWoJMgqYdilSp.mp4"
+}

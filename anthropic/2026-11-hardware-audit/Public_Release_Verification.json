@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "title": "Anthropic hardware demo evidence audit",
+  "audit_date": "2026-11-09",
+  "release_date": "2026-11-10",
+  "classification": "public source analysis and reported observations",
+  "independent_hardware_test": false,
+  "independent_replay_of_underlying_session": false,
+  "harness_comparison_established": false,
+  "source_video_redistributed": false,
+  "source_video_url": "https://x.com/claudeai/status/2119899459761131615",
+  "selected_frames_included": true,
+  "appendix_note": "Appendix preserved as supplied; see README for subsequent process clarification. The earlier assistant reported OCR of 102 sampled frames at 2 fps and withdrew its every-distinct-frame claim; execution logs were not independently verified.",
+  "limitations": ["No physical unit inspected or bench test performed", "Prompt provenance remains unresolved", "Displayed dry run does not establish operation or exclude other tests", "Rebuild script requires unavailable inputs", "Checksums establish file identity, not truth or provenance"],
+  "rights": "Third-party rights remain with their respective owners; no license to private Grounded DI implementation, patents, or trademarks is granted.",
+  "checksums": "SHA256SUMS.txt"
+}

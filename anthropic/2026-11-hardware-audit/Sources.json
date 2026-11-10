@@ -1,0 +1,98 @@
+[
+  {
+    "id": "V1",
+    "title": "Claude official X post and original video",
+    "url": "https://x.com/claudeai/status/2119899459761131615",
+    "notes": "Video published November 9, 2026, 21:06:31 UTC. Source of timestamped excerpts; user supplied substantially the same footage in a phone recording."
+  },
+  {
+    "id": "A1",
+    "title": "Anthropic: Testing Claude on real-world electronics design",
+    "url": "https://www.anthropic.com/research/claude-electronics-design",
+    "notes": "November 9, 2026; prototype limitations, human construction/testing, commercial relationship and tooling disclosures."
+  },
+  {
+    "id": "A2",
+    "title": "Anthropic: Claude Fable 5.2 and Mythos 5.2",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "notes": "November 9, 2026; model attribution and launch claims."
+  },
+  {
+    "id": "A3",
+    "title": "Anthropic: Fable 5.2 / Mythos 5.2 system card",
+    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card",
+    "notes": "Section 8.13.2, printed pages 232-234; retrieved PDF and extracted text locally. BenchCAD methodology."
+  },
+  {
+    "id": "R1",
+    "title": "Raspberry Pi: Compute Module hardware",
+    "url": "https://www.raspberrypi.com/documentation/computers/compute-module.html",
+    "notes": "CM5 architecture and form factor."
+  },
+  {
+    "id": "R2",
+    "title": "Raspberry Pi: Compute Module 5 datasheet",
+    "url": "https://pip-assets.raspberrypi.com/categories/944-raspberry-pi-compute-module-5/documents/RP-008180-DS-4-cm5-datasheet.pdf",
+    "notes": "USB interfaces and Appendix B: CM4/CM5 differences, power budget."
+  },
+  {
+    "id": "R3",
+    "title": "Raspberry Pi: USB Power Delivery on Raspberry Pi 5",
+    "url": "https://pip-assets.raspberrypi.com/categories/685-app-notes-guides-whitepapers/documents/RP-009856-WP-1-USB%20Power%20delivery%20on%20Raspberry%20Pi%205.pdf",
+    "notes": "Official 27 W supply includes a 9 V / 3 A profile."
+  },
+  {
+    "id": "H1",
+    "title": "Home Assistant: Yellow gets CM5 support in HAOS 14",
+    "url": "https://www.home-assistant.io/blog/2024/11/27/home-assistant-yellow-gets-cm5-support/",
+    "notes": "Published November 27, 2024. Existing compute-module route and boot caveats."
+  },
+  {
+    "id": "H2",
+    "title": "Home Assistant: Supported boards",
+    "url": "https://contributors.home-assistant.io/os/operating-system/boards/",
+    "notes": "Build targets and board support; SoC support is not blanket support for any custom carrier."
+  },
+  {
+    "id": "H3",
+    "title": "Home Assistant: Create a personality with AI",
+    "url": "https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/",
+    "notes": "Existing Anthropic conversation integration; STT/TTS are separate pipeline components."
+  },
+  {
+    "id": "I1",
+    "title": "Infineon: CYPD3177 datasheet",
+    "url": "https://www.infineon.com/assets/row/public/documents/non-assigned/49/infineon-cypd3177-24lqxq-datasheet-en.pdf",
+    "notes": "Power-contract gating, fault behavior and 30 V VBUS absolute maximum."
+  },
+  {
+    "id": "T1",
+    "title": "Texas Instruments: TPS56637 datasheet",
+    "url": "https://www.ti.com/lit/gpn/TPS56637",
+    "notes": "4.5-28 V operation, 6 A rating, 32 V VIN absolute maximum, FCCM mode."
+  },
+  {
+    "id": "D1",
+    "title": "Diodes: DMP3018SFV datasheet",
+    "url": "https://www.diodes.com/_files/datasheets/DMP3018SFV.pdf",
+    "notes": "30 V magnitude drain-source rating; avalanche and thermal ratings are conditional."
+  },
+  {
+    "id": "D2",
+    "title": "Diodes: SMBJ22A product specifications",
+    "url": "https://www.diodes.com/part/view/SMBJ22A",
+    "notes": "22 V standoff; 35.5 V maximum clamp at specified peak pulse current. Exact BOM manufacturer not disclosed in the video."
+  },
+  {
+    "id": "B1",
+    "title": "BenchCAD 2 repository",
+    "url": "https://github.com/BenchCAD-org/benchcad-2-main",
+    "notes": "Core reconstruction tasks, deterministic scoring, version and harness distinctions."
+  },
+  {
+    "id": "P1",
+    "title": "Diode Computers",
+    "url": "https://www.diode.computer/",
+    "notes": "Partner describes its circuit-board design, checking, fabrication and assembly platform."
+  }
+]

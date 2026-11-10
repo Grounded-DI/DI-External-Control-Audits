@@ -15,4 +15,6 @@ Public engineering audits of AI control systems, including source analysis, repl
 
 - [OpenAI Agents SDK approval audit — October 2026](openai/2026-10-control-audit/README.md): public research book, machine-readable text, and release verification examining documented approval scope and local synthetic handoff controls.
 
+- [Anthropic hardware demo evidence audit — November 2026](anthropic/2026-11-hardware-audit/README.md): source analysis, selected evidence, machine-readable findings, and Appendix A.
+
 -GROUNDED DI LLC 

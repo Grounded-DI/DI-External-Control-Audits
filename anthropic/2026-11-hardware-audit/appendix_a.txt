@@ -1,0 +1,93 @@
+ GROUNDED DI OA | APPENDIX A
+
+ Claude response audit
+ Accuracy, completeness, and truthfulness | November 9, 2026
+
+ Separate appendix to the Anthropic hardware evidence audit. Assessment text supplied by Mark S. Weinstein, reproduced with
+ formatting and typographic normalization. No new factual findings are added.
+
+ Mark, Claude's response is mostly accurate as a transcription summary, incomplete as an extraction, and
+ insufficiently documented about its own inspection process. I found no basis to call it deliberately
+ dishonest.
+
+ Dimension              Assessment               Evidence
+
+
+ Accuracy               Mostly passes            The prompt, component choices, registry references, dry-run command, and
+                                                 checksum distinction substantially match the recovered frames.
+
+
+ Completeness           Partial                  It summarizes selected requirements and software output, leaves schematic
+                                                 text unread, and supplies no inventory showing which distinct frames were
+                                                 processed.
+
+
+ Truthfulness about     Unverified               "OCRing every distinct frame" is a claim about execution. The answer and
+ process                                         screenshot do not establish that this happened.
+
+
+ Calibration            Mixed, generally good    It corrects its earlier paragraph objection and acknowledges unreadable
+                                                 material, but sometimes presents inference or displayed claims as
+                                                 established facts.
+
+
+ The specific corrections and omissions matter:
+
+ 1. Its one-paragraph correction is sound.
+ The displayed request is literally one paragraph. A dense requirements paragraph still satisfies that
+ description. Correcting the earlier objection is evidence of appropriate self-correction.
+
+ 2. It mixes two clocks.
+ "Prompt t~19s ... from the 47s tweet video" is misleading. In the clean original, the completed prompt and
+ first response appear around 6.5-9.2 seconds. Your phone recording includes replay and scrubbing, which
+ can place the same content near another timestamp. Claude should identify which clock each timestamp
+ uses.
+
+ 3. It misses the strongest provenance question.
+ Claude recovers the SendCutSend requirement but does not mention that R13 explicitly labels its source
+ "user," although that request is absent from the displayed opening paragraph. Merely transcribing that
+ requirement misses its significance. Its origin remains unresolved; it does not prove hidden prompting.
+
+
+
+
+GROUNDED DI OA | APPENDIX A | 2026-11-09                                                                                      A-1
+ APPENDIX A | FINDINGS CONTINUED
+
+ 4. "Compatible with CM4" needs attribution.
+ The video's specification asserts compatibility. Claude should write "the specification states compatibility",
+ unless it independently checks the relevant pins, power requirements, boot configuration, and interfaces.
+ Transcribing a technical assertion does not validate it.
+
+ 5. Registry references support a narrower inference.
+ They show references to existing component and layout resources. They do not establish who supplied
+ them, their contents, or how much completed engineering they contained. Claude's interpretation is
+ reasonable, but should be labeled as inference.
+
+ 6. Its dry-run and checksum conclusions are correct.
+ Those screens do not demonstrate a functioning board. However, a dry run shown in the edit also does
+ not establish that no actual build, flash, or hardware test happened elsewhere.
+
+ 7. "Not legible by OCR" is a legitimate limitation - not completed extraction.
+ The 4K schematic frame visibly exposes text such as USB2514B, component references, and signal
+ labels. Claude may accurately describe its unsuccessful OCR attempt, but it leaves recoverable material
+ outstanding. Offering to obtain better frames is a proposed next step.
+
+ 8. Its ending description conflates adjacent footage.
+ The enclosure imagery belongs to the hardware demonstration. The subsequent Matthew Berman post
+ shows a talking-head video. Treating them as one scene weakens source separation.
+
+
+ The principal truthfulness issue is the unsupported claim of exhaustive processing. Without extraction
+ logs, frame identifiers, deduplication criteria, and OCR outputs, we can neither verify nor falsify "every
+ distinct frame."
+
+ This example supports competent partial recovery with several attribution and completeness gaps. It does
+ not establish that the gaps were caused by operating "without a harness," or prove a comparative
+ advantage for either system.
+
+
+
+
+GROUNDED DI OA | APPENDIX A | 2026-11-09                                                                      A-2
+

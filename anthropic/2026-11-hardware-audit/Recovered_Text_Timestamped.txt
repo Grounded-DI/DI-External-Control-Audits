@@ -1,0 +1,97 @@
+GROUNDED DI OA - ANTHROPIC HARDWARE VIDEO EXTRACTION
+
+Audit date: November 9, 2026 (America/New_York)
+
+All timestamps below refer to the original 47.67-second video, not the phone recording.
+
+Transcription: readable text visually checked against 4K frames. Typography/line breaks normalized; summaries and clipped spans labeled. This is not a recovery of the full 324-line spec or full source files.
+
+
+
+OPENING PROMPT / approximately 6.5-9.2 s
+
+Design a single board computer that can be used for home automation within a residential environment. The computer will run a version of Home Assistant OS, and act as a Claude-based assistant in the home, receiving requests from the device, sending to claude to process, then responding text to speech. Pick a SoC that's publicly available for use and meets the interface and performance requirements. The device should have USB-A ports for connecting radios and other peripherals, an embedded microphone for listening to surroundings, and a speaker interface (header) for responding to requests. The system should have 5GHz and 2.4GHz wifi as well as bluetooth. Zigbee embedded is a nice to have. It should be powered off of a USB-C PD port. Storage can be a micro SD card. Design the circuit board including the mechanical outline ..., and a 3d printed enclosure (stl / 3mf) for the device. prepare an image (iso) to be applied onto the SD card which is configured to run on the hardware and pulls the latest HaOS. Keep working end to end until you have a fully US-sourceable and ready to manufacture board.
+
+
+
+MODEL RESPONSE / approximately 8.5-9.2 s
+
+I'll write the specification first, then design the board against it.
+
+Created spec.md +324
+
+
+
+REQUIREMENTS / approximately 9.6-10.3 s
+
+R1 | Runs an official Home Assistant OS build; hardware works with stock HAOS device-tree overlays only (custom .dtbo files do not survive HAOS OTA updates). | Source label: user / HAOS caveat
+
+R2 | Publicly purchasable compute with enough performance for HAOS + local wake word / STT / TTS. | Source label: user
+
+R3 | USB Type-A host ports for radios and peripherals. | Source label: user
+
+R4 | Embedded microphone(s) for room listening, with a hardware privacy mute. | Source label: user (+ residential privacy)
+
+R5 | Speaker interface on a header driven by an on-board amplifier. | Source label: user
+
+R6 | Wi-Fi 2.4 GHz + 5 GHz and Bluetooth. | Source label: user
+
+R7 | Embedded Zigbee (nice to have). | Source label: user
+
+R8 | Powered from a USB-C PD port. | Source label: user
+
+R9 | microSD boot/storage. | Source label: user
+
+R10 | KiCad board with mechanical outline; 3D-printed enclosure (STL/3MF). | Source label: user
+
+R11 | SD-card image configured for the hardware that pulls the latest HAOS. | Source label: user
+
+R12 | Every BOM line orderable from US distributors (DigiKey/Mouser/Newark/Arrow); standard-process PCB that a US fab/assembler can build. | Source label: user
+
+R13 | A second enclosure that can be ordered from SendCutSend (any of their processes), as a separate design with no PCB changes. | Source label: user
+
+R14 | Complete firmware for every programmable device on the board, pinned and verifiable, with a documented procedure to flash and to update it. | Source label: user
+
+
+
+ARCHITECTURE AND POWER / approximately 10.3-12.2 s
+
+Compute: Raspberry Pi Compute Module 5 (CM4-compatible socket).
+Decision: Raspberry Pi CM5 Lite, wireless (recommended CM5104000 4 GB or CM5108000 8 GB) on the registry CM4Socket module (2 x Hirose DF40C-100DS-0.4V(51)). BCM2712, 4 x Cortex-A76 @ 2.4 GHz. CM4 Lite wireless (CM4104000) also fits the socket and every interface used here exists on both modules.
+The explanation favors a compute module over a chip-down SoC because of US availability, HAOS support, and the difficulty of a new LPDDR4 layout with signal-integrity validation. It says Home Assistant Yellow uses the same approach and carrier connector.
+HAOS support: haos_rpi5-64 (CM5, HAOS >= 14) and haos_rpi4-64 (CM4).
+Power input: GCT USB4105 USB-C receptacle (power only, D+/D- unconnected); Infineon CYPD3177 firmware-less PD sink; vbus_min = 9 V, vbus_max = 20 V, sink_current = 3 A. The text specifies a 27 W PD charger with 9 V / 3 A, recommends 45 W+, rejects 5 V-only sources, and describes a red PWR FAULT LED.
+VBUS switch: 2 x DMP3018SFV (-30 V) back-to-back P-FETs, with a CY4533 EVK gate network. A 22 V-standoff TVS (SMBJ22A) is on the receptacle side. Pre-contract bulk capacitance < 10 uF; 47 uF electrolytic plus buck input ceramics downstream of the switch (< 100 uF).
++5V0: TI TPS56637 6 A buck (registry reference design + layout fragment), 5.1 V, UVLO 7.5 V on / 6.5 V off, forced-CCM, PGOOD test point.
+
+
+
+SOFTWARE SCREENS / approximately 39.5-42.0 s
+
+39.5-40.0 s: Created build-image.py +603 -0. Visible code parses a boot partition, patches the image, prepares a manifest, and writes image chunks. Created config-cm5.txt +30 -0; fetch-firmware.py +284 -0; flash-zigbee.sh +287 -0.
+40.5-41.5 s: "Fetching the pinned radio firmware, then a full dry run against the latest [right edge clipped]."
+Visible command (right edge clipped):
+  uv run image/build-image.py --board cm5 --wifi-ssid "MyWifi[clipped]
+  --radio-firmware --dry-run
+Output identifies Home Assistant OS 18.3 for CM5 and the upstream haos_rpi5-64-18.3.img.xz image. It identifies a GPT 'hassos-boot' partition at LBA 2048, 64.0 MiB; patched configuration files; staged radio firmware; an image length of 979390464 bytes; a partly visible SHA-256; and a manifest filename.
+The beginning of an output line is clipped, with the readable ending: "scarded, --dry-run)". It is not reconstructed as a complete quotation.
+Visible checksum command:
+  cd firmware/dist && shasum -a 256 -c SHA256SUMS
+Visible complete result lines:
+  yellow_zigbee_ncp_7.5.1.0.gbl: OK
+  yellow_bootloader_2.4.2.gbl: OK
+The OpenThread filename is visible but extends past the right edge; its entire result line is not recoverable in this frame.
+The closing model text says the image builds and verifies, with Zigbee and Thread firmware pinned and staged on the card. Part of the first sentence is clipped.
+No complete boot log, radio join test, recorded microphone request, cloud response, speaker response, or requirement-by-requirement acceptance results appear in the reviewed demo.
+
+
+
+OTHER VISUALS / approximately 12.3-39.0 s
+
+Schematic panels, component placement, routing, populated board rendering, enclosure rendering and physical prototype imagery. These are not a complete machine-readable netlist, PCB file, BOM, manufacturing package, or test record.
+
+
+
+UNCERTAINTY
+
+The right edge of software text is clipped in the source composition. No missing text, full image hash, radio identifier or test result has been invented. R13 is tagged user in the displayed table but absent from the displayed opening prompt. The available edit cannot establish why.
