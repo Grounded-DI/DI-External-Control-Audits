@@ -1,5 +1,5 @@
 # DI-External-Control-Audits
-Public engineering audits of AI control systems, including source analysis, replayable tests, verification records, and precisely scoped findings.
+Nine Grounded DI engineering audits examine how AI control systems authorize actions and preserve evidence. Browse the source analysis, local tests, findings, and release records below.
 
 ## Public research
 
@@ -17,4 +17,4 @@ Public engineering audits of AI control systems, including source analysis, repl
 
 - [Anthropic hardware demo evidence audit — November 2026](anthropic/2026-11-hardware-audit/README.md): source analysis, selected evidence, machine-readable findings, and Appendix A.
 
--GROUNDED DI LLC 
+Grounded DI LLC
