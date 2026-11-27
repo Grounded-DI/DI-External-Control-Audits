@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "publication_id": "2026-11-when-policy-evaluation-fails",
+  "research_date": "2026-11-26",
+  "findings": [
+    {
+      "id": "2026-11-when-policy-evaluation-fails-NOV-01",
+      "evidence_class": "source_code",
+      "status": "DOCUMENTED",
+      "applicable_version": "Cedar v4.15.0",
+      "source_pins": {
+        "baseline": "6e4fa639c1a77ab2e1fa822a9bd3b6f0a4228e40",
+        "reviewed": "5f9f92e9af79bb0314ca290a832348c30879cd86"
+      },
+      "pdf_pages": [
+        2,
+        4
+      ],
+      "finding": "Cedar combines successful policy decisions and records evaluation errors separately.",
+      "limitations": "Cedar semantics do not establish managed Gateway behavior.",
+      "pdf_reference_numbers": [
+        1,
+        2,
+        3
+      ],
+      "source_ids": [
+        "S004",
+        "S005",
+        "S006",
+        "S007",
+        "S008"
+      ]
+    },
+    {
+      "id": "2026-11-when-policy-evaluation-fails-NOV-02",
+      "evidence_class": "source_code",
+      "status": "FAVORABLE_CONTROL",
+      "applicable_version": "Cedar v4.15.0",
+      "source_pins": {
+        "baseline": "6e4fa639c1a77ab2e1fa822a9bd3b6f0a4228e40",
+        "reviewed": "5f9f92e9af79bb0314ca290a832348c30879cd86"
+      },
+      "pdf_pages": [
+        2
+      ],
+      "finding": "A successful forbid overrides a permit; absent a successful permit Cedar denies by default.",
+      "limitations": "Scoped to Cedar decision rules.",
+      "pdf_reference_numbers": [
+        1,
+        2
+      ],
+      "source_ids": [
+        "S004",
+        "S005",
+        "S006"
+      ]
+    },
+    {
+      "id": "2026-11-when-policy-evaluation-fails-NOV-03",
+      "evidence_class": "documentation_based_conclusion",
+      "status": "DOCUMENTED",
+      "applicable_version": "Cedar v4.15.0",
+      "source_pins": {
+        "baseline": "6e4fa639c1a77ab2e1fa822a9bd3b6f0a4228e40",
+        "reviewed": "5f9f92e9af79bb0314ca290a832348c30879cd86"
+      },
+      "pdf_pages": [
+        3
+      ],
+      "finding": "AWS documents enforcement modes, tracing, mismatch metrics and denial errors.",
+      "limitations": "An authorization trace alone does not establish downstream execution.",
+      "pdf_reference_numbers": [
+        4,
+        5,
+        6
+      ],
+      "source_ids": [
+        "S001",
+        "S002",
+        "S003"
+      ]
+    },
+    {
+      "id": "2026-11-when-policy-evaluation-fails-NOV-04",
+      "evidence_class": "unresolved_question",
+      "status": "UNRESOLVED",
+      "applicable_version": "Cedar v4.15.0",
+      "source_pins": {
+        "baseline": "6e4fa639c1a77ab2e1fa822a9bd3b6f0a4228e40",
+        "reviewed": "5f9f92e9af79bb0314ca290a832348c30879cd86"
+      },
+      "pdf_pages": [
+        3
+      ],
+      "finding": "The reviewed documents do not establish whether every applicable evaluation error blocks an otherwise permitted request.",
+      "limitations": "No finding that managed Gateway fails open.",
+      "pdf_reference_numbers": [
+        4,
+        5,
+        6
+      ],
+      "source_ids": [
+        "S001",
+        "S002",
+        "S003"
+      ]
+    },
+    {
+      "id": "2026-11-when-policy-evaluation-fails-NOV-05",
+      "evidence_class": "source_code",
+      "status": "UNCHANGED_AT_PINS",
+      "applicable_version": "Cedar v4.15.0",
+      "source_pins": {
+        "baseline": "6e4fa639c1a77ab2e1fa822a9bd3b6f0a4228e40",
+        "reviewed": "5f9f92e9af79bb0314ca290a832348c30879cd86"
+      },
+      "pdf_pages": [
+        4
+      ],
+      "finding": "The authorizer and decision-combination files were reported byte-identical at the two reviewed revisions.",
+      "limitations": "Not a statement about the entire source tree.",
+      "pdf_reference_numbers": [
+        2,
+        7,
+        8
+      ],
+      "source_ids": [
+        "S005",
+        "S006",
+        "S009"
+      ]
+    },
+    {
+      "id": "2026-11-when-policy-evaluation-fails-NOV-06",
+      "evidence_class": "production_behavior_not_tested",
+      "status": "UNVERIFIED",
+      "applicable_version": "Cedar v4.15.0",
+      "source_pins": {
+        "baseline": "6e4fa639c1a77ab2e1fa822a9bd3b6f0a4228e40",
+        "reviewed": "5f9f92e9af79bb0314ca290a832348c30879cd86"
+      },
+      "pdf_pages": [
+        4
+      ],
+      "finding": "Managed downstream invocation was outside scope.",
+      "limitations": "Local decision assertions and documentation only.",
+      "pdf_reference_numbers": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "source_ids": [
+        "S001",
+        "S002",
+        "S003",
+        "S005",
+        "S006"
+      ]
+    },
+    {
+      "id": "2026-11-when-policy-evaluation-fails-TESTS",
+      "evidence_class": "reported_local_test",
+      "status": "REPORTED_NOT_RERUN",
+      "applicable_version": "Cedar v4.15.0",
+      "source_pins": {
+        "baseline": "6e4fa639c1a77ab2e1fa822a9bd3b6f0a4228e40",
+        "reviewed": "5f9f92e9af79bb0314ca290a832348c30879cd86"
+      },
+      "pdf_pages": [
+        4
+      ],
+      "finding": "Reported upstream test results.",
+      "limitations": "One upstream test covered four decision cases, exit 0. Assertions covered decisions, not managed tool invocation. Diagnostics established by source review.",
+      "pdf_reference_numbers": [],
+      "source_ids": [],
+      "runs": [
+        {
+          "revision": "5f9f92e",
+          "passed": 1,
+          "exit_code": 0
+        }
+      ]
+    }
+  ]
+}

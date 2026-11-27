@@ -1,0 +1,166 @@
+===== PDF PAGE 1 =====
+GROUNDED DI  / EXTERNAL CONTROL AUDITS
+When Policy
+Evaluation Fails
+
+What Cedar reports and what AWS AgentCore
+Gateway documents
+
+
+Mark S. Weinstein
+
+Grounded DI LLC
+
+November 26, 2026
+
+
+
+Can a team rely on AWS AgentCore Gateway to stop a tool call
+whenever an applicable policy fails to evaluate? The public
+documentation reviewed does not establish that guarantee.
+
+This companion to the October AWS audit examines the Cedar decision,
+the evidence available to operators, and the question AWS would need to
+answer before a team could rely on that control.
+
+===== PDF PAGE 2 =====
+CEDAR
+What an allow decision
+means
+
+Cedar evaluates authorization policies for a request. A permit that
+evaluates true supports allowing the request. A forbid that evaluates true
+overrides any permit. If no permit evaluates true, the request is denied by
+default. [1, 2]
+
+If a policy evaluation produces an error, Cedar records it and skips that
+policy when combining results. A successful permit can therefore yield
+ALLOW while the diagnostics also contain an evaluation error. A forbid
+that successfully evaluates true yields DENY. [1, 2]
+
+
+ Cedar evidence    What it tells the caller
+
+ Decision            Whether Cedar returned ALLOW or DENY.
+
+ Determining
+                   Which policy IDs determined the outcome.
+  policies
+
+                   Which policies errored and the error associated with each
+ Evaluation errors
+                         policy ID.
+
+
+The response API exposes the decision and diagnostics separately. An
+application calling Cedar directly can inspect both before choosing
+whether to act. [3]
+
+
+
+
+
+GROUNDED DI LLC                                                             2
+
+===== PDF PAGE 3 =====
+AWS AGENTCORE GATEWAY
+What the Gateway
+documents
+
+AWS documents two Gateway policy modes. In ENFORCE mode,
+Gateway applies authorization decisions to agent operations. In
+LOG_ONLY mode, Gateway evaluates policy and records what would
+happen without enforcing the decision. [4]
+
+With Gateway tracing enabled, operators can inspect CloudWatch
+AuthorizeAction spans for the decision, its reason, the determining policy
+IDs, and policy IDs associated with missing attributes or type
+mismatches. AWS also defines MismatchErrors as a count of requests
+that failed because of at least one mismatch. [5]
+
+AWS documents a 403 AuthorizationError for a policy-engine denial.
+The materials reviewed do not specify whether an otherwise allowed
+request is blocked when an applicable policy errors, or what response the
+client would see in that case. An authorization span alone leaves
+downstream execution unverified. [4–6]
+
+The question to take to AWS
+
+“For our Gateway in ENFORCE mode, does an evaluation error in any
+applicable ACTIVE Cedar policy prevent the downstream tool from
+running even when another policy permits the request? Which client
+response and trace fields confirm that outcome?”
+
+
+Ask for a written answer before relying on that behavior as an execution control.
+
+
+
+
+
+GROUNDED DI LLC                                                             3
+
+===== PDF PAGE 4 =====
+METHOD AND SCOPE
+What the audit verified
+
+The October Grounded DI audit examined Cedar at revision
+6e4fa639c1a77ab2e1fa822a9bd3b6f0a4228e40. This follow-up reviewed
+Cedar v4.15.0 at revision 5f9f92e9af79bb0314ca290a832348c30879cd86.
+The authorizer and decision-combination files were byte-for-byte
+identical at those revisions. [2, 7, 8]
+
+
+ Evidence         Scope
+
+                        Authorizer decision rules and the public diagnostics response
+ Pinned source
+                       API.
+
+                 One test passed in the isolated v4.15.0 checkout. It checked
+ Local upstream
+                         four decision cases. Exit code 0. The test assertions covered
+  test
+                        decisions.
+
+                   Gateway modes, policy observability, and documented
+ AWS public docs     response errors. Managed tool invocation was outside the
+                           verification scope.
+
+
+The local test confirmed the Cedar decision rules. Source review
+established what Cedar exposes in diagnostics. The AWS documentation
+establishes the observability described on the previous page. [2–6]
+
+
+
+
+
+GROUNDED DI LLC                                                             4
+
+===== PDF PAGE 5 =====
+REFERENCES
+Sources
+
+
+[1] Cedar Policy Language Reference Guide. Authorization
+
+[2] Cedar v4.15.0 source. Authorizer · Decision logic
+
+[3] Cedar v4.15.0 API. Response and diagnostics · Evaluation error details
+
+[4] AWS Developer Guide. Policy enforcement modes
+
+[5] AWS Developer Guide. Policy observability data
+
+[6] AWS Developer Guide. Policy errors
+
+[7] Grounded DI LLC. October 2026 AWS external control audit.
+
+[8] Cedar project. v4.15.0 release
+
+
+
+
+
+GROUNDED DI LLC                                                             5

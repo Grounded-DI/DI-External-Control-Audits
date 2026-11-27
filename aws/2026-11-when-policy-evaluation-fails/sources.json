@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "publication_id": "2026-11-when-policy-evaluation-fails",
+  "upstream_repository": "https://github.com/cedar-policy/cedar",
+  "sources": [
+    {
+      "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability-policy-metrics.html",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "Policy observability data"
+      ],
+      "reachability": "UNRESOLVED",
+      "id": "S001",
+      "reference_numbers": [
+        5
+      ],
+      "reachability_detail": {
+        "status": "UNRESOLVED",
+        "reason": "HTTPError"
+      }
+    },
+    {
+      "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-enforcement-modes.html",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "Policy enforcement modes"
+      ],
+      "reachability": "UNRESOLVED",
+      "id": "S002",
+      "reference_numbers": [
+        4
+      ],
+      "reachability_detail": {
+        "status": "UNRESOLVED",
+        "reason": "HTTPError"
+      }
+    },
+    {
+      "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-use-errors.html",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "Policy errors"
+      ],
+      "reachability": "UNRESOLVED",
+      "id": "S003",
+      "reference_numbers": [
+        6
+      ],
+      "reachability_detail": {
+        "status": "UNRESOLVED",
+        "reason": "HTTPError"
+      }
+    },
+    {
+      "url": "https://docs.cedarpolicy.com/auth/authorization.html",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "Authorization"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S004",
+      "reference_numbers": [
+        1
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/cedar-policy/cedar/blob/5f9f92e9af79bb0314ca290a832348c30879cd86/cedar-policy-core/src/authorizer.rs#L130-L146",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "Authorizer"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S005",
+      "reference_numbers": [
+        2
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/cedar-policy/cedar/blob/5f9f92e9af79bb0314ca290a832348c30879cd86/cedar-policy-core/src/authorizer/partial_response.rs#L475-L486",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "Decision logic"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S006",
+      "reference_numbers": [
+        2
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/cedar-policy/cedar/blob/5f9f92e9af79bb0314ca290a832348c30879cd86/cedar-policy/src/api.rs#L1359-L1453",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "Response and diagnostics"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S007",
+      "reference_numbers": [
+        3
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/cedar-policy/cedar/blob/5f9f92e9af79bb0314ca290a832348c30879cd86/cedar-policy/src/api/err.rs#L96-L116",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "Evaluation error details"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S008",
+      "reference_numbers": [
+        3
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/cedar-policy/cedar/releases/tag/v4.15.0",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "v4.15.0 release"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S009",
+      "reference_numbers": [
+        8
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    }
+  ],
+  "unlinked_references": [
+    7
+  ],
+  "notes": "URLs extracted from PDF annotations; reference numbers mapped from printed register. HTTP reachability only, not semantic verification."
+}
