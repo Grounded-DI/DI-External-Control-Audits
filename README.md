@@ -18,3 +18,13 @@ Nine Grounded DI engineering audits examine how AI control systems authorize act
 - [Anthropic hardware demo evidence audit — November 2026](anthropic/2026-11-hardware-audit/README.md): source analysis, selected evidence, machine-readable findings, and Appendix A.
 
 Grounded DI LLC
+
+## November 2026 — External Control Audit Research
+
+- [After the Write — GoDaddy](godaddy/2026-11-after-the-write/README.md): v0.2.38; November 26 main. The November changes improve replacement and success-path readback. Separate record actions and the early return after action failure leave a distinct recovery boundary. Rust 1.100.0; zero failures and ignored tests. Separate DI² quickstart: 158 manifest entries verified, 99 core passes, six expected reproductions in deliberately defective fixtures and 135 unit passes; these are not GoDaddy results.
+- [After Approval — Google](google/2026-11-after-approval/README.md): v2.15.1. The November Enum fix improves callable confirmation rules. The reviewed original-call history check and application callback ordering remain separate from final action fidelity. Python 3.12.14, pytest 9.2.0; zero failures or skips. Relevant code and tests at v2.15.1 match the main pin; stable was compared, not separately counted as a fresh run.
+- [After Handoff — OpenAI](openai/2026-11-after-handoff/README.md): v0.26.0. The report distinguishes local native-tool approval scope from ordinary function tools and documents November improvements to nested-run resume and evidence retention. Python 3.12.14, pytest 9.2.0; exit 0 on each run; scripted models and inert executors, network and subprocesses blocked.
+- [When Policy Evaluation Fails — AWS / Cedar](aws/2026-11-when-policy-evaluation-fails/README.md): Cedar v4.15.0. Cedar decision and diagnostics are distinct. The reviewed AWS documentation does not establish the managed Gateway behavior for every applicable policy evaluation error. One upstream test covered four decision cases, exit 0. Assertions covered decisions, not managed tool invocation. Diagnostics established by source review.
+- [After the Job Was Sent — LangChain / LangGraph](langchain/2026-11-after-the-job-was-sent/README.md): 1.2.24. Saved node and task results support normal continuation. A downstream effect and its recorded workflow result are separate events; a missing result is not proof the effect did not occur. Seven upstream cases passed; in-memory fixtures for node/task result reuse and simulated saver failure. No live downstream test.
+
+[Machine-readable November publication index](november-2026-publications.json).

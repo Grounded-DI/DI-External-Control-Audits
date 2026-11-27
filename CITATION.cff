@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the individual research publication and reviewed source revision."
+title: "DI External Control Audits"
+authors:
+  - family-names: Weinstein
+    given-names: Mark S.
+repository-code: "https://github.com/Grounded-DI/DI-External-Control-Audits"
+type: dataset

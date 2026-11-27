@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-11-26",
+  "publication_date": "2026-11-27",
+  "publications": [
+    {
+      "id": "2026-11-after-the-write",
+      "title": "After the Write",
+      "subtitle": "GoDaddy’s DNS Fix and the State of a Partially Failed Update",
+      "author": "Mark S. Weinstein",
+      "organization": "Grounded DI LLC",
+      "research_date": "2026-11-26",
+      "publication_date": "2026-11-27",
+      "vendor": "GoDaddy",
+      "software": "GoDaddy CLI",
+      "reviewed_version": "v0.2.38; November 26 main",
+      "upstream_repository": "https://github.com/godaddy/cli",
+      "source_pins": {
+        "baseline": "6aa64b60103d6c0807a3da9e4cde9380381e29a1",
+        "interim": "46a97c583f4eca5a2241c7ea440482c278a091f1",
+        "merge": "f10b2c4ef78fa91c97e791a2ad8e5a1bba3176f1",
+        "main": "67cd040e663ef6fe7f072167191520e907320bb8"
+      },
+      "path": "godaddy/2026-11-after-the-write",
+      "pdf_path": "godaddy/2026-11-after-the-write/After the Write.pdf",
+      "sha256": "119ba61d57b4bd81d9bebe8c3324e3b503632035e2298507fb755a27734a781b",
+      "page_count": 9,
+      "findings_path": "godaddy/2026-11-after-the-write/findings.json",
+      "sources_path": "godaddy/2026-11-after-the-write/sources.json",
+      "related_publications": [
+        "godaddy/2026-10-control-audit/README.md"
+      ],
+      "categories": [
+        "GoDaddy",
+        "DNS",
+        "StateVerification",
+        "FailureRecovery"
+      ],
+      "keywords": [
+        "GroundedDI",
+        "DeterministicIntelligence",
+        "ExecutionIntegrity",
+        "AgenticAI",
+        "AIGovernance",
+        "SoftwareEngineering",
+        "Reproducibility",
+        "IndependentResearch",
+        "GoDaddy",
+        "DNS",
+        "StateVerification",
+        "FailureRecovery"
+      ],
+      "summary": "The November changes improve replacement and success-path readback. Separate record actions and the early return after action failure leave a distinct recovery boundary.",
+      "evidence_limit": "Rust 1.100.0; zero failures and ignored tests. Separate DI² quickstart: 158 manifest entries verified, 99 core passes, six expected reproductions in deliberately defective fixtures and 135 unit passes; these are not GoDaddy results."
+    },
+    {
+      "id": "2026-11-after-approval",
+      "title": "After Approval",
+      "subtitle": "What Google ADK Confirms and What the Tool Receives",
+      "author": "Mark S. Weinstein",
+      "organization": "Grounded DI LLC",
+      "research_date": "2026-11-26",
+      "publication_date": "2026-11-27",
+      "vendor": "Google",
+      "software": "Google ADK Python",
+      "reviewed_version": "v2.15.1",
+      "upstream_repository": "https://github.com/google/adk-python",
+      "source_pins": {
+        "baseline": "4c66a009106cbb855a79f4dc7383712057212e1e",
+        "main": "03725e8c67ca27b2c07569797a0c18e867e0b217",
+        "stable": "4798b7fe4c2a41134b3d9cea1e3986a7d04211b6"
+      },
+      "path": "google/2026-11-after-approval",
+      "pdf_path": "google/2026-11-after-approval/After Approval.pdf",
+      "sha256": "0b172b52f7ce92c609d4dd3787e2265089ace5f9ac4289462a196215ebb3f29c",
+      "page_count": 9,
+      "findings_path": "google/2026-11-after-approval/findings.json",
+      "sources_path": "google/2026-11-after-approval/sources.json",
+      "related_publications": [
+        "google/2026-10-control-audit/README.md"
+      ],
+      "categories": [
+        "GoogleADK",
+        "HumanInTheLoop",
+        "ToolConfirmation",
+        "Authorization"
+      ],
+      "keywords": [
+        "GroundedDI",
+        "DeterministicIntelligence",
+        "ExecutionIntegrity",
+        "AgenticAI",
+        "AIGovernance",
+        "SoftwareEngineering",
+        "Reproducibility",
+        "IndependentResearch",
+        "GoogleADK",
+        "HumanInTheLoop",
+        "ToolConfirmation",
+        "Authorization"
+      ],
+      "summary": "The November Enum fix improves callable confirmation rules. The reviewed original-call history check and application callback ordering remain separate from final action fidelity.",
+      "evidence_limit": "Python 3.12.14, pytest 9.2.0; zero failures or skips. Relevant code and tests at v2.15.1 match the main pin; stable was compared, not separately counted as a fresh run."
+    },
+    {
+      "id": "2026-11-after-handoff",
+      "title": "After Handoff",
+      "subtitle": "Remembered Approval in the OpenAI Agents Python SDK",
+      "author": "Mark S. Weinstein",
+      "organization": "Grounded DI LLC",
+      "research_date": "2026-11-26",
+      "publication_date": "2026-11-27",
+      "vendor": "OpenAI",
+      "software": "OpenAI Agents Python SDK",
+      "reviewed_version": "v0.26.0",
+      "upstream_repository": "https://github.com/openai/openai-agents-python",
+      "source_pins": {
+        "baseline": "e355d69152d4f4730dfb03b63dbce53e8d9f5d8c",
+        "main": "6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71",
+        "stable": "0ad2d63a9371a23333a95ea6878141a826c9cdda"
+      },
+      "path": "openai/2026-11-after-handoff",
+      "pdf_path": "openai/2026-11-after-handoff/After Handoff.pdf",
+      "sha256": "10624e6968045ee639fc3f1da3d757e9330a422a9bd6e7fcd8c072b9e5c3fa0a",
+      "page_count": 9,
+      "findings_path": "openai/2026-11-after-handoff/findings.json",
+      "sources_path": "openai/2026-11-after-handoff/sources.json",
+      "related_publications": [
+        "openai/2026-10-control-audit/README.md"
+      ],
+      "categories": [
+        "OpenAI",
+        "AgentsSDK",
+        "AgentHandoff",
+        "ApprovalControls"
+      ],
+      "keywords": [
+        "GroundedDI",
+        "DeterministicIntelligence",
+        "ExecutionIntegrity",
+        "AgenticAI",
+        "AIGovernance",
+        "SoftwareEngineering",
+        "Reproducibility",
+        "IndependentResearch",
+        "OpenAI",
+        "AgentsSDK",
+        "AgentHandoff",
+        "ApprovalControls"
+      ],
+      "summary": "The report distinguishes local native-tool approval scope from ordinary function tools and documents November improvements to nested-run resume and evidence retention.",
+      "evidence_limit": "Python 3.12.14, pytest 9.2.0; exit 0 on each run; scripted models and inert executors, network and subprocesses blocked."
+    },
+    {
+      "id": "2026-11-when-policy-evaluation-fails",
+      "title": "When Policy Evaluation Fails",
+      "subtitle": "What Cedar reports and what AWS AgentCore Gateway documents",
+      "author": "Mark S. Weinstein",
+      "organization": "Grounded DI LLC",
+      "research_date": "2026-11-26",
+      "publication_date": "2026-11-27",
+      "vendor": "AWS / Cedar",
+      "software": "Cedar / AWS AgentCore Gateway",
+      "reviewed_version": "Cedar v4.15.0",
+      "upstream_repository": "https://github.com/cedar-policy/cedar",
+      "source_pins": {
+        "baseline": "6e4fa639c1a77ab2e1fa822a9bd3b6f0a4228e40",
+        "reviewed": "5f9f92e9af79bb0314ca290a832348c30879cd86"
+      },
+      "path": "aws/2026-11-when-policy-evaluation-fails",
+      "pdf_path": "aws/2026-11-when-policy-evaluation-fails/When_Policy_Evaluation_Fails.pdf",
+      "sha256": "218c89422000fe624ecdf6003529403be08d5fa08be4008cfe73049ba184d3dc",
+      "page_count": 5,
+      "findings_path": "aws/2026-11-when-policy-evaluation-fails/findings.json",
+      "sources_path": "aws/2026-11-when-policy-evaluation-fails/sources.json",
+      "related_publications": [
+        "aws/2026-10-control-audit/README.md"
+      ],
+      "categories": [
+        "AWS",
+        "AgentCore",
+        "CedarPolicy",
+        "PolicyEvaluation"
+      ],
+      "keywords": [
+        "GroundedDI",
+        "DeterministicIntelligence",
+        "ExecutionIntegrity",
+        "AgenticAI",
+        "AIGovernance",
+        "SoftwareEngineering",
+        "Reproducibility",
+        "IndependentResearch",
+        "AWS",
+        "AgentCore",
+        "CedarPolicy",
+        "PolicyEvaluation"
+      ],
+      "summary": "Cedar decision and diagnostics are distinct. The reviewed AWS documentation does not establish the managed Gateway behavior for every applicable policy evaluation error.",
+      "evidence_limit": "One upstream test covered four decision cases, exit 0. Assertions covered decisions, not managed tool invocation. Diagnostics established by source review."
+    },
+    {
+      "id": "2026-11-after-the-job-was-sent",
+      "title": "After the Job Was Sent",
+      "subtitle": "What LangGraph Python can recover after an interruption",
+      "author": "Mark S. Weinstein",
+      "organization": "Grounded DI LLC",
+      "research_date": "2026-11-26",
+      "publication_date": "2026-11-27",
+      "vendor": "LangChain / LangGraph",
+      "software": "LangGraph Python",
+      "reviewed_version": "1.2.24",
+      "upstream_repository": "https://github.com/langchain-ai/langgraph",
+      "source_pins": {
+        "reviewed": "58a6e1cc5b7dfc3619fc6e7e7573b040d554649b"
+      },
+      "path": "langchain/2026-11-after-the-job-was-sent",
+      "pdf_path": "langchain/2026-11-after-the-job-was-sent/After_the_Job_Was_Sent.pdf",
+      "sha256": "6ebb228d6970992bf85be41df1f385b88fb07821629162b2208f0cc1d3c7bb07",
+      "page_count": 5,
+      "findings_path": "langchain/2026-11-after-the-job-was-sent/findings.json",
+      "sources_path": "langchain/2026-11-after-the-job-was-sent/sources.json",
+      "related_publications": [
+        "langchain/2026-10-control-audit/README.md"
+      ],
+      "categories": [
+        "LangGraph",
+        "LangChain",
+        "DurableExecution",
+        "Idempotency",
+        "Checkpointing"
+      ],
+      "keywords": [
+        "GroundedDI",
+        "DeterministicIntelligence",
+        "ExecutionIntegrity",
+        "AgenticAI",
+        "AIGovernance",
+        "SoftwareEngineering",
+        "Reproducibility",
+        "IndependentResearch",
+        "LangGraph",
+        "LangChain",
+        "DurableExecution",
+        "Idempotency",
+        "Checkpointing"
+      ],
+      "summary": "Saved node and task results support normal continuation. A downstream effect and its recorded workflow result are separate events; a missing result is not proof the effect did not occur.",
+      "evidence_limit": "Seven upstream cases passed; in-memory fixtures for node/task result reuse and simulated saver failure. No live downstream test."
+    }
+  ]
+}
