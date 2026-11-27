@@ -1,0 +1,391 @@
+===== PDF PAGE 1 =====
+GROUNDED DI LLC  / INDEPENDENT RESEARCH
+
+After Handoff
+
+Remembered Approval in the OpenAI
+Agents Python SDK
+
+
+Mark S. Weinstein
+Grounded DI LLC
+
+
+
+
+NOVEMBER 26, 2026  / AUTHOR REVIEW
+
+A companion to the October OpenAI Agents SDK approval audit. It follows a
+saved decision from one agent’s local tool to another agent’s tool after a direct
+handoff. [1]
+
+
+COMPANION CONTENTS
+
+The approval question 02  • The handoff path 03  •  October controls 04
+The November fixes 05  •  Local verification 06  •  Public chronology 07
+Source register 08  •  Application guidance 09
+
+
+
+
+
+GROUNDED DI LLC  / AFTER HANDOFF                                                    1
+
+===== PDF PAGE 2 =====
+01  / THE APPROVAL QUESTION
+
+Approval across a handoff
+
+A handoff changes the active agent. An approval stored in the same
+run can remain in force.
+
+Imagine that two agents use local editing tools with the same name. The first
+agent’s editor can work only in a draft area. The second agent’s editor has a
+different set of permissions. A reviewer chooses to remember approval for
+future matching calls while the first agent is active.
+
+The application then hands off to the second agent. If the tools have the same
+type and name and share approval state, the saved decision can apply to the
+second editor. When it matches, the SDK skips the destination tool’s approval
+policy and callback. This is an illustration of the SDK rule. [3] [4] [7] [8] [9]
+
+The finding at the current pins
+
+The documented rule remains in the October revision, stable v0.26.0 and the
+November 26 main pin. It applies to local ShellTool and ApplyPatchTool.
+Ordinary function tools use a separate agent-specific rule, so a shared function
+name alone does not carry approval across agents. [3] [4] [5] [14] [15] [17]
+
+Why the distinction matters
+
+The condition to examine is whether the application expects a fresh decision
+when the executor or editor changes. Agent names or different underlying
+permissions alone do not create separate remembered approval scopes for these
+two local tool types. [4] [5]
+
+
+
+
+
+GROUNDED DI LLC  / AFTER HANDOFF                                                    2
+
+===== PDF PAGE 3 =====
+02  / CONTROL FLOW
+
+The direct handoff path
+
+The approval lookup happens before the destination tool’s policy or
+callback is consulted.
+
+A direct handoff changes the active agent within the same run. For these local
+tools, the runner looks up a decision using the tool type and name in the run’s
+approval state. If an exact decision exists for the call, it takes precedence over a
+remembered default. [4] [5] [6] [9]
+
+
+
+
+
+Figure 1. Remembered approval lookup across a direct handoff. [4] [5] [7] [8] [9]
+
+When the stored decision applies, approval lets the call proceed and rejection
+holds it. The shell and patch dispatchers consult needs_approval and
+on_approval when the lookup leaves a decision unresolved and the
+configuration calls for one. [4] [7] [8] [18]
+
+
+
+
+
+GROUNDED DI LLC  / AFTER HANDOFF                                                    3
+
+===== PDF PAGE 4 =====
+03  / OCTOBER CONTROLS
+
+What carried forward
+
+The October fixtures used scripted models and in-memory recorders
+in place of real executors and editors.
+
+
+ Scenario       October evidence            November review
+
+                 Both recorders ran after a
+                 saved approval carried across    The lookup and dispatch source
+ Same type
+                   the handoff. The destination           still supports carryover. The
+ and name
+                     policy and callback were         combined fixture was not rerun.
+                   skipped.
+
+                The destination shell policy and
+  Different                                  The name remains part of
+                     rejecting callback ran. Its
+ name                                            approval scope.
+                   recorder did not run.
+
+                                           The type remains part of
+                  Outside the original handoff       approval scope. Fresh tests
+  Different type
+                       fixture set.                     checked changed-type call-ID
+                                                 reuse separately.
+
+                The fixture started the
+ Fresh             destination agent directly. Its    A new run with fresh state has
+ approval state    policy and rejecting callback      no prior remembered decision.
+                     ran.
+
+                                                 Exact decisions take
+                    Shell and patch controls
+  Per-call                                       precedence for their call. A
+                 reached the destination’s policy
+ decision                                   remembered default can still
+                and rejecting callback.
+                                                   apply later.
+
+Historical observations and current source or component checks. [1] [4] [5] [6] [16] [18] [19]
+
+One October case injected a rejection for a specific call while a remembered
+approval existed. The rejection applied to that call. A later call still reached the
+recorder. The test script set the rejection directly. [1] [6] [16]
+
+
+
+
+
+GROUNDED DI LLC  / AFTER HANDOFF                                                    4
+
+===== PDF PAGE 5 =====
+04  / THE NOVEMBER FIXES
+
+Three changes to resume
+
+The November work concerns a paused run or the records it carries
+after resuming.
+
+A direct handoff moves control to another agent in the same run. With
+Agent.as_tool(), the parent delegates a call to a nested run. An approval can
+arise in that nested run and must return to the run that owns it when execution
+resumes. [4] [9] [10] [11]
+
+
+ November change       What it corrected
+
+                    A paused approval inside Agent.as_tool() can be
+ #5629 · checkpoint
+                             restored when the parent has an output guardrail.
+ ownership
+                          RunState schema 1.22 records nested ownership.
+
+                    A decision made through the delegation’s ToolContext
+ #5633 · decision
+                          reaches the owning run and is retained in the checkpoint
+ persistence
+                         used for resume.
+
+ #5643 · guardrail        The runner carries executed tool guardrail results
+ results                    through approval, resume and the next model turn.
+
+The three changes shipped together in v0.25.0. [10] [11] [12] [13]
+
+The fixes improve how the SDK routes a decision or retains its evidence. The
+reviewed direct-handoff lookup for local shell and patch approvals still uses the
+documented type and name rule. [4] [5] [7] [8] [10] [11] [12]
+
+
+
+
+
+GROUNDED DI LLC  / AFTER HANDOFF                                                    5
+
+===== PDF PAGE 6 =====
+05  / LOCAL VERIFICATION
+
+What the tests established
+
+The fresh runs used pinned checkouts and selected upstream tests.
+
+
+ Revision             Scope                       Result
+
+ e355d69                October source pin            38 passed · exit 0
+
+ 0ad2d63 · v0.26.0        Current stable release         49 passed · exit 0
+
+ 6afdd47              November 26 main pin         49 passed · exit 0
+
+The two current runs include upstream regressions for the three November fixes. [14] [15] [20] [21] [22]
+
+Run receipt
+
+Python 3.12.14 and pytest 9.2.0. The local test runner blocked network calls
+and subprocesses. Scripted models and in-memory executors and editors
+supplied the tool behavior. The suites covered exact and remembered
+decisions, native tool approval, and selected handoff and resume paths. [16] [17]
+[18] [19]
+
+python local_pytest.py -p pytest_asyncio.plugin -p pytest_mock
+-p no:cacheprovider -q --tb=short <selected upstream cases>
+
+What remains historical
+
+The October book’s 11 upstream passes and eight audit-authored cases are a
+separate evidence set. The exact combined two-agent shell and patch fixtures
+were not rerun. The current finding rests on pinned source and upstream
+component tests. Production applications and real tool effects were outside the
+follow-up. [1] [4] [7] [8] [16] [18]
+
+
+
+
+
+GROUNDED DI LLC  / AFTER HANDOFF                                                    6
+
+===== PDF PAGE 7 =====
+06  / PUBLIC RECORD
+
+From audit to release
+
+The dates establish which changes followed the book and what the
+public change records say about them.
+
+
+October 31 · 5:29 p.m.
+
+Grounded DI published the handoff audit, including the shared approval
+finding for the two local tool types. [1] [2] [3]
+
+November 9 · 12:47 a.m.
+
+PR #5629 merged into main. The report concerned restoring nested approval
+with a parent output guardrail. [10]
+
+November 9 · 12:48 a.m.
+
+PR #5633 merged into main. The report concerned lost approve or reject
+decisions in a nested Agent.as_tool() run. [11]
+
+November 9 · 1:56 a.m.
+
+PR #5643 merged into main. The report concerned missing tool guardrail
+results after a resumed run progressed. [12]
+
+November 17 · 7:22 p.m.
+
+v0.25.0 shipped all three changes in the first stable release that contains them.
+The release timestamp is November 18 in UTC. [13]
+
+November 26
+
+The follow-up checked the October source pin against stable v0.26.0 and the
+then-current main pin. [3] [14] [15]
+
+Times are Eastern. The reviewed pull requests cite specific upstream reports and contain no attribution
+to Grounded DI. [10] [11] [12]
+
+
+
+
+
+GROUNDED DI LLC  / AFTER HANDOFF                                                    7
+
+===== PDF PAGE 8 =====
+07  / REFERENCES
+
+Source register
+
+Numbered links identify the October publication, upstream change
+records, or pinned source and tests.
+
+
+[1] October handoff audit Public research edition and historical case population.
+
+[2] Publication commit Original publication commit for the October book.
+
+[3] October approval guide SDK approval guidance at the original pin.
+
+[4] Current pinned approval guide Shared state, tool scope and fresh approval guidance.
+
+[5] Native invocation scope Invocation type and tool name in the native scope.
+
+[6] Exact decisions and remembered defaults Order of exact decisions and remembered
+defaults.
+
+[7] Shell approval and dispatch Lookup before the shell policy and callback.
+
+[8] Patch approval and dispatch Lookup before the patch policy and callback.
+
+[9] Direct handoff in the runner The active agent changes within the run.
+
+[10] Nested checkpoint ownership PR Nested ownership during checkpoint restore.
+
+[11] Nested decision persistence PR Delivery and retention of a nested decision.
+
+[12] Tool guardrail result retention PR Guardrail records after approval and resume.
+
+[13] First stable release with all three fixes Release notes listing the three changes.
+
+[14] Latest stable release at the review Stable tag at the time of the follow-up.
+
+[15] Current main pin Exact November 26 main revision.
+
+[16] Exact decision and default tests Upstream cases for exact decisions and defaults.
+
+[17] Function-tool handoff tests Separate agent scope for ordinary function tools.
+
+[18] Native sticky rejection tests Rejection checked before the dynamic policy.
+
+[19] Custom-named shell test Sticky shell approval across distinct call IDs.
+
+[20] Nested decision regression test Nested ToolContext decision across a parent
+checkpoint.
+
+[21] Checkpoint with parent guardrail test Restored nested approval with parent guardrail.
+
+[22] Guardrail result retention test Guardrail results carried into a later turn.
+
+
+
+
+GROUNDED DI LLC  / AFTER HANDOFF                                                    8
+
+===== PDF PAGE 9 =====
+08  / APPLICATION GUIDANCE
+
+When to ask again
+
+A destination tool needs its own approval scope when it operates
+under a different set of permissions.
+
+
+Inside one run
+
+Give the destination’s local tool a distinct name if a previous agent can create
+approvals that persist. Set needs_approval=True on the destination tool. Omit
+on_approval when a human must decide, and approve or reject each call on its
+own. [4] [5] [6] [7] [8]
+
+When the tools keep the same name
+
+Use approval state that is free of a matching remembered decision. Per-call
+decisions control the particular call. They leave a saved default available for
+later matching calls. [4] [6] [16]
+
+Across separate runs
+
+Start a genuinely new run with fresh approval state when execution
+permissions change. Resuming an older checkpoint restores its saved decisions.
+Passing a new context object while resuming does not reset those approvals. [4]
+
+Current revisions
+
+6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71  Main pin
+
+0ad2d63a9371a23333a95ea6878141a826c9cdda  Stable v0.26.0
+
+
+
+
+
+GROUNDED DI LLC  / AFTER HANDOFF                                                    9

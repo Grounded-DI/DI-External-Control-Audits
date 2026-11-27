@@ -1,0 +1,567 @@
+{
+  "schema_version": 1,
+  "publication_id": "2026-11-after-handoff",
+  "upstream_repository": "https://github.com/openai/openai-agents-python",
+  "sources": [
+    {
+      "url": "https://github.com/Grounded-DI/DI-External-Control-Audits/blob/cab8843a6fb282253ba92ee099ab34d32c5cc056/openai/2026-10-control-audit/OpenAI_Agents_Public_Research_v3.txt",
+      "pdf_pages": [
+        1,
+        4,
+        6,
+        7,
+        8
+      ],
+      "labels": [
+        "cis [1]",
+        "l. A [1]",
+        "[1]",
+        "t te [1]",
+        "au [1]",
+        "October handoff audit"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S001",
+      "reference_numbers": [
+        1
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/Grounded-DI/DI-External-Control-Audits/commit/cab8843a6fb282253ba92ee099ab34d32c5cc056",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "labels": [
+        "dit [2]",
+        "Publication commit"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S002",
+      "reference_numbers": [
+        2
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71/docs/human_in_the_loop.md#L51-L67",
+      "pdf_pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "labels": [
+        "o no [4]",
+        "rul [4]",
+        "n to [4]",
+        "up [4]",
+        "[4]",
+        "exa [4]",
+        "or [4]",
+        "hat [4]",
+        "sts [4]",
+        "Current pinned approval guide",
+        "ns. [4]",
+        "pa [4]",
+        "ppr [4]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S003",
+      "reference_numbers": [
+        4
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71/src/agents/_tool_invocation.py#L251-L304",
+      "pdf_pages": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "labels": [
+        "ot c [5]",
+        "e, s [5]",
+        "[5]",
+        "ct [5]",
+        "loc [5]",
+        "Native invocation scope",
+        "ov [5]"
+      ],
+      "reachability": "UNRESOLVED",
+      "id": "S004",
+      "reference_numbers": [
+        5
+      ],
+      "reachability_detail": {
+        "status": "UNRESOLVED",
+        "http_status": 503
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71/src/agents/run.py#L2390-L2400",
+      "pdf_pages": [
+        2,
+        3,
+        5,
+        8
+      ],
+      "labels": [
+        "pp [9]",
+        "[9]",
+        "cisi [9]",
+        "ne [9]",
+        "Direct handoff in the runner"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S005",
+      "reference_numbers": [
+        9
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71/src/agents/run_context.py#L922-L954",
+      "pdf_pages": [
+        3,
+        4,
+        8,
+        9
+      ],
+      "labels": [
+        "dec [6]",
+        "A la [6]",
+        "[6]",
+        "Exact decisions and remembered defaults",
+        "arti [6]",
+        "al w [6]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S006",
+      "reference_numbers": [
+        6
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71/src/agents/run_internal/tool_actions.py#L483-L546",
+      "pdf_pages": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9
+      ],
+      "labels": [
+        "ol’ [7]",
+        "lea [7]",
+        "[7]",
+        "cal [7]",
+        ". P [7]",
+        "Shell approval and dispatch",
+        "wh [7]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S007",
+      "reference_numbers": [
+        7
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71/src/agents/run_internal/tool_actions.py#L948-L992",
+      "pdf_pages": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9
+      ],
+      "labels": [
+        "s a [8]",
+        "ave [8]",
+        "[8]",
+        "she [8]",
+        "rod [8]",
+        "Patch approval and dispatch",
+        "en [8]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S008",
+      "reference_numbers": [
+        8
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71/tests/test_agent_as_tool.py#L83-L149",
+      "pdf_pages": [
+        6,
+        8
+      ],
+      "labels": [
+        "[20]",
+        "Nested decision regression test"
+      ],
+      "reachability": "UNRESOLVED",
+      "id": "S009",
+      "reference_numbers": [
+        20
+      ],
+      "reachability_detail": {
+        "status": "UNRESOLVED",
+        "http_status": 503
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71/tests/test_agent_runner.py#L2374-L2449",
+      "pdf_pages": [
+        6,
+        8
+      ],
+      "labels": [
+        "[22]",
+        "Guardrail result retention test"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S010",
+      "reference_numbers": [
+        22
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71/tests/test_agent_runner_streamed.py#L2696-L2783",
+      "pdf_pages": [
+        6,
+        8
+      ],
+      "labels": [
+        "[21]",
+        "Checkpoint with parent guardrail test"
+      ],
+      "reachability": "UNRESOLVED",
+      "id": "S011",
+      "reference_numbers": [
+        21
+      ],
+      "reachability_detail": {
+        "status": "UNRESOLVED",
+        "http_status": 503
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71/tests/test_agent_scoped_approvals.py#L17-L125",
+      "pdf_pages": [
+        2,
+        6,
+        8
+      ],
+      "labels": [
+        "red [17]",
+        "[17]",
+        "Function-tool handoff tests"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S012",
+      "reference_numbers": [
+        17
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71/tests/test_hitl_error_scenarios.py#L1880-L1996",
+      "pdf_pages": [
+        3,
+        4,
+        6,
+        8
+      ],
+      "labels": [
+        "s a [18]",
+        "[18]",
+        "ion [18]",
+        "dec [18]",
+        "Native sticky rejection tests"
+      ],
+      "reachability": "UNRESOLVED",
+      "id": "S013",
+      "reference_numbers": [
+        18
+      ],
+      "reachability_detail": {
+        "status": "UNRESOLVED",
+        "http_status": 503
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71/tests/test_run_context_wrapper.py#L212-L306",
+      "pdf_pages": [
+        4,
+        6,
+        8,
+        9
+      ],
+      "labels": [
+        "ater [16]",
+        "[16]",
+        "duct [16]",
+        "Exact decision and default tests",
+        "cula [16]"
+      ],
+      "reachability": "UNRESOLVED",
+      "id": "S014",
+      "reference_numbers": [
+        16
+      ],
+      "reachability_detail": {
+        "status": "UNRESOLVED",
+        "http_status": 503
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71/tests/test_tool_approval_call_id_reuse.py#L363-L390",
+      "pdf_pages": [
+        4,
+        6,
+        8
+      ],
+      "labels": [
+        "[19]",
+        "isio [19]",
+        "Custom-named shell test"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S015",
+      "reference_numbers": [
+        19
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/blob/e355d69152d4f4730dfb03b63dbce53e8d9f5d8c/docs/human_in_the_loop.md#L51-L67",
+      "pdf_pages": [
+        2,
+        7,
+        8
+      ],
+      "labels": [
+        "fic [3]",
+        "ion [3]",
+        "d th [3]",
+        ", in [3]",
+        "October approval guide"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S016",
+      "reference_numbers": [
+        3
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/commit/0ad2d63a9371a23333a95ea6878141a826c9cdda",
+      "pdf_pages": [
+        9
+      ],
+      "labels": [
+        "a Stable v0.26.0"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S017",
+      "reference_numbers": [],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/commit/6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71",
+      "pdf_pages": [
+        2,
+        6,
+        7,
+        8,
+        9
+      ],
+      "labels": [
+        "sha [15]",
+        "[15]",
+        "ctob [15]",
+        "Current main pin",
+        "1 Main pin"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S018",
+      "reference_numbers": [
+        15
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/pull/5629",
+      "pdf_pages": [
+        5,
+        7,
+        8
+      ],
+      "labels": [
+        "ell a [10]",
+        "[10]",
+        "sted [10]",
+        "The r [10]",
+        "Nested checkpoint ownership PR"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S019",
+      "reference_numbers": [
+        10
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/pull/5633",
+      "pdf_pages": [
+        5,
+        7,
+        8
+      ],
+      "labels": [
+        "nd p [11]",
+        "[11]",
+        "d run [11]",
+        "onc [11]",
+        "Nested decision persistence PR"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S020",
+      "reference_numbers": [
+        11
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/pull/5643",
+      "pdf_pages": [
+        5,
+        7,
+        8
+      ],
+      "labels": [
+        "patc [12]",
+        "[12]",
+        "rt co [12]",
+        "Tool guardrail result retention PR"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S021",
+      "reference_numbers": [
+        12
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.25.0",
+      "pdf_pages": [
+        5,
+        7,
+        8
+      ],
+      "labels": [
+        "[13]",
+        "ble r [13]",
+        "First stable release with all three fixes"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S022",
+      "reference_numbers": [
+        13
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.0",
+      "pdf_pages": [
+        2,
+        6,
+        7,
+        8
+      ],
+      "labels": [
+        "so a [14]",
+        "[14]",
+        "he O [14]",
+        "Latest stable release at the review"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S023",
+      "reference_numbers": [
+        14
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    }
+  ],
+  "unlinked_references": [],
+  "notes": "URLs extracted from PDF annotations; reference numbers mapped from printed register. HTTP reachability only, not semantic verification."
+}

@@ -1,0 +1,16 @@
+{
+  "publication_id": "2026-11-after-handoff",
+  "publication_date": "2026-11-27",
+  "status": "LOCAL_PREPUBLICATION_VERIFIED",
+  "pdf_sha256": "10624e6968045ee639fc3f1da3d757e9330a422a9bd6e7fcd8c072b9e5c3fa0a",
+  "pages": 9,
+  "source_bytes_match": true,
+  "pages_with_extractable_text": 9,
+  "unique_public_urls": 23,
+  "hyperlink_reachability": "CHECKED_WITH_UNRESOLVED_RECORDED",
+  "underlying_tests_rerun": false,
+  "production_verified": false,
+  "c2pa_signature_validated": false,
+  "limitations": "Local publication checks; remote verification is recorded separately. No independent reproduction or production verification.",
+  "source_links_unresolved": 5
+}
