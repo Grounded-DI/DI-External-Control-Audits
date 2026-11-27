@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "publication_id": "2026-11-after-approval",
+  "research_date": "2026-11-26",
+  "findings": [
+    {
+      "id": "2026-11-after-approval-NOV-01",
+      "evidence_class": "source_code",
+      "status": "REMAINS",
+      "applicable_version": "v2.15.1",
+      "source_pins": {
+        "baseline": "4c66a009106cbb855a79f4dc7383712057212e1e",
+        "main": "03725e8c67ca27b2c07569797a0c18e867e0b217",
+        "stable": "4798b7fe4c2a41134b3d9cea1e3986a7d04211b6"
+      },
+      "pdf_pages": [
+        2,
+        3,
+        4,
+        9
+      ],
+      "finding": "The reviewed history check precedes application callbacks; the report identifies a separate effective-argument fidelity boundary.",
+      "limitations": "Depends on application configuration; combined October scenarios not rerun.",
+      "pdf_reference_numbers": [
+        9,
+        10,
+        11,
+        12,
+        18
+      ],
+      "source_ids": [
+        "S004",
+        "S005",
+        "S006",
+        "S007",
+        "S009"
+      ]
+    },
+    {
+      "id": "2026-11-after-approval-NOV-02",
+      "evidence_class": "source_code",
+      "status": "UPSTREAM_IMPROVEMENT",
+      "applicable_version": "v2.15.1",
+      "source_pins": {
+        "baseline": "4c66a009106cbb855a79f4dc7383712057212e1e",
+        "main": "03725e8c67ca27b2c07569797a0c18e867e0b217",
+        "stable": "4798b7fe4c2a41134b3d9cea1e3986a7d04211b6"
+      },
+      "pdf_pages": [
+        5
+      ],
+      "finding": "The Enum patch restores expected underlying values for callable confirmation rules on the default validation path.",
+      "limitations": "Validation-enabled behavior differs; not a change to the separate approval-fidelity boundary.",
+      "pdf_reference_numbers": [
+        4,
+        5,
+        13,
+        14,
+        19
+      ],
+      "source_ids": [
+        "S003",
+        "S008",
+        "S013",
+        "S019",
+        "S020"
+      ]
+    },
+    {
+      "id": "2026-11-after-approval-NOV-03",
+      "evidence_class": "reported_local_test",
+      "status": "FAVORABLE_CONTROL",
+      "applicable_version": "v2.15.1",
+      "source_pins": {
+        "baseline": "4c66a009106cbb855a79f4dc7383712057212e1e",
+        "main": "03725e8c67ca27b2c07569797a0c18e867e0b217",
+        "stable": "4798b7fe4c2a41134b3d9cea1e3986a7d04211b6"
+      },
+      "pdf_pages": [
+        4,
+        6
+      ],
+      "finding": "Upstream tests cover unchanged approval and rejection and original-call history mismatch controls.",
+      "limitations": "Component tests, not fresh combined scenario reproduction.",
+      "pdf_reference_numbers": [
+        15,
+        16,
+        17,
+        19
+      ],
+      "source_ids": [
+        "S010",
+        "S011",
+        "S012",
+        "S013"
+      ]
+    },
+    {
+      "id": "2026-11-after-approval-NOV-04",
+      "evidence_class": "historical_test",
+      "status": "HISTORICAL",
+      "applicable_version": "v2.15.1",
+      "source_pins": {
+        "baseline": "4c66a009106cbb855a79f4dc7383712057212e1e",
+        "main": "03725e8c67ca27b2c07569797a0c18e867e0b217",
+        "stable": "4798b7fe4c2a41134b3d9cea1e3986a7d04211b6"
+      },
+      "pdf_pages": [
+        4,
+        6
+      ],
+      "finding": "October inert-tool and callback observations are historical evidence.",
+      "limitations": "The combined October cases were not rerun end to end.",
+      "pdf_reference_numbers": [
+        1
+      ],
+      "source_ids": [
+        "S001"
+      ]
+    },
+    {
+      "id": "2026-11-after-approval-NOV-05",
+      "evidence_class": "unresolved_question",
+      "status": "UNRESOLVED",
+      "applicable_version": "v2.15.1",
+      "source_pins": {
+        "baseline": "4c66a009106cbb855a79f4dc7383712057212e1e",
+        "main": "03725e8c67ca27b2c07569797a0c18e867e0b217",
+        "stable": "4798b7fe4c2a41134b3d9cea1e3986a7d04211b6"
+      },
+      "pdf_pages": [
+        7
+      ],
+      "finding": "Chronology documents the later Enum correction, without attribution to Grounded DI.",
+      "limitations": "No causal claim.",
+      "pdf_reference_numbers": [
+        4,
+        7,
+        8
+      ],
+      "source_ids": [
+        "S019",
+        "S021",
+        "S022"
+      ]
+    },
+    {
+      "id": "2026-11-after-approval-NOV-06",
+      "evidence_class": "production_behavior_not_tested",
+      "status": "UNVERIFIED",
+      "applicable_version": "v2.15.1",
+      "source_pins": {
+        "baseline": "4c66a009106cbb855a79f4dc7383712057212e1e",
+        "main": "03725e8c67ca27b2c07569797a0c18e867e0b217",
+        "stable": "4798b7fe4c2a41134b3d9cea1e3986a7d04211b6"
+      },
+      "pdf_pages": [
+        6
+      ],
+      "finding": "Managed deployments and actual reviewer interfaces are outside scope.",
+      "limitations": "Local open-source SDK only.",
+      "pdf_reference_numbers": [
+        1,
+        10,
+        11,
+        12
+      ],
+      "source_ids": [
+        "S001",
+        "S004",
+        "S005",
+        "S007"
+      ]
+    },
+    {
+      "id": "2026-11-after-approval-TESTS",
+      "evidence_class": "reported_local_test",
+      "status": "REPORTED_NOT_RERUN",
+      "applicable_version": "v2.15.1",
+      "source_pins": {
+        "baseline": "4c66a009106cbb855a79f4dc7383712057212e1e",
+        "main": "03725e8c67ca27b2c07569797a0c18e867e0b217",
+        "stable": "4798b7fe4c2a41134b3d9cea1e3986a7d04211b6"
+      },
+      "pdf_pages": [
+        6
+      ],
+      "finding": "Reported upstream test results.",
+      "limitations": "Python 3.12.14, pytest 9.2.0; zero failures or skips. Relevant code and tests at v2.15.1 match the main pin; stable was compared, not separately counted as a fresh run.",
+      "pdf_reference_numbers": [],
+      "source_ids": [],
+      "runs": [
+        {
+          "revision": "4c66a00",
+          "passed": 162,
+          "exit_code": 0
+        },
+        {
+          "revision": "03725e8",
+          "passed": 187,
+          "exit_code": 0
+        }
+      ]
+    }
+  ]
+}

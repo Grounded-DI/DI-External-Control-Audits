@@ -1,0 +1,404 @@
+===== PDF PAGE 1 =====
+GROUNDED DI LLC  / INDEPENDENT RESEARCH
+
+After Approval
+
+What Google ADK Confirms and What the
+Tool Receives
+
+
+Mark S. Weinstein
+Grounded DI LLC
+
+
+
+
+NOVEMBER 26, 2026  / AUTHOR REVIEW
+
+A companion to the October Google ADK confirmation audit. It follows a
+human decision from the confirmation screen to the point at which the
+application runs the tool. [1]
+
+
+COMPANION CONTENTS
+
+The approval question 02  • The confirmation path 03  •  October observations 04
+The November fix 05  •  Local verification 06  •  Public chronology 07
+Source register 08  •  Operator conclusions 09
+
+
+
+
+
+GROUNDED DI LLC  / AFTER APPROVAL                                                   1
+
+===== PDF PAGE 2 =====
+01  / THE APPROVAL QUESTION
+
+What the reviewer approves
+
+An approval screen gives a person a decision to make. The
+application still has work to do before it runs the tool.
+
+Imagine that a reviewer approves a preview for creating a draft record. Before
+the tool runs, does the application check that the record type and other material
+inputs still match the preview? This is an illustration of the approval boundary.
+
+The recorded call
+
+Google’s open-source Agent Development Kit (ADK) can pause a tool call for
+human confirmation and resume it after a response. The confirmation event
+supplies the original call’s ID, tool name and arguments. The client decides
+how to display them. When the response arrives, the SDK checks the original
+call against session history. [3] [9] [10]
+
+The call that runs
+
+Before dispatch, application callbacks can work with a copy of the arguments.
+The runtime evaluates confirmation on those working arguments and passes
+them to the tool if the call proceeds. The SDK’s history check and the use of
+effective arguments happen at different points in the reviewed path. [11] [12] [18]
+[22]
+
+Finding at the current pins
+
+The November Enum fix corrected how a callable confirmation rule receives
+certain argument values. The history check and callback order relevant to the
+October findings remain in place at the November 26 main pin and the latest
+stable release, v2.15.1. [4] [10] [11] [20] [21]
+
+
+
+
+
+GROUNDED DI LLC  / AFTER APPROVAL                                                   2
+
+===== PDF PAGE 3 =====
+02  / CONTROL FLOW
+
+The confirmation path
+
+In the reviewed path, the history check occurs before application
+callbacks get the working arguments.
+
+On resume, ADK resolves the pending call and compares the original tool
+name and arguments with session history. It then associates the response with
+that call. The caller prepares the working arguments, runs any configured
+before-tool callbacks, and checks whether confirmation applies before
+dispatch. [9] [10] [11] [12]
+
+
+
+
+
+Figure 1. Resumed call on the ordinary dispatch path. [9] [10] [11] [12]
+
+The reviewed gate checks whether the working call requires confirmation
+before applying the recorded answer. With a condition that remains true, an
+approval can carry forward and a rejection holds the call. The source contains
+no fresh equality check between the reviewed arguments and the effective
+arguments at dispatch. [10] [11] [12] [18]
+
+
+
+
+GROUNDED DI LLC  / AFTER APPROVAL                                                   3
+
+===== PDF PAGE 4 =====
+03  / OCTOBER OBSERVATIONS
+
+What carried forward
+
+The original audit used an in-memory runner, an inert tool and
+application callbacks configured for the study.
+
+
+ October           Evidence at the November
+                                                      Limit
+ observation        pin
+
+                  The upstream confirmation
+ Unchanged call                               The tested arguments
+                        tests passed for approval and
+ approved                                          stayed fixed.
+                       dispatch.
+
+                  The upstream gate test passed   The test kept the
+ Unchanged call
+                          for rejection while the call          confirmation condition in
+ rejected
+                      required confirmation.              force.
+
+                  The source still passes the
+ Arguments                               No fresh end-to-end run
+                     working arguments forward. An
+ changed after                                   combined a resumed
+                    upstream test confirms callback
+ approval                                            approval with that mutation.
+                      mutation separately.
+
+ Execution after                               The outcome depends on
+                  The gate still evaluates the
+ conditional                                              application configuration.
+                       confirmation condition before
+ rejection in the                                The October combination
+                      applying the decision.
+ October mock                               was not rerun.
+
+ Edited
+                     Processor tests passed for       The check applies to the
+ confirmation
+                   mismatched tool names and      recorded original call before
+ record raised an
+                     arguments.                       callbacks run.
+ error
+
+Sources for the original observations and current checks. [1] [10] [11] [12] [15] [16] [17]
+
+The November patch affected the inputs to a callable confirmation rule for
+Enum arguments. The two October callback observations concern a separate
+boundary in the execution path and remain supported by source review. [4] [5]
+[11] [12]
+
+
+
+
+
+GROUNDED DI LLC  / AFTER APPROVAL                                                   4
+
+===== PDF PAGE 5 =====
+04  / THE UPSTREAM FIX
+
+What Google fixed
+
+Google corrected a regression in how a callable confirmation rule
+received Enum arguments.
+
+An Enum gives an argument a fixed set of named choices. The underlying
+value of a choice might be a string. A confirmation rule written to compare that
+string can behave differently when it receives the named Enum member
+instead. The November patch restores the underlying values for the rule on the
+default validation path. [4] [5] [13] [14]
+
+
+ Configuration              What the rule receives
+
+                                Underlying values for annotated Enum, optional
+ Argument validation off
+                        Enum and list-of-Enum arguments after the ordinary
+  (default)
+                                preprocessing step.
+
+                                  Validated Enum members for those annotated
+ Argument validation on
+                               arguments.
+
+
+The function tool still receives preprocessed arguments when it runs. [4] [13] [14] [18] [19]
+
+The scope of the patch
+
+The patch changed function_tool.py and its tests. It did not reorder
+confirmation and callbacks or add a check that binds the final arguments to
+what the reviewer saw. Google’s upstream regression tests for the predicate
+passed in the current suite. [4] [5] [11] [12] [19]
+
+
+
+
+
+GROUNDED DI LLC  / AFTER APPROVAL                                                   5
+
+===== PDF PAGE 6 =====
+05  / LOCAL VERIFICATION
+
+What passed and what
+remains unverified
+
+The follow-up compared two pinned checkouts and ran the same
+five upstream test files.
+
+
+ Revision         Run scope                   Result
+
+ 4c66a00               Original October source pin     162 passed · exit 0
+
+ 03725e8           November 26 main pin         187 passed · exit 0
+
+                                                    Relevant code and tests
+ v2.15.1 · 4798b7f     Stable comparison
+                                               match the main pin
+
+The October book separately reported 29 upstream passes in its original local run. [1] [20] [21]
+
+Run receipt
+
+Python 3.12.14 and pytest 9.2.0. The local runner blocked external network
+calls. Both runs used the upstream confirmation processor, runner
+confirmation, gate helper, function tool and tool callback test files. Each fresh
+suite completed with zero failures or skips. [15] [16] [17] [19]
+
+python local_pytest.py -p pytest_asyncio.plugin -p pytest_mock
+-p no:cacheprovider -q --tb=short <five upstream test files>
+
+Evidence boundary
+
+The combined October scenarios were not repeated end to end. The source
+supports the conclusions about ordering. The tests establish the behavior of the
+individual components they exercised. This review covers the open-source
+Python SDK in local tests. Managed deployments and the reviewer’s actual
+interface remain outside the evidence. [1] [10] [11] [12] [15] [16] [17]
+
+
+
+
+
+GROUNDED DI LLC  / AFTER APPROVAL                                                   6
+
+===== PDF PAGE 7 =====
+06  / PUBLIC RECORD
+
+From October audit to
+November release
+
+The dates establish when the findings and implementation entered
+the public record.
+
+
+October 28 · 3:11 p.m.
+
+Grounded DI published the October audit of tool confirmation and callback
+ordering. [1] [2]
+
+November 6 · 5:28 p.m.
+
+The earliest patch record located in the public repository is the mainline
+commit 669f55b. Its message describes a regression in Enum values supplied
+to callable confirmation rules. [4] [5]
+
+November 6 · 5:29 p.m.
+
+The release branch recorded the same patch as 504d5d1. Both commits have
+the same Git patch ID. [4] [6]
+
+November 6 · 7:52 p.m.
+
+The v2.14.0 release pull request merged into the release candidate branch. [7]
+
+November 6 · 7:58 p.m.
+
+v2.14.0 became the first identifiable stable release containing the Enum fix.
+The public release timestamp is November 7 in UTC. [6] [8]
+
+November 26
+
+The follow-up pinned main at 03725e8 and checked it against stable v2.15.1,
+pinned at 4798b7f. [20] [21]
+
+Times are Eastern. The commit and release records reviewed give a technical reason for the patch and
+contain no attribution to Grounded DI. [4] [7] [8]
+
+
+
+GROUNDED DI LLC  / AFTER APPROVAL                                                   7
+
+===== PDF PAGE 8 =====
+07  / REFERENCES
+
+Source register
+
+Links identify the original publication, Google’s public change
+records and pinned code or tests.
+
+
+[1] October Google ADK audit October research edition, pages 1–3.
+
+[2] Original audit publication October public repository commit.
+
+[3] October baseline history check Original target resolution and history comparison.
+
+[4] November 6 Enum patch Mainline commit and stated motivation.
+
+[5] Patch parent comparison Exact patch contents against the parent revision.
+
+[6] Equivalent release-branch commit Release branch copy of the November patch.
+
+[7] v2.14.0 release pull request Release candidate merge record.
+
+[8] v2.14.0 release notes First stable release carrying the patch.
+
+[9] Current confirmation event Confirmation event and original call fields.
+
+[10] Current history check Current name, argument and ID checks.
+
+[11] Current callback and gate order Application hooks before the confirmation gate.
+
+[12] Current decision gate Predicate evaluation and application of the recorded answer.
+
+[13] Enum handling and flag default Argument validation flag and its default value.
+
+[14] Current predicate preprocessing Callable confirmation rule and Enum conversion.
+
+[15] Upstream approval and rejection tests Unchanged approval and rejection cases.
+
+[16] Upstream callback mutation test Standalone callback argument mutation case.
+
+[17] Upstream history mismatch tests Processor controls for mismatched original calls.
+
+[18] Current FunctionTool execution FunctionTool validation and invocation.
+
+[19] Upstream Enum confirmation tests Enum predicate tests for both validation settings.
+
+[20] Stable v2.15.1 release Latest stable release at follow-up.
+
+[21] Pinned November 26 main Exact main revision tested in the follow-up.
+
+[22] October baseline dispatch order Before-tool callback and gate order at the October pin.
+
+
+
+
+GROUNDED DI LLC  / AFTER APPROVAL                                                   8
+
+===== PDF PAGE 9 =====
+08  / OPERATOR CONCLUSIONS
+
+What an approval can
+establish
+
+A reviewer needs the tool and its consequential inputs to stay within
+the decision they made.
+
+
+What the SDK verifies
+
+The recorded response refers to an original tool call whose name and
+arguments match session history. An application that displays those fields can
+show the reviewer the recorded request. The reviewed check does not observe
+a later hook’s effective arguments. [9] [10] [11]
+
+What the owner must verify
+
+If exact approval matters, capture the tool identity and material inputs the
+reviewer saw. Confirm that the effective values about to be used still match the
+approved action. Where the application permits a material change, obtain a
+fresh decision. A rejected request should remain held until the application
+receives a separate authorization for a new action. [1] [10] [11] [12]
+
+Scope of this conclusion
+
+Google’s Enum fix makes callable confirmation rules more predictable on the
+default path. The October observation concerns the application’s relationship
+between the reviewed call and the effective call. This follow-up establishes that
+the relevant ordering remains in the source and identifies what the upstream
+tests verified locally. [4] [10] [11] [12] [15] [16] [19]
+
+Versions under review
+
+03725e8c67ca27b2c07569797a0c18e867e0b217  Main pin
+
+4798b7fe4c2a41134b3d9cea1e3986a7d04211b6  Stable v2.15.1
+
+
+
+GROUNDED DI LLC  / AFTER APPROVAL                                                   9

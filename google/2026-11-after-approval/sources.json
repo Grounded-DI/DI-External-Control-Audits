@@ -1,0 +1,570 @@
+{
+  "schema_version": 1,
+  "publication_id": "2026-11-after-approval",
+  "upstream_repository": "https://github.com/google/adk-python",
+  "sources": [
+    {
+      "url": "https://github.com/Grounded-DI/DI-External-Control-Audits/blob/8e684c95e7cb7867d5dabd47aa81c0dbe693b2d1/google/2026-10-control-audit/Google_ADK_Public_Research.txt",
+      "pdf_pages": [
+        1,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "labels": [
+        "co [1]",
+        "[1]",
+        "epl [1]",
+        "d D [1]",
+        "October Google ADK audit",
+        "eld [1]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S001",
+      "reference_numbers": [
+        1
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/Grounded-DI/DI-External-Control-Audits/commit/8e684c95e7cb7867d5dabd47aa81c0dbe693b2d1",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "labels": [
+        "I p [2]",
+        "Original audit publication"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S002",
+      "reference_numbers": [
+        2
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/blob/03725e8c67ca27b2c07569797a0c18e867e0b217/src/google/adk/features/_feature_registry.py#L202-L207",
+      "pdf_pages": [
+        5,
+        8
+      ],
+      "labels": [
+        "[13]",
+        "h res [13]",
+        "Enum handling and flag default"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S003",
+      "reference_numbers": [
+        13
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/blob/03725e8c67ca27b2c07569797a0c18e867e0b217/src/google/adk/flows/llm_flows/tools/_caller.py#L505-L588",
+      "pdf_pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "labels": [
+        "ace [11]",
+        "he u [11]",
+        "twe [11]",
+        "[11]",
+        "back [11]",
+        "bou [11]",
+        "s up [11]",
+        "men [11]",
+        "Current callback and gate order",
+        "ns in [11]",
+        "il th [11]",
+        "The [11]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S004",
+      "reference_numbers": [
+        11
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/blob/03725e8c67ca27b2c07569797a0c18e867e0b217/src/google/adk/flows/llm_flows/tools/_confirmation.py#L143-L218",
+      "pdf_pages": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        9
+      ],
+      "labels": [
+        "n pl [10]",
+        "espo [10]",
+        "k be [10]",
+        "[10]",
+        "callb [10]",
+        "oym [10]",
+        "Current history check",
+        "main [10]",
+        "unt [10]",
+        "st. T [10]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S005",
+      "reference_numbers": [
+        10
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/blob/03725e8c67ca27b2c07569797a0c18e867e0b217/src/google/adk/flows/llm_flows/tools/_functions.py#L204-L236",
+      "pdf_pages": [
+        2,
+        3,
+        8,
+        9
+      ],
+      "labels": [
+        "e re [9]",
+        "[9]",
+        "ol [9]",
+        "Current confirmation event",
+        "ue [9]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S006",
+      "reference_numbers": [
+        9
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/blob/03725e8c67ca27b2c07569797a0c18e867e0b217/src/google/adk/tools/_confirmation_utils.py#L48-L72",
+      "pdf_pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "labels": [
+        "se o [12]",
+        "en t [12]",
+        "[12]",
+        "ks, a [12]",
+        "unda [12]",
+        "stre [12]",
+        "ts an [12]",
+        "Current decision gate",
+        "n the [12]",
+        "he a [12]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S007",
+      "reference_numbers": [
+        12
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/blob/03725e8c67ca27b2c07569797a0c18e867e0b217/src/google/adk/tools/function_tool.py#L424-L449",
+      "pdf_pages": [
+        5,
+        8
+      ],
+      "labels": [
+        "[14]",
+        "store [14]",
+        "Current predicate preprocessing"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S008",
+      "reference_numbers": [
+        14
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/blob/03725e8c67ca27b2c07569797a0c18e867e0b217/src/google/adk/tools/function_tool.py#L495-L562",
+      "pdf_pages": [
+        2,
+        3,
+        5,
+        8
+      ],
+      "labels": [
+        "of [18]",
+        "he r [18]",
+        "[18]",
+        "Current FunctionTool execution"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S009",
+      "reference_numbers": [
+        18
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/blob/03725e8c67ca27b2c07569797a0c18e867e0b217/tests/unittests/flows/llm_flows/test_tool_callbacks.py#L170-L198",
+      "pdf_pages": [
+        4,
+        6,
+        8,
+        9
+      ],
+      "labels": [
+        "[16]",
+        "he r [16]",
+        "ol ca [16]",
+        "Upstream callback mutation test",
+        "urce [16]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S010",
+      "reference_numbers": [
+        16
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/blob/03725e8c67ca27b2c07569797a0c18e867e0b217/tests/unittests/flows/llm_flows/tools/test_confirmation.py#L880-L968",
+      "pdf_pages": [
+        4,
+        6,
+        8
+      ],
+      "labels": [
+        "[17]",
+        "evie [17]",
+        "llba [17]",
+        "Upstream history mismatch tests"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S011",
+      "reference_numbers": [
+        17
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/blob/03725e8c67ca27b2c07569797a0c18e867e0b217/tests/unittests/tools/test_confirmation_utils.py#L83-L123",
+      "pdf_pages": [
+        4,
+        6,
+        8,
+        9
+      ],
+      "labels": [
+        "[15]",
+        "nd th [15]",
+        "too [15]",
+        "Upstream approval and rejection tests",
+        "e so [15]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S012",
+      "reference_numbers": [
+        15
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/blob/03725e8c67ca27b2c07569797a0c18e867e0b217/tests/unittests/tools/test_function_tool.py#L1850-L2020",
+      "pdf_pages": [
+        5,
+        6,
+        8,
+        9
+      ],
+      "labels": [
+        "am [19]",
+        "[19]",
+        "ack t [19]",
+        "Upstream Enum confirmation tests",
+        "e an [19]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S013",
+      "reference_numbers": [
+        19
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/blob/4c66a009106cbb855a79f4dc7383712057212e1e/src/google/adk/flows/llm_flows/tools/_caller.py#L506-L572",
+      "pdf_pages": [
+        2,
+        8
+      ],
+      "labels": [
+        "effe [22]",
+        "October baseline dispatch order"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S014",
+      "reference_numbers": [
+        22
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/blob/4c66a009106cbb855a79f4dc7383712057212e1e/src/google/adk/flows/llm_flows/tools/_confirmation.py#L143-L218",
+      "pdf_pages": [
+        2,
+        8
+      ],
+      "labels": [
+        "th [3]",
+        "October baseline history check"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S015",
+      "reference_numbers": [
+        3
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/commit/03725e8c67ca27b2c07569797a0c18e867e0b217",
+      "pdf_pages": [
+        2,
+        6,
+        7,
+        8,
+        9
+      ],
+      "labels": [
+        "he N [21]",
+        "[21]",
+        "mai [21]",
+        "Pinned November 26 main",
+        "7 Main pin"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S016",
+      "reference_numbers": [
+        21
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/commit/4798b7fe4c2a41134b3d9cea1e3986a7d04211b6",
+      "pdf_pages": [
+        9
+      ],
+      "labels": [
+        "6 Stable v2.15.1"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S017",
+      "reference_numbers": [],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/commit/504d5d1643d4961a54b56d142e15022b580b9894",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "labels": [
+        "ntai [6]",
+        "ed [6]",
+        "Equivalent release-branch commit"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S018",
+      "reference_numbers": [
+        6
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/commit/669f55bbaa75f49e59a2273c2ecbb534749c85b0",
+      "pdf_pages": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "labels": [
+        "n i [4]",
+        "ara [4]",
+        "ogl [4]",
+        "[4]",
+        "pa [4]",
+        "ord [4]",
+        "des [4]",
+        "November 6 Enum patch",
+        "rem [4]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S019",
+      "reference_numbers": [
+        4
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/compare/b5b6e58d6b095283e438fd3fa110841b0d39be67...669f55bbaa75f49e59a2273c2ecbb534749c85b0",
+      "pdf_pages": [
+        4,
+        5,
+        7,
+        8
+      ],
+      "labels": [
+        "te [5]",
+        "e’s [5]",
+        "tch [5]",
+        "scri [5]",
+        "Patch parent comparison"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S020",
+      "reference_numbers": [
+        5
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/pull/7990",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "labels": [
+        "[7]",
+        "v2.14.0 release pull request"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S021",
+      "reference_numbers": [
+        7
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/releases/tag/v2.14.0",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "labels": [
+        "[8]",
+        "nin [8]",
+        "v2.14.0 release notes"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S022",
+      "reference_numbers": [
+        8
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/google/adk-python/releases/tag/v2.15.1",
+      "pdf_pages": [
+        2,
+        6,
+        7,
+        8
+      ],
+      "labels": [
+        "at t [20]",
+        "[20]",
+        "ned m [20]",
+        "Stable v2.15.1 release"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S023",
+      "reference_numbers": [
+        20
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    }
+  ],
+  "unlinked_references": [],
+  "notes": "URLs extracted from PDF annotations; reference numbers mapped from printed register. HTTP reachability only, not semantic verification."
+}
