@@ -1,0 +1,396 @@
+===== PDF PAGE 1 =====
+GROUNDED DI LLC  / INDEPENDENT RESEARCH
+
+After the Write
+
+GoDaddy’s DNS Fix and the State of a
+Partially Failed Update
+
+
+Mark S. Weinstein
+Grounded DI LLC
+
+
+
+
+NOVEMBER 26, 2026  / AUTHOR REVIEW
+
+A companion to the October 2026 GoDaddy DNS Control Audit. The scope is
+the public GoDaddy CLI and its DNS set command. [1]
+
+
+COMPANION CONTENTS
+
+The three-record illustration 02  • What GoDaddy shipped 03
+The command flow 04  •  Reading the result 05  •  Verification 06
+Public chronology 07  •  Source register 08  •  Caller conclusions 09
+
+
+
+
+
+GROUNDED DI LLC  / AFTER THE WRITE                                                   1
+
+===== PDF PAGE 2 =====
+01  / ILLUSTRATION
+
+Three records and a timeout
+
+Two updates succeed. The client waits for a response to the third and
+times out.
+
+Imagine that you use the GoDaddy CLI to change three DNS records at the
+same name. The first two requests return success. The third times out. When
+the CLI returns, you have two confirmed responses and one unanswered
+question.
+
+
+ Request     What the client saw  What that tells you
+
+ Record 1     Success response    The server reported success for this action.
+
+ Record 2     Success response    The server reported success for this action.
+
+                                The client did not receive a conclusive
+ Record 3     Timeout
+                                      response.
+
+
+Illustrative sequence. The table is a hypothetical example, not a test run.
+
+What all or nothing means
+
+An atomic batch gives you an all-or-nothing result. Either all three changes
+take effect or none do. GoDaddy’s CLI reconciles its plan through separate
+record operations. An earlier write can take effect even if a later action returns
+an error. [6] [13] [14]
+
+Why a fresh read matters
+
+The server may already have applied the third update when the client times out.
+Before retrying, the useful question is what the record set contains now. The
+answer can distinguish a record that still needs work from a write that already
+took effect. [12] [15]
+
+
+
+
+GROUNDED DI LLC  / AFTER THE WRITE                                                   2
+
+===== PDF PAGE 3 =====
+02  / UPSTREAM CHANGES
+
+What GoDaddy shipped
+
+The October book examined two ways the command could finish
+with records that differed from the requested set.
+
+The baseline was GoDaddy CLI v0.2.31, revision 6aa64b6. PR #352 at
+46a97c5 changed only TTL updates to a delete-and-recreate path that tried to
+restore the old record after a failed create. Ordinary replacements still used the
+original create-then-delete sequence. [1] [5] [10] [22]
+
+
+ October
+               What changed with #359        Finding at the main pin
+ observation
+
+               An ordinary replacement now     Narrowed. The specific
+ OBS-01         updates the existing record in     cleanup failure is removed.
+  Partial            place. The old create-then-        Separate actions can still
+ replacement     delete sequence is gone from       partially complete a multi-
+                      that path.                         record plan.
+
+              A final read compares the        Addressed in the tested path.
+ OBS-02
+                  requested records with the       The mismatch is reported and
+ Unverified
+                   records observed. An extra or      the unexpected record is left in
+  final set
+                   missing record is an error.          place.
+
+
+Source trail for the two observations [1] [6] [10] [11] [12] [15] [17] [18]
+
+GoDaddy merged both changes in f10b2c4 and first shipped them in stable
+release v0.2.38. The relevant controls remain present at the November 26 main
+pin. GoDaddy reported test-environment checks of single-record replacement
+and of final readback with a second writer. [6] [8] [11] [12] [15]
+
+
+
+
+
+GROUNDED DI LLC  / AFTER THE WRITE                                                   3
+
+===== PDF PAGE 4 =====
+03  / CONTROL FLOW
+
+Where the paths diverge
+
+A failed action and a failed readback are different exits from the
+same command.
+
+The command reads the requested records and calculates a plan. The
+apply_plan function walks the plan and collects outcomes for each action. The
+command then calls summarize_set_outcomes, which returns an error when an
+action has failed. That error returns from the command before
+verify_final_state is called. [12] [13] [14]
+
+
+
+
+
+Figure 1. The command’s return order at main revision 67cd040. [12] [13] [14] [15]
+
+When all actions report success, verify_final_state reads the requested zone,
+type and name. It compares record contents and duplicate counts. It compares
+TTL when the caller specified one. A read error leaves the requested result
+unconfirmed. A mismatch is reported with the extra or missing records that the
+verifier observed. [15] [18] [20]
+
+
+
+
+
+GROUNDED DI LLC  / AFTER THE WRITE                                                   4
+
+===== PDF PAGE 5 =====
+04  / OPERATOR EVIDENCE
+
+Reading the result
+
+The records in the success payload and the records returned by the
+final read now serve different purposes.
+
+
+The success payload changed
+
+PR #359 originally used the records from final readback in the success
+payload. PR #383 changed the JSON so dry runs and real writes share a record-
+by-record shape, including actions and old or new values. At the November 26
+pin, the command builds that payload from action outcomes. It still requires the
+final read to match before returning success. [9] [12] [14] [21]
+
+A readback after partial failure
+
+The current partial-failure message helps locate the action that returned an
+error. If a readback also ran on that path, it could report which requested
+records it found, what was missing or extra, and whether the read itself failed.
+That would let a caller decide what to retry based on what was observed. [12]
+[14] [15]
+
+This is a proposed improvement to the failure report. Reading after an error
+would leave each earlier write in place and would not prevent a later writer
+from changing the records. The batch would still use separate record
+operations. [6] [13] [15]
+
+Controls preserved in the reviewed path
+
+The planner leaves already matching records unwritten, and a planner test
+covers matches after hostname normalization. The source reuses the requested
+zone across the path and aborts before writing if an initially returned record has
+no ID. A new invocation reads and replans. The original lost-response fixture
+was unavailable for a fresh rerun. [12] [13] [19] [20]
+
+
+
+
+GROUNDED DI LLC  / AFTER THE WRITE                                                   5
+
+===== PDF PAGE 6 =====
+05  / VERIFICATION
+
+What was checked
+
+The follow-up used pinned source and focused upstream tests in
+isolated local checkouts.
+
+
+ Revision      Scope                               Passed     Exit
+
+ 6aa64b6         Original v0.2.31 baseline                  24        0
+
+ 46a97c5      PR #352 interim TTL change               27        0
+
+ f10b2c4      PR #359 merge                         42        0
+
+ 67cd040       Main pin reviewed Nov. 26                 54        0
+
+Rust 1.100.0. Zero failures and zero ignored tests in each focused run.
+
+cargo test --offline --locked -j 6 -p godaddy-cli --bin gddy dns::set::
+
+Source and mock evidence
+
+The source establishes the early return and the readback order. The baseline
+mock covers the failed cleanup action. The current mocks cover a failed PUT
+and readback with an unexpected record. GoDaddy separately reported live
+checks in a throwaway zone in its test environment. The original private
+fixtures were unavailable for this follow-up. Production behavior remains
+unverified. [6] [12] [16] [17] [18]
+
+Separate DI² harness check
+
+The DI² v0.3.1 quickstart exited 0. All 158 manifest entries verified with
+integrity checks before and after execution. The run recorded 99 core
+implementation passes, six expected reproductions in deliberately defective
+fixtures, and 135 unit passes. These results concern the DI² harness. The
+GoDaddy test totals above are from Rust.
+
+
+Grounded DI follow-up audit, November 26, 2026. Evidence retained in the local run logs and DI²
+quickstart receipt.
+
+
+
+GROUNDED DI LLC  / AFTER THE WRITE                                                   6
+
+===== PDF PAGE 7 =====
+06  / PUBLIC RECORD
+
+From report to release
+
+The public record shows when the work emerged and where the
+code overlaps the October observations.
+
+
+July 21–22
+
+Issue #136 documented a prior problem with single-record PUT. GoDaddy
+described moving the CLI to separate create and delete operations while the
+API issue was investigated. [3]
+
+September 12–October 8
+
+PR #257 was opened and then merged. Its September 22 review identified a
+retained-record TTL case that the CLI still mishandled. [4]
+
+October 28 · 1:58 p.m.
+
+Grounded DI published its two DNS set observations. [1] [2]
+
+November 1–2
+
+PR #352 opened and merged, following up on the TTL case from #257. [5]
+
+November 3 · 8:34 p.m.
+
+PR #359 opened. Its initial submission included in-place replacement and a
+final readback check. [6]
+
+November 16 · 4:34–8:06 p.m.
+
+PR #359 merged at 4:34 p.m. The rolling alpha publish step finished at 4:40
+p.m. The first stable release containing the fix, v0.2.38, was published at 8:06
+p.m. [6] [7] [8]
+
+Times are Eastern. The reviewed issue, pull requests and discussion do not attribute the change to
+Grounded DI. The chronology establishes sequence and technical overlap. Attribution remains
+unresolved. [3] [4] [5] [6]
+
+
+
+
+
+GROUNDED DI LLC  / AFTER THE WRITE                                                   7
+
+===== PDF PAGE 8 =====
+07  / REFERENCE NOTES
+
+Source register
+
+Numbered links in the text lead to public records or pinned source.
+The local run results are summarized on page 6.
+
+
+[1] October DNS Control Audit October edition. PDF pages 10–15 cover the observations
+and favorable controls.
+
+[2] October book publication October 28 public repository commit.
+
+[3] Issue #136 July issue and GoDaddy’s response.
+
+[4] PR #257 and review Retained record pairing and the September TTL review.
+
+[5] Interim PR #352 TTL workaround, stated scope, and tests.
+
+[6] Merged PR #359 Replacement, final comparison, and GoDaddy’s verification account.
+
+[7] Rolling alpha publication job Successful publish step for the exact merge revision.
+
+[8] Stable release v0.2.38 First stable release containing the change.
+
+[9] Output change in PR #383 Change to the dry-run and real-write JSON.
+
+[10] Original replacement code apply_replace at the original baseline.
+
+[11] Current replacement code send_record at the November main pin.
+
+[12] Current command and readback order Read, plan, apply, summarize, and verify order.
+
+[13] Current plan execution apply_plan and its per-record execution loop.
+
+[14] Current outcome summary summarize_set_outcomes and partial failure handling.
+
+[15] Current final state verifier final_set_mismatch and verify_final_state.
+
+[16] Baseline cleanup failure test Baseline mock for cleanup failure.
+
+[17] Current failed PUT mock Current mock for an unsuccessful in-place update.
+
+[18] Current readback mocks Current mocks for an extra record and a failed readback.
+
+[19] Current no-op planner test Planner coverage for an already matching record.
+
+[20] Current scoped record fetch fetch_records and its zone, type, and name inputs.
+
+[21] Merged success payload Original PR #359 output built from final readback.
+
+[22] Interim TTL implementation retime_record and the interim restore attempt.
+
+
+GROUNDED DI LLC  / AFTER THE WRITE                                                   8
+
+===== PDF PAGE 9 =====
+08  / CALLER CONCLUSIONS
+
+What the result tells you
+
+The updated CLI gives callers a stronger basis for interpreting
+success. The error paths still have distinct meanings.
+
+
+Successful command
+
+The action summary reported success and the final read matched the requested
+record set under the CLI’s comparison rules. That is evidence of what the CLI
+read at verification time. On current main, the accompanying records payload
+describes the action outcomes. [9] [12] [14] [15]
+
+Partial failure
+
+At least one action returned an error. Earlier actions may already have changed
+the set and a timed-out action may have applied. The command returns without
+its final verification read. A separate read gives the caller a current record set to
+compare against the requested one before retrying. [12] [13] [14]
+
+Readback failed
+
+The action summary reached the verification step. The CLI could not complete
+the confirming read, so the final state is unconfirmed. If a read instead
+completes and finds a mismatch, the CLI reports the discrepancy it observed
+and leaves the unexpected records in place. [12] [15] [18]
+
+
+Version under review
+
+GoDaddy CLI main, observed November 26, 2026
+
+67cd040e663ef6fe7f072167191520e907320bb8Open pinned commit
+
+
+
+
+
+GROUNDED DI LLC  / AFTER THE WRITE                                                   9

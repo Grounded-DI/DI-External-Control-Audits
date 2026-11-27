@@ -1,0 +1,542 @@
+{
+  "schema_version": 1,
+  "publication_id": "2026-11-after-the-write",
+  "upstream_repository": "https://github.com/godaddy/cli",
+  "sources": [
+    {
+      "url": "https://github.com/Grounded-DI/DI-External-Control-Audits/blob/14102d0fbc4764f659f8334314d4ecb41a5563a8/godaddy/2026-10-control-audit/GoDaddy_Control_Audit_Public_Research_Edition.txt",
+      "pdf_pages": [
+        1,
+        3,
+        7,
+        8
+      ],
+      "labels": [
+        "ont [1]",
+        "[1]",
+        "eat [1]",
+        "October DNS Control Audit"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S001",
+      "reference_numbers": [
+        1
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/Grounded-DI/DI-External-Control-Audits/commit/14102d0fbc4764f659f8334314d4ecb41a5563a8",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "labels": [
+        "[2]",
+        "October book publication"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S002",
+      "reference_numbers": [
+        2
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/actions/runs/43961446917/job/133633017071",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "labels": [
+        "he f [7]",
+        "Rolling alpha publication job"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S003",
+      "reference_numbers": [
+        7
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/blob/46a97c583f4eca5a2241c7ea440482c278a091f1/rust/src/dns/set/write.rs#L250-L324",
+      "pdf_pages": [
+        3,
+        8
+      ],
+      "labels": [
+        "inar [22]",
+        "Interim TTL implementation"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S004",
+      "reference_numbers": [
+        22
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/blob/67cd040e663ef6fe7f072167191520e907320bb8/rust/src/dns/records.rs#L798-L853",
+      "pdf_pages": [
+        4,
+        5,
+        8
+      ],
+      "labels": [
+        "h is [20]",
+        "The [20]",
+        "Current scoped record fetch"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S005",
+      "reference_numbers": [
+        20
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/blob/67cd040e663ef6fe7f072167191520e907320bb8/rust/src/dns/set/apply.rs#L45-L115",
+      "pdf_pages": [
+        2,
+        4,
+        5,
+        8,
+        9
+      ],
+      "labels": [
+        "atio [13]",
+        "[13]",
+        "urns [13]",
+        "plan [13]",
+        "g the [13]",
+        "Current plan execution",
+        "ler a [13]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S006",
+      "reference_numbers": [
+        13
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/blob/67cd040e663ef6fe7f072167191520e907320bb8/rust/src/dns/set/mod.rs#L137-L208",
+      "pdf_pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "labels": [
+        "dist [12]",
+        "ingl [12]",
+        "[12]",
+        "ret [12]",
+        "d re [12]",
+        "ailed [12]",
+        "on o [12]",
+        "una [12]",
+        "Current command and readback order",
+        "por [12]",
+        "cal [12]",
+        "ent m [12]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S007",
+      "reference_numbers": [
+        12
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/blob/67cd040e663ef6fe7f072167191520e907320bb8/rust/src/dns/set/outcome.rs#L103-L155",
+      "pdf_pages": [
+        2,
+        4,
+        5,
+        8,
+        9
+      ],
+      "labels": [
+        "ns. [14]",
+        "[14]",
+        "s fro [14]",
+        "Tha [14]",
+        "outc [14]",
+        "Current outcome summary",
+        "a cu [14]",
+        "main [14]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S008",
+      "reference_numbers": [
+        14
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/blob/67cd040e663ef6fe7f072167191520e907320bb8/rust/src/dns/set/plan.rs#L416-L440",
+      "pdf_pages": [
+        5,
+        8
+      ],
+      "labels": [
+        "ns. T [19]",
+        "Current no-op planner test"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S009",
+      "reference_numbers": [
+        19
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/blob/67cd040e663ef6fe7f072167191520e907320bb8/rust/src/dns/set/verify.rs#L64-L149",
+      "pdf_pages": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "labels": [
+        "ingu [15]",
+        "le-re [15]",
+        "[15]",
+        "mism [15]",
+        "e rec [15]",
+        "at w [15]",
+        "Current final state verifier",
+        "ts th [15]",
+        "n, th [15]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S010",
+      "reference_numbers": [
+        15
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/blob/67cd040e663ef6fe7f072167191520e907320bb8/rust/src/dns/set/verify_tests.rs#L239-L295",
+      "pdf_pages": [
+        3,
+        4,
+        6,
+        8,
+        9
+      ],
+      "labels": [
+        "[18]",
+        "match [18]",
+        "e for [18]",
+        "Current readback mocks",
+        "e di [18]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S011",
+      "reference_numbers": [
+        18
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/blob/67cd040e663ef6fe7f072167191520e907320bb8/rust/src/dns/set/write.rs#L35-L59",
+      "pdf_pages": [
+        3,
+        8
+      ],
+      "labels": [
+        "of s [11]",
+        "[11]",
+        "Current replacement code"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S012",
+      "reference_numbers": [
+        11
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/blob/67cd040e663ef6fe7f072167191520e907320bb8/rust/src/dns/set/write_tests.rs#L428-L449",
+      "pdf_pages": [
+        3,
+        6,
+        8
+      ],
+      "labels": [
+        "[17]",
+        "able [17]",
+        "Current failed PUT mock"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S013",
+      "reference_numbers": [
+        17
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/blob/6aa64b60103d6c0807a3da9e4cde9380381e29a1/rust/src/dns/set/write.rs#L200-L247",
+      "pdf_pages": [
+        3,
+        8
+      ],
+      "labels": [
+        "[10]",
+        "Ord [10]",
+        "Original replacement code"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S014",
+      "reference_numbers": [
+        10
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/blob/6aa64b60103d6c0807a3da9e4cde9380381e29a1/rust/src/dns/set/write.rs#L867-L913",
+      "pdf_pages": [
+        6,
+        8
+      ],
+      "labels": [
+        "vail [16]",
+        "Baseline cleanup failure test"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S015",
+      "reference_numbers": [
+        16
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/blob/f10b2c4ef78fa91c97e791a2ad8e5a1bba3176f1/rust/src/dns/set/mod.rs#L226-L256",
+      "pdf_pages": [
+        5,
+        8
+      ],
+      "labels": [
+        "ome [21]",
+        "Merged success payload"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S016",
+      "reference_numbers": [
+        21
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/commit/67cd040e663ef6fe7f072167191520e907320bb8",
+      "pdf_pages": [
+        9
+      ],
+      "labels": [
+        "8Open pinned commit"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S017",
+      "reference_numbers": [],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/issues/136",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "labels": [
+        "[3]",
+        "o s [3]",
+        "Issue #136"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S018",
+      "reference_numbers": [
+        3
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/pull/257#discussion_r4075331888",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "labels": [
+        "[4]",
+        "2 re [4]",
+        "PR #257 and review"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S019",
+      "reference_numbers": [
+        4
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/pull/352",
+      "pdf_pages": [
+        3,
+        7,
+        8
+      ],
+      "labels": [
+        "e. [5]",
+        "[5]",
+        "Interim PR #352"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S020",
+      "reference_numbers": [
+        5
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/pull/359",
+      "pdf_pages": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "labels": [
+        "per [6]",
+        "hec [6]",
+        "[6]",
+        "ing [6]",
+        "re [6]",
+        "Th [6]",
+        "nit [6]",
+        "Merged PR #359"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S021",
+      "reference_numbers": [
+        6
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/pull/383",
+      "pdf_pages": [
+        5,
+        8,
+        9
+      ],
+      "labels": [
+        "cti [9]",
+        "Output change in PR #383",
+        "urre [9]"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S022",
+      "reference_numbers": [
+        9
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/godaddy/cli/releases/tag/v0.2.38",
+      "pdf_pages": [
+        3,
+        7,
+        8
+      ],
+      "labels": [
+        "ks [8]",
+        "irs [8]",
+        "Stable release v0.2.38"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S023",
+      "reference_numbers": [
+        8
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    }
+  ],
+  "unlinked_references": [],
+  "notes": "URLs extracted from PDF annotations; reference numbers mapped from printed register. HTTP reachability only, not semantic verification."
+}

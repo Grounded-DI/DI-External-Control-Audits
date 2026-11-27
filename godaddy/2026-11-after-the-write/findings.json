@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "publication_id": "2026-11-after-the-write",
+  "research_date": "2026-11-26",
+  "findings": [
+    {
+      "id": "2026-11-after-the-write-OBS-01",
+      "evidence_class": "source_code",
+      "status": "NARROWED",
+      "applicable_version": "v0.2.38; November 26 main",
+      "source_pins": {
+        "baseline": "6aa64b60103d6c0807a3da9e4cde9380381e29a1",
+        "interim": "46a97c583f4eca5a2241c7ea440482c278a091f1",
+        "merge": "f10b2c4ef78fa91c97e791a2ad8e5a1bba3176f1",
+        "main": "67cd040e663ef6fe7f072167191520e907320bb8"
+      },
+      "pdf_pages": [
+        3,
+        4
+      ],
+      "finding": "Ordinary replacement uses an in-place update; separate record operations can still partially complete a multi-record plan.",
+      "limitations": "Scoped to the reviewed CLI path, not the managed service.",
+      "pdf_reference_numbers": [
+        6,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "source_ids": [
+        "S006",
+        "S007",
+        "S008",
+        "S012",
+        "S014",
+        "S021"
+      ]
+    },
+    {
+      "id": "2026-11-after-the-write-OBS-02",
+      "evidence_class": "source_code",
+      "status": "ADDRESSED_IN_TESTED_PATH",
+      "applicable_version": "v0.2.38; November 26 main",
+      "source_pins": {
+        "baseline": "6aa64b60103d6c0807a3da9e4cde9380381e29a1",
+        "interim": "46a97c583f4eca5a2241c7ea440482c278a091f1",
+        "merge": "f10b2c4ef78fa91c97e791a2ad8e5a1bba3176f1",
+        "main": "67cd040e663ef6fe7f072167191520e907320bb8"
+      },
+      "pdf_pages": [
+        3,
+        4
+      ],
+      "finding": "On successful actions, final readback compares the requested and observed record sets; mismatch is an error.",
+      "limitations": "Only evidence of the state at verification time; production not verified.",
+      "pdf_reference_numbers": [
+        6,
+        12,
+        15,
+        18
+      ],
+      "source_ids": [
+        "S007",
+        "S010",
+        "S011",
+        "S021"
+      ]
+    },
+    {
+      "id": "2026-11-after-the-write-NOV-01",
+      "evidence_class": "source_code",
+      "status": "REMAINS",
+      "applicable_version": "v0.2.38; November 26 main",
+      "source_pins": {
+        "baseline": "6aa64b60103d6c0807a3da9e4cde9380381e29a1",
+        "interim": "46a97c583f4eca5a2241c7ea440482c278a091f1",
+        "merge": "f10b2c4ef78fa91c97e791a2ad8e5a1bba3176f1",
+        "main": "67cd040e663ef6fe7f072167191520e907320bb8"
+      },
+      "pdf_pages": [
+        4,
+        5,
+        9
+      ],
+      "finding": "An action failure returns before final readback; earlier actions may have changed the set.",
+      "limitations": "The hypothetical lost-response sequence was not freshly reproduced.",
+      "pdf_reference_numbers": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "source_ids": [
+        "S006",
+        "S007",
+        "S008",
+        "S010"
+      ]
+    },
+    {
+      "id": "2026-11-after-the-write-NOV-02",
+      "evidence_class": "source_code",
+      "status": "FAVORABLE_CONTROL",
+      "applicable_version": "v0.2.38; November 26 main",
+      "source_pins": {
+        "baseline": "6aa64b60103d6c0807a3da9e4cde9380381e29a1",
+        "interim": "46a97c583f4eca5a2241c7ea440482c278a091f1",
+        "merge": "f10b2c4ef78fa91c97e791a2ad8e5a1bba3176f1",
+        "main": "67cd040e663ef6fe7f072167191520e907320bb8"
+      },
+      "pdf_pages": [
+        5
+      ],
+      "finding": "Matching records are not rewritten; new invocation reads and replans.",
+      "limitations": "Original lost-response fixture unavailable.",
+      "pdf_reference_numbers": [
+        12,
+        13,
+        19,
+        20
+      ],
+      "source_ids": [
+        "S005",
+        "S006",
+        "S007",
+        "S009"
+      ]
+    },
+    {
+      "id": "2026-11-after-the-write-NOV-03",
+      "evidence_class": "vendor_reported_verification",
+      "status": "REPORTED",
+      "applicable_version": "v0.2.38; November 26 main",
+      "source_pins": {
+        "baseline": "6aa64b60103d6c0807a3da9e4cde9380381e29a1",
+        "interim": "46a97c583f4eca5a2241c7ea440482c278a091f1",
+        "merge": "f10b2c4ef78fa91c97e791a2ad8e5a1bba3176f1",
+        "main": "67cd040e663ef6fe7f072167191520e907320bb8"
+      },
+      "pdf_pages": [
+        3,
+        6
+      ],
+      "finding": "GoDaddy reported test-environment replacement and concurrent-writer readback checks.",
+      "limitations": "Vendor-reported, not independently repeated in production.",
+      "pdf_reference_numbers": [
+        6
+      ],
+      "source_ids": [
+        "S021"
+      ]
+    },
+    {
+      "id": "2026-11-after-the-write-NOV-04",
+      "evidence_class": "hypothetical_illustration",
+      "status": "ILLUSTRATIVE",
+      "applicable_version": "v0.2.38; November 26 main",
+      "source_pins": {
+        "baseline": "6aa64b60103d6c0807a3da9e4cde9380381e29a1",
+        "interim": "46a97c583f4eca5a2241c7ea440482c278a091f1",
+        "merge": "f10b2c4ef78fa91c97e791a2ad8e5a1bba3176f1",
+        "main": "67cd040e663ef6fe7f072167191520e907320bb8"
+      },
+      "pdf_pages": [
+        2
+      ],
+      "finding": "The three-record timeout example illustrates an inconclusive response after earlier successes.",
+      "limitations": "Not a test run.",
+      "pdf_reference_numbers": [
+        12,
+        15
+      ],
+      "source_ids": [
+        "S007",
+        "S010"
+      ]
+    },
+    {
+      "id": "2026-11-after-the-write-NOV-05",
+      "evidence_class": "proposed_improvement",
+      "status": "PROPOSED",
+      "applicable_version": "v0.2.38; November 26 main",
+      "source_pins": {
+        "baseline": "6aa64b60103d6c0807a3da9e4cde9380381e29a1",
+        "interim": "46a97c583f4eca5a2241c7ea440482c278a091f1",
+        "merge": "f10b2c4ef78fa91c97e791a2ad8e5a1bba3176f1",
+        "main": "67cd040e663ef6fe7f072167191520e907320bb8"
+      },
+      "pdf_pages": [
+        5
+      ],
+      "finding": "A failure-path readback could report observed discrepancies without implying rollback or atomicity.",
+      "limitations": "Proposal, not implemented or verified by this review.",
+      "pdf_reference_numbers": [
+        12,
+        14,
+        15
+      ],
+      "source_ids": [
+        "S007",
+        "S008",
+        "S010"
+      ]
+    },
+    {
+      "id": "2026-11-after-the-write-NOV-06",
+      "evidence_class": "unresolved_question",
+      "status": "UNRESOLVED",
+      "applicable_version": "v0.2.38; November 26 main",
+      "source_pins": {
+        "baseline": "6aa64b60103d6c0807a3da9e4cde9380381e29a1",
+        "interim": "46a97c583f4eca5a2241c7ea440482c278a091f1",
+        "merge": "f10b2c4ef78fa91c97e791a2ad8e5a1bba3176f1",
+        "main": "67cd040e663ef6fe7f072167191520e907320bb8"
+      },
+      "pdf_pages": [
+        7
+      ],
+      "finding": "Public chronology establishes technical overlap, not attribution.",
+      "limitations": "No attribution to Grounded DI in reviewed records.",
+      "pdf_reference_numbers": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_ids": [
+        "S018",
+        "S019",
+        "S020",
+        "S021"
+      ]
+    },
+    {
+      "id": "2026-11-after-the-write-NOV-07",
+      "evidence_class": "production_behavior_not_tested",
+      "status": "UNVERIFIED",
+      "applicable_version": "v0.2.38; November 26 main",
+      "source_pins": {
+        "baseline": "6aa64b60103d6c0807a3da9e4cde9380381e29a1",
+        "interim": "46a97c583f4eca5a2241c7ea440482c278a091f1",
+        "merge": "f10b2c4ef78fa91c97e791a2ad8e5a1bba3176f1",
+        "main": "67cd040e663ef6fe7f072167191520e907320bb8"
+      },
+      "pdf_pages": [
+        6
+      ],
+      "finding": "Production behavior was not verified.",
+      "limitations": "Original private fixtures unavailable for this follow-up.",
+      "pdf_reference_numbers": [
+        16,
+        17,
+        18
+      ],
+      "source_ids": [
+        "S011",
+        "S013",
+        "S015"
+      ]
+    },
+    {
+      "id": "2026-11-after-the-write-TESTS",
+      "evidence_class": "reported_local_test",
+      "status": "REPORTED_NOT_RERUN",
+      "applicable_version": "v0.2.38; November 26 main",
+      "source_pins": {
+        "baseline": "6aa64b60103d6c0807a3da9e4cde9380381e29a1",
+        "interim": "46a97c583f4eca5a2241c7ea440482c278a091f1",
+        "merge": "f10b2c4ef78fa91c97e791a2ad8e5a1bba3176f1",
+        "main": "67cd040e663ef6fe7f072167191520e907320bb8"
+      },
+      "pdf_pages": [
+        6
+      ],
+      "finding": "Reported upstream test results.",
+      "limitations": "Rust 1.100.0; zero failures and ignored tests. Separate DI² quickstart: 158 manifest entries verified, 99 core passes, six expected reproductions in deliberately defective fixtures and 135 unit passes; these are not GoDaddy results.",
+      "pdf_reference_numbers": [],
+      "source_ids": [],
+      "runs": [
+        {
+          "revision": "6aa64b6",
+          "passed": 24,
+          "exit_code": 0
+        },
+        {
+          "revision": "46a97c5",
+          "passed": 27,
+          "exit_code": 0
+        },
+        {
+          "revision": "f10b2c4",
+          "passed": 42,
+          "exit_code": 0
+        },
+        {
+          "revision": "67cd040",
+          "passed": 54,
+          "exit_code": 0
+        }
+      ]
+    }
+  ]
+}
