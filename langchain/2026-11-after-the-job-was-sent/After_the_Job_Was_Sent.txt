@@ -1,0 +1,172 @@
+===== PDF PAGE 1 =====
+GROUNDED DI  / EXTERNAL CONTROL AUDITS
+After the Job
+Was Sent
+
+What LangGraph Python can recover after an
+interruption
+
+
+Mark S. Weinstein
+
+Grounded DI LLC
+
+November 26, 2026
+
+
+
+An operation can succeed before LangGraph saves its result. When
+that happens, resuming the workflow can submit the same job again,
+even if the call was wrapped in a task.
+
+Wrapping the call helps LangGraph preserve completed work. A stable
+operation key that the receiving service uses to prevent duplicate jobs is
+what makes a repeat submission safe. [1, 2, 7]
+
+===== PDF PAGE 2 =====
+THE PERSISTENCE BOUNDARY
+What resume can recover
+
+Imagine a workflow submits a job to a scheduler. The scheduler accepts
+it. If the workflow stops before its checkpointer saves the result, the
+scheduler can have a job that the workflow cannot account for. This is an
+illustration of the two systems’ separate records.
+
+LangGraph continues a thread from saved state. A completed node can be
+represented by a checkpoint or by pending writes attached to the current
+checkpoint. A wrapped task can save a result separately while the
+enclosing node or entrypoint is still unfinished. When the enclosing code
+starts again, LangGraph can return the matching saved task result. [1–4]
+
+
+ Where the effect
+                  What happens on normal resume
+  lives
+
+                                       If its completion is saved, LangGraph skips the completed
+ Ordinary node       node. If the node still appears unfinished, it can start again
+                   and repeat the operation.
+
+                                       If the matching result is saved, LangGraph can return it
+ Wrapped task         without running the task body again. If that result is missing
+                   and the call is reached again, the task can run again.
+
+
+A usable saved result must survive the interruption and be available on
+the resumed thread. These findings describe normal continuation of the
+latest saved state. Replaying an older checkpoint can intentionally repeat
+work. [2, 3]
+
+
+
+
+
+GROUNDED DI LLC                                                             2
+
+===== PDF PAGE 3 =====
+DURABILITY
+When a result is saved
+
+Submitting the job and recording the workflow result are separate events.
+In the reviewed source, task completion hands writes to the checkpointer.
+On resume, the runtime loads the checkpoint and its pending writes, and
+schedules unfinished work. A task call can retrieve a stored return value
+once its matching write is available. [3, 4]
+
+
+ Durability mode    When progress is persisted
+
+ sync                Waits for the checkpoint before starting the next graph step.
+
+                      Allows checkpoint persistence to overlap with execution of the
+ async
+                       next step.
+
+                      Defers normal persistence until the run exits, including a
+  exit
+                     handled pause. A sudden stop can prevent that save.
+
+
+Each mode leaves time between a downstream service accepting a job
+and the checkpointer recording the operation’s result. Synchronous
+checkpointing reduces exposure to losing later workflow progress. It
+supplies no single transaction with the job service. [3–5]
+
+What we verified locally
+
+Seven upstream cases passed on LangGraph 1.2.24. The cases exercised
+reuse of saved node and task results and recovery from a simulated saver
+write failure. They used in-memory fixtures. The case of a live job
+accepted before a lost save is a source-based conclusion. [6]
+
+
+
+
+
+GROUNDED DI LLC                                                             3
+
+===== PDF PAGE 4 =====
+RECOVERY
+How to resume safely
+
+Assign one durable operation key to the intended job before the first
+submission. Preserve it in the job intent or derive it from a stable business
+identifier. Send the same key and the same job parameters on every retry.
+A timestamp or a new random key on each attempt describes a different
+submission.
+
+The receiving service must enforce the key for the correct account and
+operation, including concurrent requests. Its deduplication record must
+cover the whole recovery window. A caller can still send a second
+request. The service’s guarantee is that the repeat request cannot create a
+second job. [7]
+
+What to inspect after a restart
+
+Compare the LangGraph thread’s current checkpoint or state history with
+the downstream job record. Use the operation key to look up the original
+job ID, submission receipt, or authoritative status. A missing LangGraph
+result leaves the downstream outcome uncertain. [2, 7]
+
+Can we safely resume
+
+Yes, when the receiving service enforces the same durable operation
+key for the full retry window. If that guarantee is unavailable and the
+first submission is uncertain, reconcile the original job with the
+receiving service before authorizing another submission.
+
+
+
+
+
+GROUNDED DI LLC                                                             4
+
+===== PDF PAGE 5 =====
+REFERENCES
+Sources and release pin
+
+
+[1] LangChain documentation. Functional API resume and checkpointing
+
+[2] LangChain documentation. Checkpointers and pending writes
+
+[3] LangGraph source. Saving writes · Restoring completed work · Scheduling and
+checkpoint waits
+
+[4] LangGraph source. Matching wrapped tasks · Reusing task results
+
+[5] LangChain reference. Durability modes
+
+[6] LangGraph. Python 1.2.24 release
+
+[7] Amazon Builders’ Library. Making retries safe with idempotent APIs
+
+Reviewed release commit
+
+58a6e1cc5b7dfc3619fc6e7e7573b040d554649b
+
+
+
+
+
+GROUNDED DI LLC                                                             5

@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "publication_id": "2026-11-after-the-job-was-sent",
+  "research_date": "2026-11-26",
+  "findings": [
+    {
+      "id": "2026-11-after-the-job-was-sent-NOV-01",
+      "evidence_class": "source_code",
+      "status": "DOCUMENTED",
+      "applicable_version": "1.2.24",
+      "source_pins": {
+        "reviewed": "58a6e1cc5b7dfc3619fc6e7e7573b040d554649b"
+      },
+      "pdf_pages": [
+        2,
+        3
+      ],
+      "finding": "A completed node or matching saved task result may be reused during normal continuation.",
+      "limitations": "Saved result must survive and be available; older checkpoint replay can repeat work.",
+      "pdf_reference_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_ids": [
+        "S002",
+        "S003",
+        "S004",
+        "S005",
+        "S006",
+        "S007",
+        "S008"
+      ]
+    },
+    {
+      "id": "2026-11-after-the-job-was-sent-NOV-02",
+      "evidence_class": "source_code",
+      "status": "RECOVERY_BOUNDARY",
+      "applicable_version": "1.2.24",
+      "source_pins": {
+        "reviewed": "58a6e1cc5b7dfc3619fc6e7e7573b040d554649b"
+      },
+      "pdf_pages": [
+        3
+      ],
+      "finding": "Checkpoint persistence and downstream job acceptance are separate events across the reviewed durability modes.",
+      "limitations": "Live job acceptance before a lost save is a source-based conclusion, not a fresh live test.",
+      "pdf_reference_numbers": [
+        3,
+        4,
+        5
+      ],
+      "source_ids": [
+        "S004",
+        "S005",
+        "S006",
+        "S007",
+        "S008",
+        "S010"
+      ]
+    },
+    {
+      "id": "2026-11-after-the-job-was-sent-NOV-03",
+      "evidence_class": "hypothetical_illustration",
+      "status": "ILLUSTRATIVE",
+      "applicable_version": "1.2.24",
+      "source_pins": {
+        "reviewed": "58a6e1cc5b7dfc3619fc6e7e7573b040d554649b"
+      },
+      "pdf_pages": [
+        2
+      ],
+      "finding": "The scheduler example illustrates the separate workflow and job records.",
+      "limitations": "Hypothetical, not a live scheduler experiment.",
+      "pdf_reference_numbers": [
+        1,
+        2
+      ],
+      "source_ids": [
+        "S002",
+        "S003"
+      ]
+    },
+    {
+      "id": "2026-11-after-the-job-was-sent-NOV-04",
+      "evidence_class": "proposed_improvement",
+      "status": "GUIDANCE",
+      "applicable_version": "1.2.24",
+      "source_pins": {
+        "reviewed": "58a6e1cc5b7dfc3619fc6e7e7573b040d554649b"
+      },
+      "pdf_pages": [
+        4
+      ],
+      "finding": "Use a durable receiver-enforced operation identity and reconcile uncertain outcomes.",
+      "limitations": "Guarantee depends on receiving service and recovery window.",
+      "pdf_reference_numbers": [
+        7
+      ],
+      "source_ids": [
+        "S001"
+      ]
+    },
+    {
+      "id": "2026-11-after-the-job-was-sent-NOV-05",
+      "evidence_class": "production_behavior_not_tested",
+      "status": "UNVERIFIED",
+      "applicable_version": "1.2.24",
+      "source_pins": {
+        "reviewed": "58a6e1cc5b7dfc3619fc6e7e7573b040d554649b"
+      },
+      "pdf_pages": [
+        3
+      ],
+      "finding": "Live downstream job acceptance followed by a lost save was not locally demonstrated.",
+      "limitations": "Seven upstream cases use in-memory fixtures.",
+      "pdf_reference_numbers": [
+        6
+      ],
+      "source_ids": [
+        "S009"
+      ]
+    },
+    {
+      "id": "2026-11-after-the-job-was-sent-TESTS",
+      "evidence_class": "reported_local_test",
+      "status": "REPORTED_NOT_RERUN",
+      "applicable_version": "1.2.24",
+      "source_pins": {
+        "reviewed": "58a6e1cc5b7dfc3619fc6e7e7573b040d554649b"
+      },
+      "pdf_pages": [
+        3
+      ],
+      "finding": "Reported upstream test results.",
+      "limitations": "Seven upstream cases passed; in-memory fixtures for node/task result reuse and simulated saver failure. No live downstream test.",
+      "pdf_reference_numbers": [],
+      "source_ids": [],
+      "runs": [
+        {
+          "revision": "58a6e1c",
+          "passed": 7,
+          "exit_code": null
+        }
+      ]
+    }
+  ]
+}

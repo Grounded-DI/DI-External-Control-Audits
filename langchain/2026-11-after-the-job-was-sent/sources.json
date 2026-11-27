@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "publication_id": "2026-11-after-the-job-was-sent",
+  "upstream_repository": "https://github.com/langchain-ai/langgraph",
+  "sources": [
+    {
+      "url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "Making retries safe with idempotent APIs"
+      ],
+      "reachability": "UNRESOLVED",
+      "id": "S001",
+      "reference_numbers": [
+        7
+      ],
+      "reachability_detail": {
+        "status": "UNRESOLVED",
+        "reason": "HTTPError"
+      }
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langgraph/checkpointers",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "Checkpointers and pending writes"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S002",
+      "reference_numbers": [
+        2
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langgraph/functional-api#resume-and-checkpointing",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "Functional API resume and checkpointing"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S003",
+      "reference_numbers": [
+        1
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/langchain-ai/langgraph/blob/58a6e1cc5b7dfc3619fc6e7e7573b040d554649b/libs/langgraph/langgraph/pregel/_loop.py#L521-L552",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "Saving writes"
+      ],
+      "reachability": "UNRESOLVED",
+      "id": "S004",
+      "reference_numbers": [
+        3
+      ],
+      "reachability_detail": {
+        "status": "UNRESOLVED",
+        "http_status": 503
+      }
+    },
+    {
+      "url": "https://github.com/langchain-ai/langgraph/blob/58a6e1cc5b7dfc3619fc6e7e7573b040d554649b/libs/langgraph/langgraph/pregel/_loop.py#L609-L646",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "Matching wrapped tasks"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S005",
+      "reference_numbers": [
+        4
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/langchain-ai/langgraph/blob/58a6e1cc5b7dfc3619fc6e7e7573b040d554649b/libs/langgraph/langgraph/pregel/_loop.py#L835-L854",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "Restoring completed work"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S006",
+      "reference_numbers": [
+        3
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/langchain-ai/langgraph/blob/58a6e1cc5b7dfc3619fc6e7e7573b040d554649b/libs/langgraph/langgraph/pregel/_runner.py#L755-L775",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "Reusing task results"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S007",
+      "reference_numbers": [
+        4
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://github.com/langchain-ai/langgraph/blob/58a6e1cc5b7dfc3619fc6e7e7573b040d554649b/libs/langgraph/langgraph/pregel/main.py#L3081-L3105",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "[3] LangGraph so checkpoint waits",
+        "Scheduling and"
+      ],
+      "reachability": "UNRESOLVED",
+      "id": "S008",
+      "reference_numbers": [
+        3
+      ],
+      "reachability_detail": {
+        "status": "UNRESOLVED",
+        "http_status": 503
+      }
+    },
+    {
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.24",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "Python 1.2.24 release"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S009",
+      "reference_numbers": [
+        6
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    },
+    {
+      "url": "https://reference.langchain.com/python/langgraph/types/Durability",
+      "pdf_pages": [
+        5
+      ],
+      "labels": [
+        "Durability modes"
+      ],
+      "reachability": "REACHABLE",
+      "id": "S010",
+      "reference_numbers": [
+        5
+      ],
+      "reachability_detail": {
+        "status": "REACHABLE",
+        "http_status": 200
+      }
+    }
+  ],
+  "unlinked_references": [],
+  "notes": "URLs extracted from PDF annotations; reference numbers mapped from printed register. HTTP reachability only, not semantic verification."
+}

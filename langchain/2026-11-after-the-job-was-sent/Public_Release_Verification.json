@@ -1,0 +1,16 @@
+{
+  "publication_id": "2026-11-after-the-job-was-sent",
+  "publication_date": "2026-11-27",
+  "status": "LOCAL_PREPUBLICATION_VERIFIED",
+  "pdf_sha256": "6ebb228d6970992bf85be41df1f385b88fb07821629162b2208f0cc1d3c7bb07",
+  "pages": 5,
+  "source_bytes_match": true,
+  "pages_with_extractable_text": 5,
+  "unique_public_urls": 10,
+  "hyperlink_reachability": "CHECKED_WITH_UNRESOLVED_RECORDED",
+  "underlying_tests_rerun": false,
+  "production_verified": false,
+  "c2pa_signature_validated": false,
+  "limitations": "Local publication checks; remote verification is recorded separately. No independent reproduction or production verification.",
+  "source_links_unresolved": 3
+}
