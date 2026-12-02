@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-02",
+  "publication_date": "2026-12-02",
+  "publications": [
+    {
+      "id": "2026-12-mathematical-correctness",
+      "title": "Mathematical Correctness Is Not Operational Reproducibility",
+      "subtitle": "An adversarial examination of OpenAI's Euclidean tensor geometry research",
+      "author": "Mark S. Weinstein",
+      "organization": "Grounded DI LLC",
+      "research_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "vendor": "OpenAI",
+      "subject": "OpenAI Euclidean tensor geometry research",
+      "edition": "Public research release v1.1",
+      "document_id": "GDI-MW-EXT-20261202-001",
+      "path": "openai/2026-12-mathematical-correctness",
+      "archive_path": "openai/2026-12-mathematical-correctness/Grounded_DI_Tensor_Public_Release_v1_1.zip",
+      "archive_sha256": "266f894393b5827b8e29a3992646d402458df3ccad6ebabe4f934de6134b2367",
+      "archive_size_bytes": 473289,
+      "pdf_sha256": "aa0044eeb4c32f98434d2575cbb5796b581eab3bfbc670d4e003cb5ef9d403d6",
+      "replay_archive_sha256": "285ccb30d25213fecc813283bbceae1832c4f87247e49cac6248d1f5fa56ba20",
+      "page_count": 18,
+      "source_pins": {
+        "release": "3344da59991ed94f9ba711217b29c1d760badfa6"
+      },
+      "categories": [
+        "OpenAIResearch",
+        "TensorGeometry",
+        "ExactArithmetic",
+        "Reproducibility"
+      ],
+      "keywords": [
+        "GroundedDI",
+        "DeterministicIntelligence",
+        "TensorGeometry",
+        "ExactArithmetic",
+        "ReproducibleResearch",
+        "IndependentResearch",
+        "OpenAI"
+      ],
+      "hashtags": [
+        "#GroundedDI",
+        "#TensorGeometry",
+        "#ReproducibleResearch",
+        "#ResearchIntegrity"
+      ],
+      "summary": "An exact finite counterexample rejects a geometric-mean flattening-rank surrogate; it does not refute OpenAI's Euclidean tensor geometry theorem.",
+      "evidence_limit": "The reconstructed checker is an alternative algorithm, not a third-party audit or reproduction of the undocumented historical checker. Full upstream proof verification, arbitrary-input evaluation, cross-platform replay, and commercial performance comparisons are outside the reported results. External source references are carried forward from the supplied audit and were not independently re-retrieved during package preparation. No verified model determinism or runtime entropy is claimed. The repository publisher did not rerun the included replay."
+    }
+  ]
+}

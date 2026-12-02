@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-mathematical-correctness",
+  "title": "Mathematical Correctness Is Not Operational Reproducibility",
+  "subtitle": "An adversarial examination of OpenAI's Euclidean tensor geometry research",
+  "document_id": "GDI-MW-EXT-20261202-001",
+  "edition": "Public research release v1.1",
+  "publication_status": "published",
+  "research_date": "2026-12-02",
+  "publication_date": "2026-12-02",
+  "organization": "Grounded DI LLC",
+  "author": "Mark S. Weinstein",
+  "research_director": "Mark S. Weinstein",
+  "ai_assistance": "ChatGPT / MathWise DI²",
+  "subject": "OpenAI Euclidean tensor geometry research",
+  "summary": "An exact finite counterexample rejects a geometric-mean flattening-rank surrogate; it does not refute OpenAI's Euclidean tensor geometry theorem.",
+  "reported_results": {
+    "paired_tensor_field_rank_cases": {
+      "passed": 45,
+      "total": 45,
+      "rank_values": 90
+    },
+    "surrogate_additivity_rejections": {
+      "passed": 5,
+      "total": 5
+    },
+    "product_controls": {
+      "passed": 5,
+      "total": 5
+    },
+    "determinant_minor_checker_vs_gaussian_elimination": {
+      "passed": 1600,
+      "total": 1600,
+      "scope": "small matrix tests"
+    },
+    "archived_output_replay": {
+      "reported": "byte-identical outputs in two fresh processes per script",
+      "python": "3.13.5"
+    }
+  },
+  "evidence_limits": [
+    "The reconstructed checker is an alternative algorithm, not a third-party audit or reproduction of the undocumented historical checker.",
+    "Full upstream proof verification, arbitrary-input evaluation, cross-platform replay, and commercial performance comparisons are outside the reported results.",
+    "External source references are carried forward from the supplied audit and were not independently re-retrieved during package preparation.",
+    "No verified model determinism or runtime entropy is claimed.",
+    "The repository publisher did not rerun the included replay."
+  ],
+  "artifacts": [
+    {
+      "role": "source_release_archive",
+      "path": "openai/2026-12-mathematical-correctness/Grounded_DI_Tensor_Public_Release_v1_1.zip",
+      "media_type": "application/zip",
+      "size_bytes": 473289,
+      "sha256": "266f894393b5827b8e29a3992646d402458df3ccad6ebabe4f934de6134b2367",
+      "uploaded_byte_identically": true
+    }
+  ],
+  "included_artifact_fingerprints": {
+    "pdf_sha256": "aa0044eeb4c32f98434d2575cbb5796b581eab3bfbc670d4e003cb5ef9d403d6",
+    "replay_archive_sha256": "285ccb30d25213fecc813283bbceae1832c4f87247e49cac6248d1f5fa56ba20",
+    "pdf_page_count": 18
+  },
+  "provenance": {
+    "upstream_release_pin": "3344da59991ed94f9ba711217b29c1d760badfa6",
+    "embedded_verification_receipt_preserved": true,
+    "embedded_receipt_status_at_package_creation": "Owner approval required; not published",
+    "repository_publisher_replay_status": "not performed"
+  },
+  "hashtags": [
+    "#GroundedDI",
+    "#TensorGeometry",
+    "#ReproducibleResearch",
+    "#ResearchIntegrity"
+  ]
+}

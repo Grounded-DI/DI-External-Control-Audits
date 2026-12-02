@@ -19,6 +19,11 @@ Nine Grounded DI engineering audits examine how AI control systems authorize act
 
 Grounded DI LLC
 
+## December 2026 — Related mathematical research
+
+- [Mathematical Correctness Is Not Operational Reproducibility — OpenAI tensor geometry](openai/2026-12-mathematical-correctness/README.md): public research release v1.1. The finite counterexample rejects a geometric-mean flattening-rank surrogate, not OpenAI's theorem; reported replay results and evidence limits are stated in the publication record.
+- [Machine-readable December publication index](december-2026-publications.json).
+
 ## November 2026 — External Control Audit Research
 
 - [After the Write — GoDaddy](godaddy/2026-11-after-the-write/README.md): v0.2.38; November 26 main. The November changes improve replacement and success-path readback. Separate record actions and the early return after action failure leave a distinct recovery boundary. Rust 1.100.0; zero failures and ignored tests. Separate DI² quickstart: 158 manifest entries verified, 99 core passes, six expected reproductions in deliberately defective fixtures and 135 unit passes; these are not GoDaddy results.
