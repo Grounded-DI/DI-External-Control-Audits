@@ -48,6 +48,29 @@
       ],
       "summary": "An exact finite counterexample rejects a geometric-mean flattening-rank surrogate; it does not refute OpenAI's Euclidean tensor geometry theorem.",
       "evidence_limit": "The reconstructed checker is an alternative algorithm, not a third-party audit or reproduction of the undocumented historical checker. Full upstream proof verification, arbitrary-input evaluation, cross-platform replay, and commercial performance comparisons are outside the reported results. External source references are carried forward from the supplied audit and were not independently re-retrieved during package preparation. No verified model determinism or runtime entropy is claimed. The repository publisher did not rerun the included replay."
+    },
+    {
+      "schema_version": 1,
+      "id": "2026-12-two-zeros",
+      "title": "Two Zeros",
+      "subtitle": "What a verification verdict actually establishes",
+      "subject": "NVIDIA Megatron-LM",
+      "publisher": "Grounded DI LLC",
+      "author": "Mark S. Weinstein",
+      "publication_date": "2026-12-13",
+      "edition": "Public Research Edition",
+      "series": "External Architecture Research / 004-NV",
+      "publication_status": "published",
+      "path": "nvidia/2026-12-two-zeros",
+      "pdf": "Nvidia_Two_Zeros_Public_Edition.pdf",
+      "page_count": 8,
+      "pdf_sha256": "736b15d9e372153678d31675e1e3bcdf09474e64e38ad5a066413041a969c887",
+      "pdf_size_bytes": 112706,
+      "publication_url": "https://github.com/Grounded-DI/DI-External-Control-Audits/tree/main/nvidia/2026-12-two-zeros",
+      "december_index_url": "https://github.com/Grounded-DI/DI-External-Control-Audits/blob/main/december-2026-publications.json",
+      "related_research_url": "https://github.com/Grounded-DI/Grounded-DI-2026-December/blob/main/README.md",
+      "disclosure_boundary": "The supplied PDF defines the maximum technical disclosure. No executable materials, exact input vectors, proprietary methods, additional implementation details or proposed remedies are published.",
+      "evidence_limit": "The findings do not establish a demonstrated training failure. Publication verification checks the document and its metadata; underlying experiments were not rerun."
     }
   ]
 }

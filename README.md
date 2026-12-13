@@ -19,9 +19,10 @@ Nine Grounded DI engineering audits examine how AI control systems authorize act
 
 Grounded DI LLC
 
-## December 2026 — Related mathematical research
+## December 2026 — Related research
 
 - [Mathematical Correctness Is Not Operational Reproducibility — OpenAI tensor geometry](openai/2026-12-mathematical-correctness/README.md): public research release v1.1. The finite counterexample rejects a geometric-mean flattening-rank surrogate, not OpenAI's theorem; reported replay results and evidence limits are stated in the publication record.
+- [Two Zeros — NVIDIA Megatron-LM](nvidia/2026-12-two-zeros/README.md) — What a verification verdict actually establishes. Mark S. Weinstein, Grounded DI LLC. December 13, 2026. Public Research Edition. External Architecture Research / 004-NV. The findings do not establish a demonstrated training failure.
 - [Machine-readable December publication index](december-2026-publications.json).
 
 ## November 2026 — External Control Audit Research
