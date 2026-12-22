@@ -1,5 +1,5 @@
 # DI-External-Control-Audits
-Nine Grounded DI engineering audits examine how AI control systems authorize actions and preserve evidence. Browse the source analysis, local tests, findings, and release records below.
+Nine Grounded DI engineering audits examine how AI control systems authorize actions and preserve evidence. Browse the source analysis, local tests, findings, and release records below. 
 
 ## Public research
 
