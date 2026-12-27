@@ -1,6 +1,8 @@
 # DI-External-Control-Audits
 Nine Grounded DI engineering audits examine how AI control systems authorize actions and preserve evidence. Browse the source analysis, local tests, findings, and release records below. 
 
+[External Software Audit Registry · 25 studies · December 26, 2026](registry/2026-12-26/README.md)
+
 ## Public research
 
 - [Databricks control audit — October 2026](databricks/2026-10-control-audit/README.md): public research book, machine-readable text, and release verification. The book describes bounded local tests and historical results; the complete underlying replay materials remain private.
