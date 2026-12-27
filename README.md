@@ -1,3 +1,43 @@
+# Grounded DI — External Software Audit Registry
+
+December 26, 2026
+
+Grounded DI has completed 25 independent external software studies involving the following publicly available software components and repositories.
+
+#	Organization / Project	Software
+01	Adobe	Content Authenticity Initiative — C2PA
+02	Adobe	XMP Core for Java
+03	Alibaba	fastjson2
+04	Amazon Web Services	AWS CLI
+05	Apple	Foundation Calendar
+06	Delta Lake	delta-rs
+07	Elastic	Elasticsearch Python Client
+08	GitHub	Actions — Upload Artifact
+09	Google	Gen AI Python SDK
+10	Google	Protocol Buffers
+11	Meta Research	xFormers / PyTorch
+12	Microsoft	AutoGen
+13	Microsoft	PowerShell
+14	MongoDB	PyMongo
+15	Oracle OpenJDK	Java Collections
+16	React Foundation	React DOM
+17	Salesforce	Tableau Hyper API
+18	Shopify	Liquid
+19	Slack	Python SDK
+20	Snowflake	Python Connector
+21	Stripe	Python SDK
+22	Twilio	SMS Segment Calculator
+23	Uber	H3
+24	Unicode Consortium	ICU4J
+25	Vercel	Next.js
+Inquiries
+
+Relevant parties, project maintainers and organizational representatives are welcome to contact Grounded DI regarding the corresponding research.
+
+di2bot@groundeddi.com
+
+Inclusion in this registry does not imply a software defect, affiliation or endorsement.
+
 # DI-External-Control-Audits
 Nine Grounded DI engineering audits examine how AI control systems authorize actions and preserve evidence. Browse the source analysis, local tests, findings, and release records below. 
 
