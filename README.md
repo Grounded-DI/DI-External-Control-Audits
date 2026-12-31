@@ -80,3 +80,5 @@ Grounded DI LLC
 - [After the Job Was Sent — LangChain / LangGraph](langchain/2026-11-after-the-job-was-sent/README.md): 1.2.24. Saved node and task results support normal continuation. A downstream effect and its recorded workflow result are separate events; a missing result is not proof the effect did not occur. Seven upstream cases passed; in-memory fixtures for node/task result reuse and simulated saver failure. No live downstream test.
 
 [Machine-readable November publication index](november-2026-publications.json).
+
+#Grounded-DI
