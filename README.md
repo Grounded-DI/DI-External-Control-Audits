@@ -1,8 +1,10 @@
-# Grounded DI — External Software Audit Registry
+# Grounded DI — Selected External Software Audit Registry
 
-**December 26, 2026**
+**December 31, 2026**
 
-Grounded DI has completed 25 independent external software studies involving the following publicly available software components and repositories.
+Grounded DI has conducted independent external software studies involving the following publicly available software components and repositories.
+
+This registry contains selected research and is not exhaustive.
 
 | # | Organization / Project | Software |
 |---:|---|---|
@@ -31,19 +33,46 @@ Grounded DI has completed 25 independent external software studies involving the
 | 23 | Uber | [H3](https://github.com/uber/h3-py) |
 | 24 | Unicode Consortium | [ICU4J](https://github.com/unicode-org/icu) |
 | 25 | Vercel | [Next.js](https://github.com/vercel/next.js) |
+| 26 | NumPy | [NumPy](https://github.com/numpy/numpy) |
+| 27 | pandas | [pandas](https://github.com/pandas-dev/pandas) |
+| 28 | Apache Software Foundation | [Apache Arrow](https://github.com/apache/arrow) |
+| 29 | Python Software Foundation | [CPython](https://github.com/python/cpython) |
+| 30 | scikit-learn | [scikit-learn](https://github.com/scikit-learn/scikit-learn) |
+| 31 | FastAPI | [FastAPI](https://github.com/fastapi/fastapi) |
+| 32 | Node.js | [Node.js](https://github.com/nodejs/node) |
+| 33 | YAML | [PyYAML](https://github.com/yaml/pyyaml) |
+| 34 | XlsxWriter | [XlsxWriter](https://github.com/jmcnamara/XlsxWriter) |
+| 35 | Python Open XML | [python-docx](https://github.com/python-openxml/python-docx) |
+| 36 | Pillow | [Pillow](https://github.com/python-pillow/Pillow) |
+| 37 | pypdf | [pypdf](https://github.com/py-pdf/pypdf) |
+| 38 | Model Context Protocol | [Python SDK](https://github.com/modelcontextprotocol/python-sdk) |
+| 39 | Encode | [HTTPX](https://github.com/encode/httpx) |
+| 40 | Starlette | [Starlette](https://github.com/Kludex/starlette) |
+| 41 | Python JSON Schema | [jsonschema](https://github.com/python-jsonschema/jsonschema) |
+| 42 | dateutil | [python-dateutil](https://github.com/dateutil/dateutil) |
+| 43 | SciPy | [SciPy](https://github.com/scipy/scipy) |
+| 44 | SymPy | [SymPy](https://github.com/sympy/sympy) |
+| 45 | Matplotlib | [Matplotlib](https://github.com/matplotlib/matplotlib) |
+| 46 | joblib | [joblib](https://github.com/joblib/joblib) |
+| 47 | PDFMiner | [pdfminer.six](https://github.com/pdfminer/pdfminer.six) |
+| 48 | lxml | [lxml](https://github.com/lxml/lxml) |
 
 ## Inquiries
+
+Individual findings, classifications, technical analyses and supporting research materials for these registry studies are retained privately.
 
 Relevant parties, project maintainers and organizational representatives are welcome to contact Grounded DI regarding the corresponding research.
 
 **[di2bot@groundeddi.com](mailto:di2bot@groundeddi.com)**
 
-*Inclusion in this registry does not imply a software defect, affiliation or endorsement.*
+*Inclusion in this registry does not imply a software defect, vulnerability, affiliation, endorsement or certification.*
 
 ---
 
 # DI-External-Control-Audits
 Nine Grounded DI engineering audits examine how AI control systems authorize actions and preserve evidence. Browse the source analysis, local tests, findings, and release records below. 
+
+[Selected External Software Audit Registry · December 31, 2026](registry/2026-12-31/README.md)
 
 [External Software Audit Registry · 25 studies · December 26, 2026](registry/2026-12-26/README.md)
 
